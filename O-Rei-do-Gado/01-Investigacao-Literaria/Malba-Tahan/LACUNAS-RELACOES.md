@@ -45,7 +45,7 @@ Didática da Matemática (fonte primária distinta)
 
 ## Retomada exata
 
-Próxima ação: buscar em catálogo de bibliotecas brasileiras por “O homem que calculava” + Record 2009 (ISBN 9788501023148/variante de impressão) e ISBN 9786555873856, então determinar localização de empréstimo/consulta; sem compra automática. Em paralelo, resolver o handle da tese T005 e procurar PDF institucional do T002. Registrar sessão e edição antes de iniciar exame capítulo a capítulo. Pesquisador seguinte não deve atualizar este dossiê como se leitura primária tivesse ocorrido; anexar observações em nova seção/data e preservar estados anteriores.
+Retomada: consultar BibliON pelo item 01099006 (T025) e procurar consulta física por Record 2021, impresso ISBN 9786555873399, EPUB ISBN 9786555873856. O ISBN 9788501023148 está no registro Open Library de Record 2000, 52ª ed., e não identifica a impressão de 2009 citada por T001. A amostra OverDrive alcança o cap. III e tem páginas de tela próprias. Completar nesse capítulo a fala final e as notas, depois continuar pelo cap. IV. Em paralelo, ler Held/T020 (T005 é alias) e recuperar PDF institucional T002.
 
 ## Crítica adicional e discrepância a resolver
 
