@@ -522,3 +522,5 @@ A [ficha de dois recortes do pasto](07-Manuscrito/FICHA-DOIS-RECORTES-DE-PASTO.m
 ## 2026-12-07 — ciclo 075, três casos inéditos não são ensaio de aprendizagem do livro
 
 [Três bancadas cegas](05-Metodo/D007-TRES-BANCADAS-CEGAS.md) com Sol alto separado por escala: no zero, o prazo-limite da visita não obriga permanecer até ele; no pequeno, reaparecer água não prova acesso se lugar/utilização não estiverem especificados; no maduro, caixa sob prazo e autorização falham por razões independentes. Os revisores não leram manuscrito nem gabarito. Registra a resolução e a ambiguidade, não efeito pedagógico. Auditoria transversal de 12 domínios em outra frente e sem novo aceite.
+
+A [auditoria transversal](05-Metodo/D007-AUDITORIA-TRANSVERSAL-E47D78B.md) Sol alto congelou `e47d78bb`: cruzou os 12 domínios com trechos, lastro e erro crítico. Focal significa que pelo menos um recorte tem crivo interno; não aprova todo o domínio. Capital/terra, continuação dos recortes técnicos e transição de escala ainda exigem ensino e evidência adicionais. G9–G11 não aceitos.
