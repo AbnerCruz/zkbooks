@@ -22,3 +22,13 @@ A autorização inicial é de visita. O novo documento muda a pergunta sobre que
 [Pesquisa e confronto de versões](../03-Investigacao-Pecuaria/D007-E-TERRA-AGUA-FISCAL.md) e [exercício sobre trânsito](../03-Investigacao-Pecuaria/D007-E-TRANSITO-E-PROVA-DOCUMENTAL.md). Material de mesa, não classificação de imóvel, contrato, obra, tributo ou movimento.
 
 Revisão independente focal de fontes, clareza e usos documentais concluída. Nenhum imóvel ou movimento avaliado.
+
+## Outra diferença | O mesmo contorno, dois documentos
+
+Em papel, sem inserir dados reais: a folha A é um cruzamento público de mapa. No contorno inventado, ela não encontrou interseção com a camada selecionada de unidades de conservação, na versão X. A folha B é uma manifestação do órgão acerca da localização do mesmo contorno. Não fala de obra, de uso de água, de movimento de animais ou de quem pode ceder o local.
+
+**Responda antes de ler:** qual afirmação ganhou confirmação formal? O que acontece se trocar a camada, a versão ou o contorno? O que nunca foi respondido por nenhum dos papéis?
+
+**Para comparar:** A registra o resultado daquela consulta. B formaliza apenas o que diz sobre a localização. Se B só confirma onde fica o contorno, isso não confirma automaticamente a frase de A sobre interseção. Nenhuma das duas é autorização, dispensa, termo de uso ou prova de vigência para qualquer recorte. Num uso real, os órgãos e os profissionais competentes avaliam o documento pertinente; este exercício não manda enviar dados ou executar uma ação.
+
+A [consulta geográfica pública do IMA](https://consultas.ima.sc.gov.br/relatoriogeo) identifica a fonte da camada consultada; o [registro da IN 56](https://in.ima.sc.gov.br/instrucaoNormativa/historico/56) indica a versão de março/2020, voltada a manifestação de localização. Essas fontes inspiraram o contraste, sem declarar vigência ou aplicabilidade específica. Camada de origem MMA não é uma réplica independente do cadastro federal. Nenhum contorno consultado ou submetido nesta rodada.

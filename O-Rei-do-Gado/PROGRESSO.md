@@ -438,3 +438,7 @@ Revisão Sol indicou dois percursos na abertura: seguir a ficção, ou ir ao Gui
 ## 2026-12-07 — ciclo 061, não observado não quer dizer que não ocorreu
 
 [Ficha C6](07-Manuscrito/FICHA-PRIMEIRO-REGISTRO-DA-CRIA.md) (`775376a`) entrou após crivo Sol antes do gabarito. O papel permite uma cria registrada, uma mamada vista e zero resultados vinculados. Rui responde pelo turno, mas isso não identifica maternidade; a data de um papel não vincula a amostra, e uma janela vista não define a primeira mamada ou quanto foi ingerido. Os horários só identificam a ficção e o exercício não contém manejo, tratamento ou procedimento. Não é validação humana ou liberação integral.
+
+## 2026-12-07 — ciclo 062, meios diferentes provam coisas diferentes
+
+No [laboratório maduro](07-Manuscrito/LABORATORIO-OPERACAO-MADURA.md), dois fornecedores no papel usam a mesma equipe, e contratar serviço com aceite do turno não é comprar equipamento sem operador. Sol refez o caixa com e sem recebimento: 61 ou falta 14 no serviço; 27 ou falta 48 na compra. Aceite só até o dia 6 não cobre o dia 8. Na [ficha de SC](07-Manuscrito/FICHA-QUATRO-PERGUNTAS-SC.md), o mesmo contorno passa de resultado cartográfico a manifestação de localização, não a autorização. As duas variantes passaram crivo de mesa. Sem contratação, consulta individual, retorno de dinheiro, uso de norma num caso real ou novo gate.

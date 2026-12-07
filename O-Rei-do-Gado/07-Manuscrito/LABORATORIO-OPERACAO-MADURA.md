@@ -61,3 +61,15 @@ Quando as 220 não entram **e** as 140 também não entram, M tem só as 180 ini
 **Para voltar às evidências:** [Fases e escala](../03-Investigacao-Pecuaria/D007-D-FASES-E-ESCALA.md), [Canais e unidades](../03-Investigacao-Pecuaria/D007-D-CANAIS-E-UNIDADES.md) e [Governança e continuidade](../03-Investigacao-Pecuaria/D007-D-GOVERNANCA-CONTINUIDADE.md). Elaboração e verificação aritmética de mesa; sem teste com leitores, operação real ou alteração de gate.
 
 Revisão independente focal das quatro variantes, da concentração e dos limites de autoridade concluída. Não é teste com leitores, caso real ou gate.
+
+## Outra decisão | Duas empresas, uma equipe
+
+Caso novo e independente, resolvido no papel. A conta abre com 120 fichas, já descontado um sinal de 12 perdido. A rotina leva 60 no dia 3. Dois prestadores do cadastro usavam a mesma equipe, que cancelou. Um terceiro, com equipe própria, confirma trabalho no dia 5 por 24. Outra opção é comprar um equipamento no dia 4 por 58, mas ninguém foi confirmado para operá-lo. Uma venda já entregue tem previsão de 75 no dia 6; no dia 7 há uma obrigação de 50. A nova responsável pode coordenar serviço e autorizar a despesa apenas do dia 4 ao 6. Para o dia 8, não há aceite.
+
+**Resolva:** compare os dois caminhos no caixa dos dias 5 a 7, antes e depois de verificar se o crédito entrou. Qual trabalho foi coberto? O que o cadastro, o equipamento, a autorização e o serviço do dia 5 deixam em aberto?
+
+### Para comparar depois de escrever
+
+Com o serviço, ficam 36 no dia 5. Se os 75 entrarem, são 111 no dia 6 e 61 após o vencimento do dia 7; se não entrarem, faltam 14 para pagar os 50. Com a compra, ficam 2; com entrada, são 77 e depois 27; sem entrada, faltam 48 no dia 7. O sinal já saiu antes do saldo inicial; não descontar duas vezes. O equipamento sem operador não comprova cobertura. Dois nomes não são duas retaguardas quando a mesma equipe falha. O terceiro cobre só o dia aceito; a responsabilidade recém-atribuída não determina cobertura do dia 8, mudança de titularidade ou sucessão.
+
+[Custos e patrimônio](../03-Investigacao-Pecuaria/D007-D-REINVESTIMENTO-E-PATRIMONIO.md) e [continuidade documentada](../03-Investigacao-Pecuaria/D007-E-CONTINUIDADE-DOCUMENTADA.md) embasam as distinções, não as fichas ou os valores fictícios. Sem aconselhamento de compra, investimento ou gestão concreta.
