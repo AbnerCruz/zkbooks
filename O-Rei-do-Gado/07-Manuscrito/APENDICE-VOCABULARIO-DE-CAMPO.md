@@ -2,6 +2,21 @@
 
 Este é um mapa para voltar à história e ao caderno, não um manual de como manejar um animal. O significado de um termo pode mudar conforme o uso. Se duas pessoas usam a mesma palavra para provas diferentes, pergunte qual registro a sustenta.
 
+## Quatro palavras para começar
+
+Estes são usos que você encontra na história e nas fichas. Numa tabela ou anúncio, confira o que a fonte quis dizer.
+
+- **Matriz:** fêmea destinada à reprodução no rebanho. A palavra não diz se ela já pariu ou se está prenhe.
+- **Cria:** na história, é o filhote. Quando se fala em **fase de cria**, é a etapa que abrange da reprodução até a desmama. “Três crias” conta animais; “trabalhar com cria” pode descrever uma atividade da fazenda.
+- **Recria:** no gado de corte, é a fase de crescimento depois da desmama, antes da engorda final quando há uma fase de terminação. Terminação ou engorda é a fase final de preparação para o abate. Nem toda fazenda faz as três fases.
+- **Boi:** por exemplo, a coluna “bois” da Pesquisa Trimestral do Abate do IBGE reúne machos adultos e inclui touros. O nome da coluna não diz se um animal específico é castrado ou qual foi seu papel no rebanho. Em uma conversa, confirme o que a pessoa quer dizer.
+
+Se a ficha diz “uma matriz e uma cria”, ela não relata um parto observado nem a desmama. Procure que fato foi anotado e a qual animal se refere. Veja [o primeiro registro da cria](FICHA-PRIMEIRO-REGISTRO-DA-CRIA.md) e [antes de ter um animal](APENDICE-GUIA-DE-CONSULTA.md#1-antes-de-ter-um-animal).
+
+Fontes para o vocabulário de fases e categorias: [glossário Embrapa Gado de Corte, verbetes 15, 60 e 82–84](https://www.embrapa.br/documents/1355108/77023402/Gloss%25C3%25A1rio%2BEletr%25C3%25B4nico%2B-%2BTermos%2BGado%2Bde%2BCorte/61350fca-bc56-2ab2-d0af-0e2d70c1d590#page=7) e [conceitos da Pesquisa Trimestral do Abate, IBGE](https://www.ibge.gov.br/biblioteca/visualizacao/livros/liv101552.pdf#page=64). São definições para ler, não um cronograma de manejo.
+
+## Mais termos para consultar
+
 | Termo neste livro | O que ajuda a entender | Uma troca de palavras que muda a decisão |
 |---|---|---|
 | **Convite e autorização** | Quem tem poder para permitir, o que autorizou, quando e onde. | “Pode observar do lado de fora hoje” não permite entrar amanhã, trabalhar ou levar alguém. |
