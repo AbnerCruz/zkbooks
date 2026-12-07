@@ -344,3 +344,7 @@ O relato de cria em São Joaquim foi cotejado por pesquisador distinto em duas a
 ## 2026-12-07 — ciclo 047, a resposta tardia não confirma o turno anterior
 
 [Ficha de retomada](07-Manuscrito/FICHA-RETOMADA-SEM-RESPOSTA.md) (`34a3a91`) entra na minuta. Em crivo independente de mesa antes do gabarito, a resposta separou observação, contingência e serviço oficial; depois do recibo, não inventou cobertura ou desfecho; no retorno, confirmou só a janela futura. A redação permite confirmar cobertura por quem já respondia ou por substituto, sempre dentro do que foi verificado. Não presume obrigação real a partir de um avistamento, não testa atendimento em campo e não fecha gate. Sete caminhos relativos verificados nas duas fichas candidatas; decisão reversível `32ea959` fica em branch aguardando crivo próprio.
+
+### Continuação do ciclo 047 — uma ajuda não vira compromisso aberto
+
+A [cena 2A](07-Manuscrito/PARTE-I.md#2a-antes-de-soltar-o-papel) (`5380129`) entra na Parte I após crivo focal por outro pesquisador e pela coordenação. Cida só retira o aviso da visita que pôs, Lia pratica a marca num recorte separado e recusa tarefa nova sem presumir intenção. A capa preserva o ensaio; o contato do anúncio só é copiado em C3. Harmonizada a espessura do risco com C2. [Rastreio](07-Manuscrito/INTERPOSICAO-2A-RASTREIO.md) separa ficção, evidência e contraprova. Sem leitores humanos, reconhecimento de risco no campo ou novo gate.

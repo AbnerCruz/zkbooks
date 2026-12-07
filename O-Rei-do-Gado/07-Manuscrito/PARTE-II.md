@@ -4,7 +4,7 @@
 
 ## 3. A chave e o dono
 
-Na primeira saída do trabalho depois daquele sábado, Lia encontrou o papel dobrado no bolso da calça. Era o rascunho que Cida lhe deixara refazer. A primeira anotação tinha um risco grosso; ao lado, a segunda dizia menos. O papel não ia para registro nenhum. Ainda assim, Lia teve vontade de endireitá-lo antes de guardar. No dia da visita, tinha achado feio escrever que uma coisa não estava confirmada. Agora o que lhe parecia feio era pensar que poderia ter deixado a primeira resposta.
+Na primeira saída do trabalho depois daquele sábado, Lia encontrou o papel dobrado no bolso da calça. Era o rascunho que Cida lhe deixara refazer. A primeira anotação tinha um risco fino; ao lado, a segunda dizia menos. O papel não ia para registro nenhum. Ainda assim, Lia teve vontade de endireitá-lo antes de guardar. No dia da visita, tinha achado feio escrever que uma coisa não estava confirmada. Agora o que lhe parecia feio era pensar que poderia ter deixado a primeira resposta.
 
 Voltou ao mural do bairro e leu outra vez o aviso que vira no sábado: área disponível para criação. A direção abreviada ainda não lhe dizia onde começava a área, nem o tamanho que tinha. Desta vez leu o número escrito miúdo sob o nome e o copiou. No comércio da esquina, pediu licença para usar o telefone do balcão. O homem que atendeu explicou que se tratava de um terreno perto da estrada de baixo. Estava por ali, esperando a entrega de uma peça. Podia passar no comércio, se fosse rápido.
 

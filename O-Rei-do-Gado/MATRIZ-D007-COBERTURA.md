@@ -7,7 +7,7 @@ A comparação independente original de README, D007 e manuscrito foi feita por 
 
 | Domínio | O que já existe para o leitor | Fronteira ainda aberta |
 |---|---|---|
-| 1. Zero e relações | C1–2, ficha de ingresso e laboratório do zero: interesse, recusa, ida/volta, confirmação e autoridade. | A troca com limites e a reputação têm pesquisa, mas precisam de crivo antes da cena 2A; persistem acesso sem rede e exploração sem presumir intenção. |
+| 1. Zero e relações | C1–2, ficha de ingresso e laboratório do zero: interesse, recusa, ida/volta, confirmação e autoridade. | A [cena 2A](07-Manuscrito/PARTE-I.md#2a-antes-de-soltar-o-papel) põe a troca com limites em ficção; persistem acesso sem rede, reputação e como reconhecer exploração sem presumir intenção. |
 | 2. Capital | C5 e ficha de orçamento: piso de saldo, gasto x oportunidade, choque, aquisição sem receita e entrada posterior ao vencimento. | A aritmética fictícia não confirma acesso a renda/crédito nem ensina em profundidade alternativas institucionais, condições, custo completo e negociação por contexto. |
 | 3. Terra e estrutura | C3–4A, croqui, janela de suporte, ficha SC e laboratórios: água, sombra, passagem, uso, autoridade e datas. | Contrastar instrumentos agrários por contexto, estrutura e conservação com acompanhamento qualificado e capacidade real; exercícios não dimensionam imóveis. |
 | 4. Bovinos | C6/6A, mapas de anatomia e ficha de escolha acompanhada: categoria/objetivo, diferença entre grupo e indivíduo, registro e observação. | Manejo e avaliação real acompanhados não foram validados; sem classificação de aptidão, comparabilidade local ou superioridade de raça. |
