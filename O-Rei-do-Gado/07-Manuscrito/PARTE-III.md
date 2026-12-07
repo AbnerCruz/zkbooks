@@ -84,7 +84,7 @@ Cida não tirou o nascimento da conta para deixar o total mais fácil. Também n
 
 Quando finalmente voltaram aos registros de desmame daquele grupo, várias folhas tinham sido viradas no calendário da cozinha. O bezerro que Lia vira deitar perto da mãe já tinha passado por meses de acompanhamento. Havia registro dele vivo no ponto em que deixou de mamar. Uma das crias que ela só conhecia pelo número ainda tinha informação a conferir. A folha não permitia fechar todas as linhas num único resultado, e ninguém apertou as duas pontas para que coubessem.
 
-Cida afastou o caderno da cria e trouxe o registro da venda de um lote anterior, que já tinha saído da propriedade. Era outro lote, não aquele que vinham acompanhando. Restava um saldo a receber, e não havia lançamento que confirmasse a entrada desse dinheiro. Lia já tinha a boca aberta para perguntar quanto a venda rendera. Reconheceu a pergunta que vinha antes.
+Cida afastou o caderno da cria e trouxe o registro da venda de um lote anterior, que já tinha saído da propriedade. Era outro lote, não aquele que vinham acompanhando. O registro ainda mostrava um saldo em aberto. Dali não dava para confirmar se o dinheiro tinha entrado. Lia já tinha a boca aberta para perguntar quanto a venda rendera. Reconheceu a pergunta que vinha antes.
 
 — O que aconteceu até aqui?
 
