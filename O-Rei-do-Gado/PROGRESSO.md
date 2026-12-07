@@ -146,3 +146,7 @@ G5 aprovado em decisão posterior a G4: cinco rotas e quatro testes de mesa, sem
 ## 2026-12-07 — ciclo 017, síntese e cenários adversos em revisão
 
 [Mapa de decisões G6](05-Metodo/G6-MAPA-DE-DECISOES-E-DEPENDENCIAS.md): seis famílias de decisão com alternativas, dependências verificáveis e pontos de recusa ou retorno. [Cenários G7](05-Metodo/G7-CENARIOS-ADVERSOS-E-CHECAGEM.md): seis verificações de mesa, incluindo contraste entre ainda não assumir guarda e já ter responsabilidade. A unidade de análise é o caso estipulado e a rubrica, não desempenho de leitor. Parecer independente ainda pendente. Nenhum manuscrito ou novo portão aprovado neste checkpoint.
+
+### Ciclo 017 — decisão formal G6
+
+[Aceite G6](05-Metodo/AUDITORIA-G6-G7.md#g6--decisão-positiva): seis decisões rastreadas, alternativas não lineares e recusa/retorno. Sem prometer aptidão. G7 segue separado.

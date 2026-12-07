@@ -1,0 +1,3 @@
+# Auditoria G6 e G7 | Síntese e método pecuário
+## G6 — decisão positiva
+No checkpoint `9188062b15674a0db111970e9c1b54d0b745a3c9`, a revisão independente Sol médio conferiu o [mapa de dependências](G6-MAPA-DE-DECISOES-E-DEPENDENCIAS.md). São seis famílias distintas com fontes, pré-requisitos, escolha verificável e alternativa. O mapa não confunde preparar com assumir guarda, condiciona expansão a capacidade incremental e permite manter, ajustar fase, sair ou adiar. Uma obrigação anterior não desaparece quando não se pode assumir outra. Evidência e ponto de recusa são explícitos; não há diretriz de compra, investimento, diagnóstico ou protocolo seguro validado. G6 aprovado como síntese documental, após G5. G7 fica em decisão separada.
