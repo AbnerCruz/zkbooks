@@ -12,6 +12,8 @@ Para praticar antes de avançar, há fichas curtas: [como buscar a primeira opor
 
 Também há fichas sobre [como ler anatomia e registros](FICHA-ANATOMIA-E-REGISTROS.md), [o caminho entre oferta e recebimento](FICHA-OFERTA-ATE-RECEBIMENTO.md) e [quatro verificações de documentos em SC](FICHA-QUATRO-PERGUNTAS-SC.md).
 
+Para comparar fases, use [o animal mudou de lugar. Foi vendido?](FICHA-CADEIA-SEM-LUCRO-FANTASMA.md). A ficha separa transferência interna, estoque, faturamento e caixa.
+
 Para fazer contas com calma, use [o orçamento antes da primeira compra](FICHA-ORCAMENTO-PRIMEIRA-DECISAO.md) e [quanto custa uma cria](FICHA-QUANTO-CUSTA-UMA-CRIA.md). A [janela de suporte](FICHA-JANELA-DE-SUPORTE.md) compara pasto, água e cuidado no mesmo intervalo. Para preparar perguntas ao responsável, consulte [antes da chegada](FICHA-ANTES-DA-CHEGADA.md).
 
 Na [ficha de escala e continuidade](FICHA-ESCALA-E-CONTINUIDADE.md), compare quanto cabe em um turno quando o trabalho cresce e o que continua pendente quando alguém falta.
