@@ -442,3 +442,7 @@ Revisão Sol indicou dois percursos na abertura: seguir a ficção, ou ir ao Gui
 ## 2026-12-07 — ciclo 062, meios diferentes provam coisas diferentes
 
 No [laboratório maduro](07-Manuscrito/LABORATORIO-OPERACAO-MADURA.md), dois fornecedores no papel usam a mesma equipe, e contratar serviço com aceite do turno não é comprar equipamento sem operador. Sol refez o caixa com e sem recebimento: 61 ou falta 14 no serviço; 27 ou falta 48 na compra. Aceite só até o dia 6 não cobre o dia 8. Na [ficha de SC](07-Manuscrito/FICHA-QUATRO-PERGUNTAS-SC.md), o mesmo contorno passa de resultado cartográfico a manifestação de localização, não a autorização. As duas variantes passaram crivo de mesa. Sem contratação, consulta individual, retorno de dinheiro, uso de norma num caso real ou novo gate.
+
+## 2026-12-07 — ciclo 063, comparar o laudo não estabelece acesso do lote
+
+[Ficha C5](07-Manuscrito/FICHA-BASE-DO-LAUDO-E-LOTE.md) (`6dcf0f7`) integrada após crivo Sol. Antes do adendo, os denominadores dos dois números iguais diferem; depois, a base do papel anterior é corrigida para comparar apenas os materiais amostrados. A folha datada desvincula Lua da coleta e deixa a destinação do produto em aberto. O gabarito não propõe dose, dieta, coleta ou avaliação clínica. Nada foi aplicado em campo; a edição integral segue sem aprovação.
