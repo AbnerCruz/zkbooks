@@ -46,3 +46,7 @@ A coordenação apontou edição independente OCLC 2209256 e alertou que o arqui
 ## Balanço atualizado
 
 C001–C016: 16 referências únicas incluindo as 3 histórias da mesma edição como unidades de análise, não contadas como edições adicionais. Leitura integral efetiva: três histórias da edição 1930; restante (prefácio e materiais editoriais ou outras edições) não lido. Nenhum estudo acadêmico localizado. Seis críticas/resenhas são recepção editorial, com perspectivas divergentes. Sem saturação; continuidade requer auditoria de catálogo independente e pesquisa histórica de edição/folhetos.
+
+## Tentativa de validar o número OCLC em catálogo externo
+
+2026-12-07: busca por `OCLC 2209256 George Clason Richest Man Babylon Other Stories 1930 WorldCat` e variante do título encontrou a entrada da edição na Wikisource/Commons; não trouxe página independente de catálogo. Tentei abrir `https://search.worldcat.org/title/2209256` e `https://www.worldcat.org/title/2209256`, mas o navegador web retornou erro de acesso para ambas. Portanto **OCLC 2209256 está listado nos metadados do Wikisource/Commons, mas ainda não foi validado diretamente pelo WorldCat**. Folha de rosto, copyright de 1930, sumário e escopo das três histórias estão confirmados no fac-símile/transcrição. Próxima ação: verificar em catálogo de biblioteca independente (WorldCat com acesso alternativo, catálogo da University of Wisconsin–Madison, LC ou Open Library/authority records) e registrar o resultado.
