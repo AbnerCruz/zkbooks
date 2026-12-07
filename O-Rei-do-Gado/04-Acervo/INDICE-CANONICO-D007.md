@@ -2,7 +2,7 @@
 
 **Recorte fechado em `7555c6b391e60f1b07b2d766df10b01c2d4ba8cc`.** Este arquivo reúne o catálogo nomeado; não substitui os dossiês nem declara cumprimento da meta de 1.050, leitura de tudo ou saturação de qualquer domínio. São **108 identidades documentais registradas neste recorte**: **77** do núcleo formal histórico, **19** do lote D/E conferidas como identidades distintas desse núcleo, e **12** referências primárias adicionais de D007 com localizador e acesso comprovados por registro no repositório. As duas últimas parcelas ficam separadas do piso formal de 77 para que a revisão independente possa validá-las ou reclassificá-las sem alterar o histórico. São artigos, documentos, obras, registros, bases e metadados, **não 108 estudos nem 108 leituras**. O catálogo não afirma que não existam outras fontes utilizadas pelo projeto.
 
-**Atualização:** o total corrente é 120; ver [nove ingressos primários](#ingressos-055) e [três recortes literários](#ingressos-056). Os subtotais históricos abaixo não devem ser somados duas vezes.
+**Atualização:** o total corrente é 126; ver [nove ingressos primários](#ingressos-055), [três recortes literários](#ingressos-056) e [seis ingressos de SC/RS](#ingressos-065). Os subtotais históricos abaixo não devem ser somados duas vezes.
 
 **Navegação:** [L, M e P](#nucleo-lmp) · [Registros R](#nucleo-r) · [Lote D/E](#lote-dee) · [Adições D007](#adicoes-d007) · [Não somados](#nao-somados).
 
@@ -214,7 +214,7 @@ A cada referência corresponde uma partida verificável no arquivo indicado. “
 <a id="ingressos-056"></a>
 ## Três obras analisadas em recortes narrativos
 
-Cotejo no checkpoint `42e5e86c4e83d78099f666c18d49fc10078d9a84`, sem colisão com o catálogo/aliases. **Total corrente: 120 identidades: 60 A (em recortes), 33 R, 9 S, 18 M.** O subtotal 117 do ciclo 055 é histórico. Literatura passa de 8 a 11; demais domínios inalterados. As quatro entradas NT04–07 permanecem triadas e não foram somadas. Nenhum recorte é leitura de obra inteira ou evidência de aprendizado de leitor.
+Cotejo no checkpoint `42e5e86c4e83d78099f666c18d49fc10078d9a84`, sem colisão com o catálogo/aliases. **Subtotal após este lote: 120 identidades: 60 A (em recortes), 33 R, 9 S, 18 M.** O subtotal 117 do ciclo 055 é histórico. Literatura passa de 8 a 11; demais domínios inalterados. As quatro entradas NT04–07 permanecem triadas e não foram somadas. Nenhum recorte é leitura de obra inteira ou evidência de aprendizado de leitor.
 
 | ID | Obra e chave | Domínio / nível | Localizador e limite |
 | --- | --- | --- | --- |
@@ -223,3 +223,19 @@ Cotejo no checkpoint `42e5e86c4e83d78099f666c18d49fc10078d9a84`, sem colisão co
 | NT03 | [Daniel Defoe, Robinson Crusoe](https://www.gutenberg.org/files/70841/70841-h/70841-h.htm), exemplar Cosmopolitan Book Corporation, Nova York, 1920, Gutenberg 70841 | Literatura / A | Caps. XIV–XV, pp. 164–169 e 180–189, edição ilustrada por N.C. Wyeth; 1719 não é a edição lida. A travessia continental não foi demonstrada. |
 
 [Rastreio das três passagens e dos quatro candidatos não promovidos](../01-Investigacao-Literaria/D007-LABORATORIO-NARRATIVA-TRANSFERENCIA.md).
+
+<a id="ingressos-065"></a>
+## Ingressos de SC e dos recortes de mudança de escala
+
+Base `1f803d3d76cee025ea27ba702aa25d8567935300`. **Total corrente: 126 identidades: 64 A, 35 R, 9 S e 18 M.** Quatro recortes A e duas consultas R entraram depois de cotejo de identidade e texto; não são seis estudos independentes. Histórias passa a 13, Ciência agropecuária a 20, Economia a 31 e Habilidades humanas a 16. Não há leitura integral ou saturação declarada. O resumo de Lemos et al. fica apenas no dossiê enquanto o gráfico permanecer sem cotejo visual independente.
+
+| ID | Identidade e chave | Domínio / nível | Localizador e alcance |
+| --- | --- | --- | --- |
+| SCB01 | [Peron, Fauna do solo em sistemas de pastagens subtropicais de Santa Catarina](https://www.udesc.br/arquivos/cav/id_cpmenu/3029/Peron__2021_Disserta__o_16516737275099_3029.pdf#page=51), UDESC, 2021, 16516737275099_3029 | Ciência agropecuária / A | §3.1, Fig. 2 e T5. Amostra de mesofauna, não erosão ou adequação do solo. Workshop não somado. |
+| SCB03 | [Coimbra, Aspectos extrínsecos do comportamento de bebida de bovinos em pastoreio](https://repositorio.ufsc.br/handle/123456789/89821), UFSC, 2007, 123456789/89821 | Ciência agropecuária / A | §4.2 e §4.3.4, T4.2–4.3. Corredor aberto não torna o uso igual; eventos e duração não medem passagem humana. Anais relacionados não somados. |
+| SCA01 | [IFC Videira, Estágio Obrigatório do Técnico em Agropecuária](https://videira.ifc.edu.br/tecnico-agropecuaria/estagio-obrigatorio/), campus + curso + página institucional | Habilidades humanas / R | “Orientações Gerais” e identificação da ficha. Organização, não destreza, vaga atual ou execução. Não é R024 (outro campus/objeto). |
+| SCA02 | [Faesc/Senar, Dia de Campo de corte em Araquari](https://sistemafaesc.com.br/senar/noticias/turma-da-ateg-bovinocultura-de-corte-encerra-atividades-com-troca-de-experiencias-e-avaliacao-de-resultados), registro publicado 11/05/2026 | Habilidades humanas / R | Corpo e legendas; evento observado conforme organizador, não prática individual ou competência. Não é R032/R033. |
+| DL01 | [Matte, Vulnerabilidade, capacitações e meios de vida dos pecuaristas de corte](https://lume.ufrgs.br/bitstream/10183/79026/1/000892658.pdf#page=104), UFRGS, 2013, 10183/79026 | Histórias / A | §6.2, pp. 101–103, relatos de perda e venda separados no tempo. Mesmas 60 entrevistas de artigos associados não ganham linhas adicionais; DCU01 é pesquisa de outro período, não réplica testada. |
+| DL02 | [Schopf, dissertação Unipampa](https://repositorio.unipampa.edu.br/jspui/handle/riu/6241), 2020, riu/6241 | Economia / A | §2.1 e T2–3. Distribuições por classe, duas datas, sem pareamento individual explícito. URLs PDF/API são rotas do mesmo objeto. |
+
+[Rastreio SC](../03-Investigacao-Pecuaria/D007-B-O-QUE-A-MEDIDA-MOSTRA-SC.md) · [Rastreio longitudinal](../03-Investigacao-Pecuaria/D007-E-DOIS-ANOS-SEM-INVENTARIO-PAREADO.md).
