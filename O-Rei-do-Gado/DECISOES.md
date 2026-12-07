@@ -1,0 +1,6 @@
+# Registro de decisões
+- D001 — 2026-12-07 — Aprovado pelo leitor: investigação literária/pedagógica antes do método próprio; pesquisa pecuária expansiva antes da síntese e redação; zero absoluto; obra humanista; acervo rastreável; validação.
+- D002 — 2026-12-07 — Aprovado pelo leitor: princípio da cozinha, autonomia e ferramentas de raciocínio em vez de mera prescrição.
+- D003 — 2026-12-07 — Decisão operacional: diretório isolado na main; preservar outros projetos; privacidade por se tratar de repo público; não publicar dados pessoais. Título provisório.
+- D004 — 2026-12-07 — Decisão operacional: metas de referência indicativas; distinguir descoberta, acesso, leitura, análise e utilização. Revisão da qualidade e cobertura antes de fechar cada fase.
+- D005 — 2026-12-07 — Decisão operacional: delegação por fases com portões, modelos, rastreabilidade e coordenação. Permitir aprofundamento e reorganização justificada sem antecipar conclusões. Não há aprovação de conteúdo ainda não pesquisado.
