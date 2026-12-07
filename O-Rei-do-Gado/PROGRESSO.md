@@ -326,3 +326,7 @@ O [estudo de continuidade](03-Investigacao-Pecuaria/D007-E-CONTINUIDADE-DOCUMENT
 ## 2026-12-07 — ciclo 044, o que uma revisão de cuidado consegue afirmar
 
 [Registros de prevenção](03-Investigacao-Pecuaria/D007-C-REGISTROS-DE-PREVENCAO.md) (`5e06383b`) contrastam seis explorações leiteiras observadas uma vez e estudo de avaliações repetidas em corte; indicador agregado não substitui item não verificado nem permite recálculo de denominador indisponível. Na bancada, encerrar uma pendência no local A não confirma outra janela ou local B, e uma lacuna nova não invalida a observação antiga. Cotejo independente conferiu métodos/amostras, sem usar a célula individual não reaberta. Não é protocolo, recomendação clínica, validação com leitores ou fechamento de gate.
+
+### Continuação do ciclo 044 — duas bases primárias de patrimônio
+
+O relato de cria em São Joaquim foi cotejado por pesquisador distinto em duas apresentações da mesma publicação: mapeamento, apoio, infraestrutura e papéis, sem caixa por datas nem efeito causal de uma prática. A coordenação conferiu no estudo de Camapuã T1–4 que o recorte é de 2009 com custos anuais e projeções agregadas, não liquidez por data. A prosa da p. 87 chama 20,47% de superior a 21,81%; números não sustentam a comparação e ficam fora de qualquer tabela didática de atividades. Sem parecer de investimento, transmissão do patrimônio ou validação aplicada.
