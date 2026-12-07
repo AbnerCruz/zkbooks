@@ -1,0 +1,14 @@
+# Auditoria G2 | Síntese crítica, 2026-12-07
+
+**Decisão: aprovado no recorte de ciência da aprendizagem**, depois de G1 e de parecer independente em Sol médio no commit `640125cab39db7378f569fb0ff0b4144d270af3f`. O parecer auditou os ciclos 007–011 e localizou uma divergência interpretativa no experimento imediato de Corral; corrigida nesta entrega. Nenhum teste do livro ou de aplicação no campo foi realizado. Não é aprovação de G3 nem início de manuscrito.
+
+**Contagem do recorte:** duas meta-análises aprofundadas (P001 e P008, já existentes) e nove publicações primárias examinadas em recortes: Wong 2023; Gick & Holyoak; Needham & Begg; Catrambone & Holyoak; Corral et al.; Wong et al. 2019; Johnson & Read; Kalyuga et al.; Atkinson et al. Não somar participantes das revisões aos estudos nem contar os mesmos aprendizes de dois experimentos como replicação. A expansão dos IDs não torna os estudos leituras integrais. Esta é a cobertura do parecer, não estimativa de todo o acervo.
+
+| Critério | Conclusão e condição |
+|---|---|
+| Compreensão/recordação | [P001 e P010](CICLO-007-DESFECHOS.md). P001 encontra efeitos médios favoráveis à narrativa, com heterogeneidade alta e sinal de viés, sobretudo em memória. A comparação de desfechos não demonstra equivalência ou superioridade e não mede ação. |
+| Aplicação com pista versus seleção | [P011–P012](CICLO-008-TRANSFERENCIA-SEM-PISTA.md) e P010. Mesmo sem pista no alvo, houve orientação/treino anterior. A constatação é seleção local em problemas escritos, não resolver sem orientação em qualquer circunstância. |
+| Contraprova imediata e tardia | [P013–P014](CICLO-009-RETENCAO-E-CONTEXTO.md) e [Wong et al. 2019](CICLO-010-SINTESE-PROVISORIA.md). Diferenças de contexto e aviso impedem combinar resultados diretamente. Corral Exp. 2: diferença nominal não confiável (p=0,062); itens repetidos de Exp. 4 não são transferência. Ausência de diferença detectável não prova equivalência. |
+| Rejeitar analogia e adaptar ajuda | [Johnson & Read e teste candidato](CICLO-010-SINTESE-PROVISORIA.md), [P008, Kalyuga, Atkinson](CICLO-011-AJUDA-POR-TAREFA.md). Conhecimento prévio e tarefa mudam os efeitos; o caso-armadilha não isola abstenção, e não há limiar individual/cronológico para retirar ajuda. |
+
+**Limites e riscos na passagem:** universitários e problemas escritos são frequentes; alguns estudos têm amostras pequenas, correções guiadas, perdas de seguimento ou objetivo avisado. Revisões têm grande heterogeneidade. Falta teste de leitores rurais iniciantes e validação de ação prática: lacuna crítica para prometer eficácia, não para concluir esta síntese com incerteza explícita. Não experimentar com dinheiro, saúde, segurança ou decisões irreversíveis. Proceder a G3 apenas para propor e testar a estrutura de mecanismos; não começar capítulos.

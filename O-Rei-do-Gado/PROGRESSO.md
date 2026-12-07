@@ -101,3 +101,7 @@ Sem esperar nova rodada marcada, as três trilhas Luna avançaram: [recepção f
 ## 2026-12-07 — ciclo 012, decisão formal G1
 
 [Relatório e parecer independente](01-Investigacao-Literaria/AUDITORIA-G1.md#decisão-de-passagem--ciclo-012-2026-12-07): G1 aprovado no recorte descritivo de mecanismos narrativos candidatos, com cinco unidades fundadoras e cinco comparáveis consultadas integralmente por unidade, contrapontos e limites de leitura. Não confundir suficiência temática com exaustão ou demonstrar efeito em leitores. Os checkpoints anteriores permanecem. A retirada do bloqueio G1 libera a avaliação formal de G2, não a redação. A análise pedagógica e pecuária segue imediatamente; não houve revisão, integração ou edição do livro.
+
+### Ciclo 012 — decisão formal G2
+
+[Auditoria e decisão G2](02-Investigacao-Pedagogica/AUDITORIA-G2.md) publicadas após G1. Foram auditadas, no recorte, duas meta-análises e nove publicações primárias; a revisão corrigiu a interpretação da diferença imediata de Corral Exp. 2 e precisou a leitura do fecho de Machado. Aprovar a síntese não comprova eficácia do livro. G3 em elaboração de hipóteses e critérios, enquanto G4/G5 seguem em paralelo; sem manuscrito.
