@@ -380,3 +380,7 @@ Exportados e entregues PDF A5 de 181 páginas e EPUB a partir de `1f5ec26eabaa5b
 ## 2026-12-07 — ciclo 052, vender de outro modo não é trocar quem decide
 
 [Escala e gestão documentadas](03-Investigacao-Pecuaria/D007-E-PASSAGEM-ESCALA-E-GESTAO.md) (`fbc01cc`) cotejado nas duas publicações primárias. Em Jaguarão, 6/5/9 são expectativas entre 20 entrevistados sem contar filhos, não transições verificadas, nem resultados para 22 famílias ou 31 entrevistas. Em Rosário, as notas dos compradores comprovam mudança de canal e de modalidade de venda entre os recortes de 2015–2018 e 2019–2024. A quinta geração ainda é descrita na gestão e a sexta já trabalha, mas a passagem de decisão, o patrimônio e a cobertura na ausência não foram documentados no artigo. Sem promover ao censo, validar em campo ou fechar gate.
+
+### Continuação do ciclo 052 — a retomada não depende de quem viu a cena
+
+[Ficha de recado](07-Manuscrito/FICHA-UM-RECADO-QUE-OUTRO-CONSEGUE-USAR.md) (`140586a`) integrada após [teste cego de mesa](05-Metodo/D007-TESTE-CEGO-RETOMADA.md). Um agente entregou um bilhete e outro retomou sem acesso ao caso original; após registrar a primeira resposta, um documento limitado alterou apenas a guarda daquela janela. Um terceiro agente recebeu um bilhete sem datas e não conseguiu retomar sem perguntar, como esperado. A rodada não mede aprendizagem humana, segurança no campo ou fechamento de gate.
