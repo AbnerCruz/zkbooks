@@ -338,3 +338,5 @@ O relato de cria em São Joaquim foi cotejado por pesquisador distinto em duas a
 ## 2026-12-07 — ciclo 046, contexto econômico e documental de Santa Catarina
 
 [Lote Contexto 02](04-Acervo/D007-LOTE-CONTEXTO-02.md) (`867c51e`): doze candidatos, quatro recortes analisados e oito triados, sem elevar a contagem canônica de 108. Na edição de 2025, a faixa de 1–2 animais destinados a abate inspecionado representa 37,9% dos produtores e 2,1% das cabeças; Chapecó e Tubarão trocam de ordem ao mudar a coluna de destino. O total da faixa de 1–10 na prosa não foi reconciliado com o denominador da T14. Autorização, entrega, registro financeiro e dinheiro disponível são estados distintos. Cotejo dos quatro recortes em andamento, antes do uso no texto prático. Nenhuma validação humana ou mudança de gate.
+
+**Cotejo do lote:** segundo pesquisador reabriu Figura 3 (p. 127) e T15 (p. 128), ambas as consolidações CONFAZ, o decreto histórico de SC e o CAF consolidado. Corrigido o objeto do cancelamento (o registro, não o fato físico) e delimitada a DAP da Portaria 523/2018. Sem extrapolar para coortes de anos anteriores ou vigência numa operação concreta.
