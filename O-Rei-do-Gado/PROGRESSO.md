@@ -446,3 +446,7 @@ No [laboratório maduro](07-Manuscrito/LABORATORIO-OPERACAO-MADURA.md), dois for
 ## 2026-12-07 — ciclo 063, comparar o laudo não estabelece acesso do lote
 
 [Ficha C5](07-Manuscrito/FICHA-BASE-DO-LAUDO-E-LOTE.md) (`6dcf0f7`) integrada após crivo Sol. Antes do adendo, os denominadores dos dois números iguais diferem; depois, a base do papel anterior é corrigida para comparar apenas os materiais amostrados. A folha datada desvincula Lua da coleta e deixa a destinação do produto em aberto. O gabarito não propõe dose, dieta, coleta ou avaliação clínica. Nada foi aplicado em campo; a edição integral segue sem aprovação.
+
+### Continuação do ciclo 063 — segunda prova editorial entregue
+
+PDF A5 de 206 páginas e EPUB exportados de `bdbe59fc400dbfd43abf2b5d975f24e897e0421a` e entregues ao leitor como **minuta parcial em revisão**, no lugar da prova de 181 páginas para leitura nova. Dez capítulos, cinco interposições, 24 fichas e quatro laboratórios. As seis fichas novas e a abertura por percursos estão no arquivo. Conferidas páginas representativas do PDF, numeração, destinos internos, passagem da pergunta ao gabarito; 162 marcadores e 266 links. EPUB: 45 arquivos XML parseados, 254 destinos internos conferidos e zero inválidos. Não é teste em dispositivo do leitor, prova com humanos nem G9–G11. A passagem de prática sob supervisão para guarda real e a transição sustentada para grande escala/patrimônio seguem lacunas.
