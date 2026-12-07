@@ -116,3 +116,5 @@ As linhas iniciais abaixo registram as lacunas na abertura de D007. Os avanços 
 - [C7, prevenção por contexto](03-Investigacao-Pecuaria/D007-C-PREVENCAO-POR-CONTEXTO.md): distingue papel, versão, fato e finalidade, com contraprova de destino apenas cogitado e guarda preservada. Revisão focal, não orientação clínica ou classificação individual.
 
 - Em revisão de pesquisa: [B3 estrutura e responsáveis](03-Investigacao-Pecuaria/D007-B-CONSERVACAO-E-RESPONSAVEIS.md), [D10 reinvestimento](03-Investigacao-Pecuaria/D007-D-REINVESTIMENTO-E-PATRIMONIO.md), [E12 continuidade documentada](03-Investigacao-Pecuaria/D007-E-CONTINUIDADE-DOCUMENTADA.md). Não são novas fichas ao leitor ou provas de titularidade.
+
+- [C7, registros de prevenção](03-Investigacao-Pecuaria/D007-C-REGISTROS-DE-PREVENCAO.md): reabrir só a pendência afetada por nova informação ou nova janela; resultados de campo de terceiros não validam a ficha, clínica ou ação individual.
