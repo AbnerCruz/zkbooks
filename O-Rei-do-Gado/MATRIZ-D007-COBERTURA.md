@@ -96,3 +96,5 @@ As linhas iniciais abaixo registram as lacunas na abertura de D007. Os avanços 
 - Três lacunas da auditoria ganham exercícios para o leitor: [orçamento por data e reserva](07-Manuscrito/FICHA-ORCAMENTO-PRIMEIRA-DECISAO.md) (2), [perguntas antes da chegada](07-Manuscrito/FICHA-ANTES-DA-CHEGADA.md) (7) e [custo por matriz/cria, equilíbrio e prazo](07-Manuscrito/FICHA-QUANTO-CUSTA-UMA-CRIA.md) (8). Não fecham capital aplicado, prevenção em campo ou contabilidade real.
 
 - [Janela de suporte](07-Manuscrito/FICHA-JANELA-DE-SUPORTE.md) (3/5): mudar o menor recurso pode tornar outra confirmação necessária, sem recomendar capacidade de fazenda. Revisão focal de unidades e contas concluída.
+
+- [A1/A10, reciprocidade e limites](03-Investigacao-Pecuaria/D007-A-RECIPROCIDADE-E-LIMITES.md): treino em mesa distingue troca delimitada, pedido novo e ajuda sem equivalência, com pesquisa focal e limites da inferência. Não valida exploração nem liberdade de recusa reais.
