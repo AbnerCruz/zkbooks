@@ -18,6 +18,10 @@ Volte sem consultar suas primeiras respostas. Outro caderno, outro lote. Ana é 
 
 À tarde, Ana escreve: “Estou de volta. Assumo o acompanhamento a partir de agora. Não sei quem estava lá mais cedo.” Refaça as linhas **manhã**, **a partir da volta** e **situação da comunicação oficial**. O que permanece sem resposta?
 
+## Variante | O formulário não abriu
+
+Caso inventado e separado. A obrigação de comunicar é dada, não é uma classificação de ocorrências reais. Às 14h10, de fora da área, você vê quatro bovinos junto ao portão e observa um deles cair. Os quatro saem da sua vista. Não conhece os números de identificação nem o total do grupo. A localização está em dois cartões fictícios: município M e referência P. O formulário eletrônico não abriu. Neste caso, o cartão de canais oficiais oferece telefone do serviço oficial ou atendimento na unidade local. Não há confirmação de recebimento ou de cobertura do cuidado. Em três linhas, registre o que viu, o que faria no papel e o que segue sem confirmação.
+
 ---
 
 ## Gabarito | Abra somente depois da tentativa
@@ -27,5 +31,7 @@ Volte sem consultar suas primeiras respostas. Outro caderno, outro lote. Ana é 
 **Quando chega o recibo:** anotar “comunicação recebida pelo serviço oficial”, sem registrar resultado da avaliação ou liberação. A lacuna de cobertura segue aberta até que alguém capaz e autorizado confirme que assume ou retomou o cuidado, com tarefas, período e acesso definidos. O silêncio não demonstra abandono nem torna a tarefa do observador.
 
 **No outro dia:** a volta de Ana confirma acompanhamento **dali em diante**. A cobertura de manhã segue sem confirmação; a mensagem não retroage. O número do lote permanece desconhecido no relato enquanto não for conferido. O estado no serviço oficial continua “recebido”, não “encerrado”. Bruno não ganha responsabilidade de cuidado porque retransmitiu a mensagem.
+
+**Formulário que não abriu:** registrar hora, município e referência, espécie e alcance da observação: quatro visíveis, queda observada em um, grupo total e situação posterior desconhecidos. O canal alternativo vem do cartão do caso, sem entrar na área para completar dados. Tentativa de envio não confirma recebimento; recebimento não substitui avaliação nem comprova cobertura. No serviço público, o [MAPA indica telefone ou atendimento presencial quando o sistema não está disponível](https://www.gov.br/pt-br/servicos/notificar-suspeita-de-doencas-em-animais), em “Etapas”. A [Cidasc descreve os canais do serviço oficial catarinense](https://www.cidasc.sc.gov.br/defesasanitariaanimal/), em “Notificação”. Não verificamos se um campo eletrônico aceita ficar em branco.
 
 *Base: [C7 observação e encaminhamento](../03-Investigacao-Pecuaria/D007-C-PREVENCAO-OBSERVACAO.md), [C7 papéis e alcance da notificação](../03-Investigacao-Pecuaria/D007-C-PREVENCAO-POR-CONTEXTO.md), [C7 registro e período](../03-Investigacao-Pecuaria/D007-C-REGISTROS-DE-PREVENCAO.md) e [E12 mudança de função e limites do relato](../03-Investigacao-Pecuaria/D007-E-CONTINUIDADE-DOCUMENTADA.md). A variante está proposta, não foi testada com leitores. A ficha não demonstra continuidade em campo nem habilitação profissional.*
