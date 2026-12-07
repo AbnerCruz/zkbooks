@@ -114,7 +114,7 @@ Cida marcou a página com um pedaço de papel.
 
 — Quando a cria deixa de mamar. Aqui, quando chegar a hora desse lote, a gente vai registrar o que de fato aconteceu. O que você viu hoje é outra coisa.
 
-Outras visitas foram acontecendo, sem horário fixo. Em duas ocasiões Lia não conseguiu folga e não foi. Não anotou nada sobre o que teria visto se estivesse lá. Quando conseguia voltar, às vezes encontrava Raul ocupado e ficava na cozinha só conferindo cópias com Cida. Havia uma cria que já se levantava antes de a mãe se afastar e outra que, na lembrança dela, parecia sempre um pouco menor que as demais. Certa tarde, Lia perguntou quanto daquela diferença vinha dos pais. A pergunta saiu como se houvesse uma resposta que caberia no canto da página.
+Outras visitas foram acontecendo, sem horário fixo. Em duas ocasiões Lia não conseguiu folga e não foi. Não anotou nada sobre o que teria visto se estivesse lá. Quando conseguia voltar, às vezes encontrava Raul ocupado e ficava na cozinha só conferindo cópias com Cida. A data da cópia ficou no canto do papel, longe da anotação antiga. No intervalo que não conseguia conferir, Lia escreveu *sem observação confirmada*. Havia uma cria que já se levantava antes de a mãe se afastar e outra que, na lembrança dela, parecia sempre um pouco menor que as demais. Certa tarde, Lia perguntou quanto daquela diferença vinha dos pais. A pergunta saiu como se houvesse uma resposta que caberia no canto da página.
 
 — Tem a família da cria, tem a mãe que a gente viu, tem a data em que nasceu, tem o que ela encontrou pra comer — disse Raul. — Se eu quiser entender o crescimento, é essa história que levo pra conversa com quem me orienta. Pelo tamanho de hoje, sozinho, eu não separo uma coisa da outra.
 
