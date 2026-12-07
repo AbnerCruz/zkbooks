@@ -109,3 +109,7 @@ Sem esperar nova rodada marcada, as três trilhas Luna avançaram: [recepção f
 ## 2026-12-07 — ciclo 013, método candidato e bancada
 
 Passamos a usar seis subagentes quando as frentes independentes permitem; quatro Luna e dois Sol. [Matriz M1–M5](02-Investigacao-Pedagogica/G3-MECANISMOS-CANDIDATOS.md), [bancada de validação](02-Investigacao-Pedagogica/G3-BANCADA-DE-VALIDACAO.md) e [ensaio sintético](02-Investigacao-Pedagogica/G3-ENSAIO-SINTETICO.md) em revisão: oito respostas fictícias já foram classificadas para conferir a rubrica e corrigir ambiguidades; ninguém foi recrutado ou testado. P015–P018 receberam IDs estáveis no [acervo](04-Acervo/REFERENCIAS-RASTREAVEIS.md), sem dupla contagem. G3 não aprovado nesta publicação. A pesquisa pecuária segue em paralelo; sem manuscrito.
+
+### Ciclo 013 — decisão formal G3
+
+[Auditoria G3](02-Investigacao-Pedagogica/AUDITORIA-G3.md) aprova os cinco mecanismos como método candidato testável após revisão independente. A equipe explicitou as quatro fichas do ensaio sintético de oito respostas e tornou equivalente a pausa no contraste narrativo/expositivo. Sem teste em leitores e sem eficácia comprovada. Próximo portão é a investigação pecuária aplicada G4/G5, que já está em andamento; ninguém vai redigir capítulos antes das dependências.
