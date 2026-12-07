@@ -354,3 +354,9 @@ A [cena 2A](07-Manuscrito/PARTE-I.md#2a-antes-de-soltar-o-papel) (`5380129`) ent
 ## 2026-12-07 — ciclo 048, decisão e reparação em três escalas
 
 [Ficha de decisões reversíveis](07-Manuscrito/FICHA-LEITOR-DECISAO-REVERSIVEL.md) (`32ea959`) integrada à minuta após contraprova em mesa resolvida por pesquisador distinto do autor antes das respostas. Na primeira escala, separa horário de trajeto e de canal para devolver a vaga; nas demais admite adiar sem trocar o registro ou deslocar a equipe. A variante em que a versão não conferida já circula testa por que esperar calado deixou de ser a alternativa segura. Nenhum ensaio real, teste humano ou novo gate.
+
+### Continuação do ciclo 048 — ingresso real sem completar a biografia
+
+[Casos de ingresso rastreável](03-Investigacao-Pecuaria/D007-A-CASOS-INGRESSO-RASTREAVEL.md) (`8c82afd`) cotejados pelo texto original da UFRGS e da UFMG. São três depoimentos: um sobre cuidado e arrendamento em campo alheio; outro sobre compra durante trabalho na lavoura; e um sobre compra das primeiras duas bezerras e cuidado com repertório familiar. O uso do trecho da mãe é narrado após a compra e não confirma data anterior. Nenhum demonstra a passagem completa desde o zero, guarda formal ou resultado posterior. Publicado como pesquisa, não receita nem novo gate.
+
+Dois pareceres focais Sol confirmaram a distinção já incorporada na cena 2A: Lia vê o nome, mas só lê e copia o telefone em C3. Não avaliam a edição integral.

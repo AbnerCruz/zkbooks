@@ -11,3 +11,5 @@
 | A fita já não cobre o nome; nome ainda não é poder para ceder. | Ficção e costura com a abertura de C3. [D007 A, Instrumento 1](../03-Investigacao-Pecuaria/D007-A-INGRESSO-RELACOES-CAPITAL.md) e capítulo 3. | A cena não resolve autoridade, dados ou financiamento do terreno. O número do aviso não é lido, não se fala ao anunciante e não se antecipa a chave de C3. |
 
 **Crivo focal de continuidade:** a coordenação e um pesquisador distinto cotejaram C2, 2A e a abertura de C3. A cena delimita quem colocou e podia retirar o aviso da visita, registra a marca separada do rascunho e reserva o telefone para C3. Não atribui pressão ou cobrança à personagem sem fato. Sem teste com leitor humano, ato real ou aprovação de gate.
+
+**Revisão Sol (escopo literário):** um parecer sobre C2–2A–C3 confirmou a continuidade do sábado, da recusa e do rascunho. Os dois recomendaram manter só a leitura do nome na cena, reservando o telefone a C3. A versão no PR já preservava essa distinção; nenhum parecer avaliou o livro inteiro.
