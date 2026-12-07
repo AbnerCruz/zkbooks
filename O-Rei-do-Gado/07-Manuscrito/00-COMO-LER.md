@@ -6,6 +6,6 @@ Lia, Raul, Cida e os acontecimentos dos capítulos são ficção. As histórias 
 
 O livro não promete terra, renda ou uma cria. Também não substitui prática supervisionada, atendimento veterinário, avaliação jurídica ou verificação da autoridade competente. O propósito é ajudar a transformar vontade em uma decisão que o leitor consiga explicar, testar e, se necessário, recusar.
 
-**Leia a história** na sequência: Parte I, Parte II, Parte III, Parte IV. Não é preciso consultar fichas durante a leitura. Quando uma cena trouxer um problema parecido com o seu, use o [Guia de consulta](APENDICE-GUIA-DE-CONSULTA.md). Se quiser checar o que ficou, faça o [Caderno de decisões](CADERNO-DE-DECISOES.md) antes de abrir as [respostas comentadas](CADERNO-RESPOSTAS.md). Os exercícios usam situações fictícias, não fazem do leitor um profissional.
+**Leia a história** na sequência: [Parte I](PARTE-I.md), [Parte II](PARTE-II.md), [Parte III](PARTE-III.md), [Parte IV](PARTE-IV.md). Não é preciso consultar fichas durante a leitura. Quando uma cena trouxer um problema parecido com o seu, use o [Guia de consulta](APENDICE-GUIA-DE-CONSULTA.md). Se quiser checar o que ficou, faça o [Caderno de decisões](CADERNO-DE-DECISOES.md) antes de abrir as [respostas comentadas](CADERNO-RESPOSTAS.md). Os exercícios usam situações fictícias, não fazem do leitor um profissional.
 
 A edição é uma minuta rastreável. Revisão interna não é teste com leitores ou validação no campo.
