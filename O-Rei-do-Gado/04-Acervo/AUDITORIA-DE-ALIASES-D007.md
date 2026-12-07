@@ -16,5 +16,6 @@ Auditoria focal de outro pesquisador, baseada em `93f14cc3b438af88607c670c81399b
 | Formação rural, FP01–02 | FP01: PDF e HTML com PID S1984-66572003000200007 são o mesmo artigo. FP02: anais da SOBER em AgEcon 109217, DOI 10.22004/ag.econ.109217 e espelho RePEc são o mesmo trabalho. Não confundir com publicações Guimarães de outro ano, nem transformar fases do PER em estudos independentes. |
 | Recortes longitudinais, EML01–03 | DOI/Editora/PDF Embrapa são um artigo em EML01; RBZ/SciELO/DOI em EML02 são um artigo; handle UNESP/bitstream/capítulos são uma tese em EML03. Sobreposição de animais entre EML02 e EML03 não foi excluída. |
 | Operações pareadas, OP01–02 | Handle e PDF do programa de pós-graduação da UFRRJ = OP01. Infoteca e BDPA do Documento 154 = OP02; anais antecedentes de 2004 não contam como réplica, nem geram nova linha. |
+| Entrada em trabalho, IT01–02 | URL do PDF editorial e DOI REVER = mesmo artigo; páginas e UUID do PDF do IF Goiano = um único relatório, não um documento por visita. Não equivalem a Costa/Vale, PER ou notícias de oferta e visita. |
 
 Para promover uma ficha futuramente, registrar chave, edição, acesso legal, localizador, relação com fontes já fichadas e crivo. Distinguir uma unidade bibliográfica nova de evidência independente e da profundidade de leitura.
