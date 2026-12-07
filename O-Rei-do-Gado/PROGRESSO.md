@@ -264,3 +264,9 @@ Depois da auditoria de recorte, entraram as fichas de [anatomia e registros](07-
 ## 2026-12-07 — ciclo 033, janela de suporte e caminho dos documentos
 
 [B3/B5](03-Investigacao-Pecuaria/D007-B-LIMITE-SAZONAL.md) (`595e933`) após crivo Sol: o estudo do Cerrado mede desempenho em condições delimitadas, e o estudo do Pantanal estima suporte retrospectivo na mesma invernada, sem controle independente de cheia. No papel, as janelas só cobrem o que coincide: dias A = 1/2/4, B = 1/4/5/6; não se conclui capacidade de fazenda real. Diferença de área acessível não é perda física de terreno. A ficha [Quatro perguntas em SC](07-Manuscrito/FICHA-QUATRO-PERGUNTAS-SC.md) (`eb0c87d`) passou revisão independente e ensina onde uma prova serve e onde não serve, sem classificar imóvel ou movimentação. Atualizado o localizador IMA para distinguir a fonte histórica na ficha e o PDF datado na pesquisa.
+
+## 2026-12-07 — ciclo 034, orçamento, prevenção e custo chegam ao leitor
+
+Adicionadas fichas focais independentes de [primeira compra](07-Manuscrito/FICHA-ORCAMENTO-PRIMEIRA-DECISAO.md) (`f97af87`), [antes da chegada](07-Manuscrito/FICHA-ANTES-DA-CHEGADA.md) (`aa3294d`) e [custo da cria](07-Manuscrito/FICHA-QUANTO-CUSTA-UMA-CRIA.md) (`9413b44`). Revisão verificou conta no vencimento e reserva, dever de esclarecer o relato vago na origem ainda que a documentação seja confirmada, e zero crias como custo unitário indefinido, não zero. Quando 90 não saem, saldo 40 não elimina a falta de 50. São aplicações em papel novas, não novas cenas, indicação de compra ou testes com leitores.
+
+[Janela de suporte](07-Manuscrito/FICHA-JANELA-DE-SUPORTE.md) (`128fd5d`) também passou crivo focal: mesmo sabendo que 16 kg frescos não podem fornecer 18 kg secos úteis, ainda não se ordena a limitação nutricional com a de pessoas sem dado comparável; 9/18 e 2/3 são frações da bancada, não uma escala universal de risco.

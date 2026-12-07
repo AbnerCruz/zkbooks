@@ -12,4 +12,6 @@ Para praticar antes de avançar, há fichas curtas: [como buscar a primeira opor
 
 Também há fichas sobre [como ler anatomia e registros](FICHA-ANATOMIA-E-REGISTROS.md), [o caminho entre oferta e recebimento](FICHA-OFERTA-ATE-RECEBIMENTO.md) e [quatro verificações de documentos em SC](FICHA-QUATRO-PERGUNTAS-SC.md).
 
+Para fazer contas com calma, use [o orçamento antes da primeira compra](FICHA-ORCAMENTO-PRIMEIRA-DECISAO.md) e [quanto custa uma cria](FICHA-QUANTO-CUSTA-UMA-CRIA.md). A [janela de suporte](FICHA-JANELA-DE-SUPORTE.md) compara pasto, água e cuidado no mesmo intervalo. Para preparar perguntas ao responsável, consulte [antes da chegada](FICHA-ANTES-DA-CHEGADA.md).
+
 Os dez capítulos são a espinha dorsal. Esta minuta incorpora quatro cenas intercaladas: 4A no terreno, 6A nos registros do animal, 7A na decisão sobre reposição e 9A no caixa por datas. São parte da história, não a edição integral. A [diretriz D007](../D007-ESCOPO-INTEGRAL.md) amplia e aprofunda esta mesma obra. Revisão interna não é teste com leitores ou validação no campo.

@@ -1,0 +1,29 @@
+# Ficha do leitor | Antes da chegada
+
+Uma data combinada não resolve duas perguntas: **essa entrada está confirmada para esse lugar e finalidade?** E **quem cuida do animal se o plano falhar?** Você pode preparar as respostas no papel, sem marcar a retirada nem assumir a guarda.
+
+## Três perguntas para levar à conversa
+
+1. **De onde vem e para onde vai?** Qual é a origem efetiva do animal, como se confere sua identificação e de onde vieram os registros apresentados? Qual é o destino, a finalidade da movimentação e a data considerada? Uma foto ou um papel pode responder uma dessas perguntas sem responder as outras.
+2. **Quem confirma o que vale aqui?** Peça à unidade local do Serviço Veterinário Oficial orientação sobre o programa sanitário e os documentos vigentes para aquela origem, destino, finalidade e data. Em Santa Catarina, comece pelo [índice de trânsito da Cidasc](https://www.cidasc.sc.gov.br/defesasanitariaanimal/programas/vigilancia-sanitaria-animal-e-transito/transito-e-vigilancia-legislacao/). O médico-veterinário pode orientar o cuidado; a regra oficial de entrada se confere com o serviço competente. Não trate a confirmação de um documento como confirmação da movimentação inteira.
+3. **O que acontece se o acesso ou a pessoa escalada falhar?** Quem responde pelo cuidado, quem de fato aceitou substituir, em que período e por qual acesso permitido e confirmado? Um caminho no mapa não prova passagem. “Posso tentar” não é aceite. Uma alternativa de acesso para o cuidador também não autoriza mudar o destino do animal. Sem cobertura, adie a nova entrada; o cuidado de animais já sob guarda continua com quem responde por eles.
+
+**Se alguém notar uma mudança:** anote a data, o lugar, a identificação se conhecida, o que foi percebido, por quem, em qual intervalo e o que ficou fora de vista. Relate ao responsável, sem tentar completar o relato se aproximando do animal. Registre para quem encaminhou e o que a pessoa confirmou. Quando a comunicação oficial é obrigatória, ela não espera anuência nem diagnóstico; consulte o [canal oficial do MAPA](https://www.gov.br/pt-br/servicos/notificar-suspeita-de-doencas-em-animais).
+
+## Exercício | A ponte e a troca
+
+Uma fêmea ainda está sob os cuidados da origem. A pessoa interessada tem um registro de identificação e planeja a entrada para domingo. O papel mostrado, porém, cita um destino diferente do pretendido. Na véspera, a ponte do imóvel de destino fecha. Uma vizinha lê o pedido para cobrir a tarde, mas não confirma o aceite nem por onde entraria. Na origem, o cuidador diz que “notou algo diferente” e não deixou horário nem descrição do que viu.
+
+**Decida no papel:** o que você não confirmaria agora? Que pergunta levaria ao serviço oficial, ao cuidador da origem e à vizinha? O que muda se a unidade oficial confirmar que a documentação é aplicável ao destino pretendido naquele domingo?
+
+---
+
+## Gabarito | O que muda, o que fica
+
+Não combine a retirada. Peça ao serviço oficial a confirmação da origem, do destino, da finalidade, da data e do alcance da documentação. Ao cuidador da origem, peça que indique o animal, quando e onde ocorreu a observação e o que viu de fato. À vizinha, pergunte se ela assume a tarde e se tem acesso autorizado e transitável. A guarda atual na origem não muda por causa da conversa.
+
+Se a unidade confirmar a documentação para aquele movimento, marque **a dúvida documental resolvida no exercício**, não “entrada aprovada para acontecer”. A interdição está confirmada; rota alternativa e aceite do cuidado não. Também falta descrever e encaminhar o relato da origem pelo responsável competente antes de decidir uma entrada nova. A frase vaga não é diagnóstico nem basta para classificar comunicação oficial obrigatória; quando esta se aplica, não aguarda autorização interna. Com a dúvida documental resolvida, concentre a preparação nessas lacunas. A entrada continua adiada. Quando uma resposta chega, risque só a dúvida que ela resolveu.
+
+*Rastreio: [D007 C, “O que se registra e a quem a informação se destina”](../03-Investigacao-Pecuaria/D007-C-PREVENCAO-OBSERVACAO.md), para relato, aceite e comunicação oficial; [D007 E11, “Fontes confrontadas” e “Bancada E11”](../03-Investigacao-Pecuaria/D007-E-TRANSITO-E-PROVA-DOCUMENTAL.md), para origem, destino, finalidade, vigência e alcance documental. Cenário fictício; não é lista completa de requisitos nem validação de uma entrada real.*
+
+Revisão independente focal de clareza e limites. Sem operação real, habilitação, teste com leitores ou decisão sanitária.

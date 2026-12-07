@@ -92,3 +92,7 @@ As linhas iniciais abaixo registram as lacunas na abertura de D007. Os avanços 
 - Após a auditoria de base, [anatomia e registros](07-Manuscrito/FICHA-ANATOMIA-E-REGISTROS.md) e [oferta a recebimento](07-Manuscrito/FICHA-OFERTA-ATE-RECEBIMENTO.md) passaram revisão focal e entraram no leitor (4/6 e 9/10). Não completam seleção acompanhada, eficácia externa, reinvestimento ou trânsito.
 
 - [B3/B5, limite sazonal](03-Investigacao-Pecuaria/D007-B-LIMITE-SAZONAL.md): distinguimos limite estimado/observado e coincidência de recursos no tempo. [Quatro perguntas em SC](07-Manuscrito/FICHA-QUATRO-PERGUNTAS-SC.md): quatro linhas de verificação podem mudar independentemente. Ambos crivos focais sem decisão aplicada.
+
+- Três lacunas da auditoria ganham exercícios para o leitor: [orçamento por data e reserva](07-Manuscrito/FICHA-ORCAMENTO-PRIMEIRA-DECISAO.md) (2), [perguntas antes da chegada](07-Manuscrito/FICHA-ANTES-DA-CHEGADA.md) (7) e [custo por matriz/cria, equilíbrio e prazo](07-Manuscrito/FICHA-QUANTO-CUSTA-UMA-CRIA.md) (8). Não fecham capital aplicado, prevenção em campo ou contabilidade real.
+
+- [Janela de suporte](07-Manuscrito/FICHA-JANELA-DE-SUPORTE.md) (3/5): mudar o menor recurso pode tornar outra confirmação necessária, sem recomendar capacidade de fazenda. Revisão focal de unidades e contas concluída.
