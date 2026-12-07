@@ -17,3 +17,16 @@ Amostras auditadas pelo revisor: identidade WorldCat de Clason, folha de rosto e
 Configuração aceita no Codex: três trilhas em `gpt-6-luna`, esforço `medium`, e revisão distinta em `gpt-6.2-sol`, esforço `medium`. A interface confirmou a criação dos agentes com esses parâmetros e não expôs telemetria independente de modelo ou esforço em execução.
 
 Retomar pelo acesso a Tahan via BibliON item 01099006 e biblioteca com exemplar identificado. Enquanto isso, comparar os registros de Clason de 1926, 1930 e 2002 com o acervo do Smithsonian e ampliar recepção e estudos pela frente de citações. Registrar resultados negativos e motivos de exclusão nas trilhas antes de pedir nova auditoria.
+
+## Reavaliação independente — ciclo 005, 2026-12-07
+
+A revisão Sol partiu do checkpoint 217298d e conferiu as fontes das três trilhas e os metadados públicos da amostra Record. A coordenação registrou o avanço da amostra e a leitura de II. Correções incorporadas: DOI de Ana Gomes Porto e referência distinta de Raffaini; anúncios de 22 e 29 de dezembro de 1938 registrados separadamente; identificação de Madison e Milwaukee; identificação do anúncio do produto RC02 sem atribuí-la aos exemplares avaliados; identificação da versão de RC01 por capítulos em vez de páginas não reproduzidas na ficha atual.
+
+| Critério | Atualização do ciclo |
+|---|---|
+| Leitura fundadora | Três histórias integrais em Denver 1930, dois capítulos integrais (I–II) e um parcial (III) em Record 2021. No leitor Record, II foi lido nas posições 20–23 antes do limite 25/243. A OverDrive alcança uma passagem posterior de III. Dois suportes de acesso ao mesmo recorte não são duas leituras integrais. |
+| Identidade e variantes | A971689/R124904 confirmam o título registrado em 1926 e a renovação de 1954. O scan C001 omite preliminares identificadoras e termina na p. 90 apesar do item anunciado p. 91. A revisão localizou diferença no fecho do conto de Dabasir entre Denver, p. 47, e C001, p. 70. Em Tahan, as versões de imprensa de 1929/1931 foram distinguidas do romance de 1938. |
+| Recepção e evidência contrária | A [rodada lusófona](RECEPCAO-LUSOFONA.md) inclui cinco registros novos (três páginas consultadas e dois resultados indexados) e reutiliza C021 e T001. O cotejo revê a alegação de silêncio sobre a sorte de Arkad: a objeção está no diálogo de 1930, embora não prevaleça na moral do personagem. |
+| Passagem | **G1 segue aberto.** O fim e as notas de III, os capítulos seguintes e o apêndice de Tahan aguardam exemplar com acesso autorizado. C001 exige identificação material, e a recepção exploratória ainda não permite justificar saturação. G2 permanece em triagem. |
+
+O Codex aceitou `gpt-6-luna` com esforço `medium` para as três trilhas e `gpt-6.2-sol` com esforço `medium` para revisão por agente distinto dos produtores. O retorno não expôs telemetria da execução individual. A revisão distinguiu o que examinou diretamente do que foi reportado pela coordenação.
