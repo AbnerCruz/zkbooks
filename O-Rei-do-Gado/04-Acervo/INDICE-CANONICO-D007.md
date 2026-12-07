@@ -2,7 +2,7 @@
 
 **Recorte fechado em `7555c6b391e60f1b07b2d766df10b01c2d4ba8cc`.** Este arquivo reúne o catálogo nomeado; não substitui os dossiês nem declara cumprimento da meta de 1.050, leitura de tudo ou saturação de qualquer domínio. São **108 identidades documentais registradas neste recorte**: **77** do núcleo formal histórico, **19** do lote D/E conferidas como identidades distintas desse núcleo, e **12** referências primárias adicionais de D007 com localizador e acesso comprovados por registro no repositório. As duas últimas parcelas ficam separadas do piso formal de 77 para que a revisão independente possa validá-las ou reclassificá-las sem alterar o histórico. São artigos, documentos, obras, registros, bases e metadados, **não 108 estudos nem 108 leituras**. O catálogo não afirma que não existam outras fontes utilizadas pelo projeto.
 
-**Atualização:** o total corrente é 126; ver [nove ingressos primários](#ingressos-055), [três recortes literários](#ingressos-056) e [seis ingressos de SC/RS](#ingressos-065). Os subtotais históricos abaixo não devem ser somados duas vezes.
+**Atualização:** o total corrente é 128; ver [nove ingressos primários](#ingressos-055), [três recortes literários](#ingressos-056) [seis ingressos de SC/RS](#ingressos-065) e [dois estudos de formação rural](#ingressos-067). Os subtotais históricos abaixo não devem ser somados duas vezes.
 
 **Navegação:** [L, M e P](#nucleo-lmp) · [Registros R](#nucleo-r) · [Lote D/E](#lote-dee) · [Adições D007](#adicoes-d007) · [Não somados](#nao-somados).
 
@@ -239,3 +239,15 @@ Base `1f803d3d76cee025ea27ba702aa25d8567935300`. **Total corrente: 126 identidad
 | DL02 | [Schopf, dissertação Unipampa](https://repositorio.unipampa.edu.br/jspui/handle/riu/6241), 2020, riu/6241 | Economia / A | §2.1 e T2–3. Distribuições por classe, duas datas, sem pareamento individual explícito. URLs PDF/API são rotas do mesmo objeto. |
 
 [Rastreio SC](../03-Investigacao-Pecuaria/D007-B-O-QUE-A-MEDIDA-MOSTRA-SC.md) · [Rastreio longitudinal](../03-Investigacao-Pecuaria/D007-E-DOIS-ANOS-SEM-INVENTARIO-PAREADO.md).
+
+<a id="ingressos-067"></a>
+## Ingressos de formação rural
+
+**Total corrente: 128 identidades: 66 A, 35 R, 9 S e 18 M.** Habilidades humanas: 18 identidades. As duas adições são análises de recortes primários após crivo independente, não leituras integrais nem prova de habilidade de campo.
+
+| ID | Identidade e chave | Domínio / nível | Localizador e limite |
+| --- | --- | --- | --- |
+| FP01 | [Costa e Vale, Avaliando efeitos do treinamento de metodologia na formação profissional rural](https://pepsic.bvsalud.org/pdf/rpot/v3n2/v3n2a07.pdf), rPOT 3(2), 2003, pp.153–184, PID S1984-66572003000200007 | Habilidades humanas / A | §§2.2–2.3 e §3. 234 egressos, 50 supervisores e 137 planos. Instrumentos distintos; atuação docente não é desempenho do aluno em tarefa agropecuária. |
+| FP02 | [Guimarães, Peres, Ambrósio e Canziani, Avaliação da eficácia de programa de formação de empreendedores e lideranças rurais no estado do Paraná](https://ageconsearch.umn.edu/record/109217/files/572.pdf), SOBER, 2008, DOI 10.22004/ag.econ.109217 | Habilidades humanas / A | Fase I, §3.2.1(e–f), T1. 108 comparecimentos no seguimento, uma anulação descrita no texto; sem painel completo publicado. Programa e negócio relatados, não competência de manejo observada. |
+
+[Rastreio das duas extrações](../02-Investigacao-Pedagogica/D007-FORMACAO-RURAL-O-QUE-FOI-OBSERVADO.md).
