@@ -506,3 +506,7 @@ A [operação madura](07-Manuscrito/LABORATORIO-OPERACAO-MADURA.md#duas-unidades
 ### Continuação do ciclo 072 — prova editorial de 231 páginas entregue
 
 Exportação PDF A5 e EPUB em `43f4f289`, **minuta parcial em revisão**: 42 unidades de leitura (inclui o ensaio de Silvano, cinco laboratórios, novas fichas e casos). Conferidos 183 marcadores e 300 links no PDF, dos quais 138 destinos internos válidos; o atalho da abertura abre “Antes de ter um animal”. No EPUB, 49 XML e 500 ligações internas de recursos ou âncoras sem destino inválido. Inspeção amostral de página do caso novo, vocabulário e tabela de turnos; a tabela começou página própria depois de uma quebra ruim. Os dois arquivos foram entregues no chat. Não testado no telefone do leitor, não é edição final nem aceite G9–G11. A orientação mais recente do proprietário foi aplicada: subagentes novos de pesquisa e revisão somente Sol alto, sem reativar configurações anteriores.
+
+## 2026-12-07 — ciclo 073, fronteiras explícitas em vez de chamar a prova de edição final
+
+[Parecer independente Sol alto](05-Metodo/D007-PARECER-POS-PROVA-231.md) priorizou a primeira responsabilidade exercida, a comparação de terra e nutrição sob mudança de fase e época, e a auditoria transversal na versão atual. Duas produções de mesa e um cotejo de fontes saíram para frentes separadas do mesmo modelo. Não há pessoa ou fazenda externa envolvida; o acervo e a matriz serão atualizados por resultado verificado, não por volume de tarefas.
