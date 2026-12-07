@@ -18,6 +18,8 @@ Se a pergunta é como comparar o que a operação já assume com o que uma ampli
 
 Para comparar perguntas antes de escolher como reproduzir, há uma [ficha de opções](FICHA-OPCOES-REPRODUTIVAS.md). Antes de comparar animais e sistemas, use a [escolha acompanhada](FICHA-ESCOLHA-ACOMPANHADA.md).
 
+Na [ficha de retomada](FICHA-RETOMADA-SEM-RESPOSTA.md), o responsável não responde. Pratique como registrar o que foi comunicado e o que ainda precisa de cobertura.
+
 Se quiser juntar as decisões, os **laboratórios** mudam mais de uma condição: [começar do zero](LABORATORIO-ZERO.md), [responder por um pequeno rebanho](LABORATORIO-PEQUENO-REBANHO.md) e [equilibrar uma operação madura](LABORATORIO-OPERACAO-MADURA.md). Você não precisa seguir as três situações como se fossem uma única trajetória. Em cada uma, responda antes de ler o gabarito.
 
 Os dez capítulos são a espinha dorsal. Esta minuta incorpora quatro cenas intercaladas: 4A no terreno, 6A nos registros do animal, 7A na decisão sobre reposição e 9A no caixa por datas. São parte da história, não a edição integral. A [diretriz D007](../D007-ESCOPO-INTEGRAL.md) amplia e aprofunda esta mesma obra. Revisão interna não é teste com leitores ou validação no campo.
