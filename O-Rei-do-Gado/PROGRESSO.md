@@ -410,3 +410,7 @@ Revisão Sol encontrou pontes que estavam só nas notas. A matriz agora aponta o
 ## 2026-12-07 — ciclo 057, três recortes literários e dois exemplos de acesso
 
 Após cotejo contra chaves e aliases, entraram [Franklin, Edgeworth e Defoe](04-Acervo/INDICE-CANONICO-D007.md#ingressos-056) como três obras analisadas em recortes, total de 120 identidades. Títulos alternativos de Franklin, edições não consultadas e apresentações de Edgeworth/Defoe não foram multiplicados; quatro NT triados ficam de fora. Em [Capital e travessia](03-Investigacao-Pecuaria/D007-A-CAPITAL-E-TRAVESSIA.md), os estágios de cadastro/proposta/retorno do MDA e a formação remota descrita pelo Senar foram anotados como bases oficiais de consulta, sem recomendar contratação, diagnosticar elegibilidade ou prometer emprego. Não foram adicionados ao censo nesta rodada. Sem revisão humana ou novo gate.
+
+### Continuação do ciclo 057 — achar a ficha sem interromper a história
+
+Revisão Sol indicou dois percursos na abertura: seguir a ficção, ou ir ao Guia por uma pergunta. A abertura conserva Vocabulário, Casos, Caderno e respostas; o Guia agrupa os vinte títulos de fichas e os quatro laboratórios já disponíveis. Teste mecânico: todo destino Markdown presente na abertura anterior continua na abertura ou no Guia. Mantido o rótulo de minuta parcial em revisão. Não é teste com leitores nem publicação integral.

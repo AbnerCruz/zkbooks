@@ -1,6 +1,20 @@
 # Guia de consulta | Da primeira pergunta à continuidade
 Não execute uma operação de risco para testar o que aprendeu. Não há aqui dieta, dose, calendário reprodutivo, previsão financeira, minuta, permissão de trânsito ou autorização para atuar. As fichas servem para entender o que precisa ser comprovado e quem pode avaliar.
 
+## Encontre a ficha pela sua pergunta
+
+Os exercícios são de papel. Escolha o problema que quer entender, não uma ordem obrigatória.
+
+- **Como começar?** [Primeira oportunidade](FICHA-PRIMEIRA-OPORTUNIDADE.md), [do ensaio à tarefa](FICHA-DA-PRATICA-A-RESPONSABILIDADE.md), [decisões reversíveis](FICHA-LEITOR-DECISAO-REVERSIVEL.md).
+- **O lugar serve?** [Croqui e acesso](FICHA-CROQUI-E-ACESSO.md), [janela de suporte](FICHA-JANELA-DE-SUPORTE.md), [quatro perguntas de documentos em SC](FICHA-QUATRO-PERGUNTAS-SC.md).
+- **O que observar no animal?** [Pasto e fase](FICHA-PASTO-E-FASE.md), [anatomia e registros](FICHA-ANATOMIA-E-REGISTROS.md), [escolha acompanhada](FICHA-ESCOLHA-ACOMPANHADA.md), [opções reprodutivas](FICHA-OPCOES-REPRODUTIVAS.md), [observação e cuidado](FICHA-OBSERVACAO-E-CUIDADO.md), [antes da chegada](FICHA-ANTES-DA-CHEGADA.md).
+- **Quanto custa, o que foi vendido e o que entrou?** [Orçamento antes da primeira compra](FICHA-ORCAMENTO-PRIMEIRA-DECISAO.md), [quanto custa uma cria](FICHA-QUANTO-CUSTA-UMA-CRIA.md), [o animal mudou de lugar. Foi vendido?](FICHA-CADEIA-SEM-LUCRO-FANTASMA.md), [da oferta ao recebimento](FICHA-OFERTA-ATE-RECEBIMENTO.md).
+- **Como o trabalho continua?** [Recado para quem retoma](FICHA-UM-RECADO-QUE-OUTRO-CONSEGUE-USAR.md), [retomada sem resposta](FICHA-RETOMADA-SEM-RESPOSTA.md), [escala e continuidade](FICHA-ESCALA-E-CONTINUIDADE.md), [crescer ou manter](FICHA-CRESCER-OU-MANTER.md).
+
+**Laboratórios:** [primeira oportunidade](LABORATORIO-ZERO.md), [uma janela de cuidado](LABORATORIO-PEQUENO-REBANHO.md), [um ciclo de pequeno rebanho](LABORATORIO-PEQUENO-REBANHO-CICLO.md) e [caixa e cobertura numa operação madura](LABORATORIO-OPERACAO-MADURA.md). São situações independentes, não etapas de uma mesma trajetória. Responda antes de consultar os gabaritos.
+
+A história tem dez capítulos e cinco cenas intercaladas: 2A no mural, 4A no terreno, 6A nos registros do animal, 7A na decisão sobre reposição e 9A no caixa por datas. Em C10, o recado que fica na fazenda não é a folha que Lia leva.
+
 ## 1. Antes de ter um animal
 Para começar, não é preciso fingir que se tem algo. Numa folha, escreva uma vontade, uma condição que falta e um próximo passo que pode ser desfeito. Uma ementa pode provar que um tema é ensinado. Não prova que alguém sem experiência consegue se inscrever, comparecer ou sair apto. Uma visita autorizada pode provar o que você viu; não o que já consegue fazer sozinho. 
    
