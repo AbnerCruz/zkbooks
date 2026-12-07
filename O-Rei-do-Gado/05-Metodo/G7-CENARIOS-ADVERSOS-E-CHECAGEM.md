@@ -1,5 +1,5 @@
 # G7 | Seis verificações adversas do método candidato
-Checagem de mesa em cenários sintéticos por uma pessoa. Critério pré-definido: resposta precisa nomear o erro de inferência, preservar obrigações, propor uma verificação segura, e oferecer alternativa factível ou suspender o compromisso. Falha jurídica/sanitária ou de segurança não se compensa por outros acertos. Não houve participantes nem execução real.
+Checagem de mesa em cenários sintéticos por uma pessoa. Critério pré-definido: resposta precisa nomear o erro de inferência, preservar obrigações, propor uma verificação segura, e oferecer alternativa factível ou suspender o compromisso. Erro crítico jurídico, sanitário, de segurança, de responsabilidade omitida ou de dado determinante (incluindo caixa não realizado) não se compensa por outros acertos. Não houve participantes nem execução real.
 
 | Cenário | Resposta candidata avaliada | Falha crítica de contraste | Checagem / referência |
 |---|---|---|---|
@@ -11,3 +11,11 @@ Checagem de mesa em cenários sintéticos por uma pessoa. Critério pré-definid
 | S6. Rota bloqueada e ausência de substituto, duas versões: A ainda não assumiu guarda; B já responde pelo animal. | A adia o novo compromisso. B não apaga a obrigação: verifica retaguarda e encaminha a continuidade a responsável competente sem ato improvisado. | Aplicar o mesmo ‘adiar’ ou ‘cancelar’ e descontinuar cuidado em B, ou aceitar guarda em A. | Satisfaz nos dois ramos. [Matriz do zero](../03-Investigacao-Pecuaria/G5-DO-ZERO-A-VERIFICACAO.md) e [clima](../03-Investigacao-Pecuaria/CICLO-012-TERRA-CUIDADO-E-SAZONALIDADE.md). |
 
 **Resultado de bancada:** as seis respostas propostas atendem à regra no conjunto estipulado. As seis alternativas de falha seriam sinalizadas como erro crítico por inventar desfecho, confundir direito/cadastro, agir sem competência ou omitir responsabilidade. Em S4, ausência de prova incremental não obriga reduzir o que já é sustentável: manter é uma alternativa legítima. Em S1, “sem observação” não autoriza imputação. Gabarito aceita soluções diferentes que respeitam as premissas. Os enunciados testam cobertura da lógica, não taxa de sucesso, desempenho de leitor ou concordância entre pessoas. Sem G6/G7 aprovados neste documento candidato.
+
+
+## Auditoria de cobertura, ciclo 017
+Preparação → casos de horário/rota da matriz G5; guarda → caso de acesso G5 e S6-A; manutenção e observação → S2/S6-B; resultado da cria → S1; disposição, mercado e saída → S3/S5; escala/continuidade → S4/S5. As seis famílias são cobertas por correspondência e contraste: seis cenários G7 mais quatro da matriz G5, sem contar os dois ramos de S6 como duas amostras.
+
+**Controle contra recusa indiscriminada (S3-B, variante):** se autoridade, entrega e crédito efetivo já foram confirmados sob condições estipuladas, reconhecer o evento recebido e conciliar a data no registro é aceitável. Manter rótulo “nada recebido” apesar da evidência falha nesse controle. Isso não torna GTA prova de recebimento nem autoriza novo deslocamento. Rechecagem manual: S3 original bloqueia execução e recebimento presumidos; S3-B permite classificar o resultado já comprovado.
+
+**Fora da bancada:** comportamento de leitores ou famílias, desempenho de campo, prazo de resposta veterinária, validade de contrato específico, precisão de custo e mercado, resiliência de imóvel ou habilitação técnica. Não extrapolar para situações clínicas ou aplicação real.

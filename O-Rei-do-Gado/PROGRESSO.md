@@ -150,3 +150,7 @@ G5 aprovado em decisão posterior a G4: cinco rotas e quatro testes de mesa, sem
 ### Ciclo 017 — decisão formal G6
 
 [Aceite G6](05-Metodo/AUDITORIA-G6-G7.md#g6--decisão-positiva): seis decisões rastreadas, alternativas não lineares e recusa/retorno. Sem prometer aptidão. G7 segue separado.
+
+### Ciclo 017 — decisão formal G7
+
+[Cobertura e checagem adversa](05-Metodo/G7-CENARIOS-ADVERSOS-E-CHECAGEM.md) receberam os complementos da revisão Sol. G7 aprovado como bancada, não como teste com pessoas ou validação de campo. G8 em arquitetura; sem manuscrito.
