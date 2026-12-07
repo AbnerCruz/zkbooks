@@ -14,3 +14,13 @@ Não é inventário exaustivo. A edição ou o DOI deduplicam; o tipo de acesso 
 | R009–R010 | [Jaguarão 2020](https://doi.org/10.1590/1806-9479.2020.213748) e [2023](https://doi.org/10.1590/1806-9479.2021.253400) | [C009](../03-Investigacao-Pecuaria/CICLO-009-ARRENDAMENTO-E-SAIDA.md); método e resultados em recortes. Artigos distintos, fontes correlatas, sem saída integral verificada. |
 
 Novo lote deve informar nível de acesso, localização e limite. Não inferir total do acervo por este recorte.
+
+## Identificadores complementares do núcleo G2
+Recortes analisados, não artigos integrais. P010–P018 são nove publicações primárias. P001/P008 são revisões separadas; não somar suas amostras às primárias.
+
+| ID | Identidade e localizador | Limite |
+|---|---|---|
+| P015 | [Wong et al. 2019](https://doi.org/10.1080/00220973.2017.1409185), pp.130–132, B010 | Transferência com semelhança anunciada; não confundir com Wong 2023/P010. |
+| P016 | [Johnson & Read 1996](https://escholarship.org/uc/item/04z8r06f), Tabela 1 p.646, B010 | Caso falso tem outra solução disponível; não é recusa isolada. |
+| P017 | [Kalyuga et al. 2001](https://doi.org/10.1037/0022-0663.93.3.579), Tabelas 1–2, B011 | Mesmos aprendizes; não são duas réplicas independentes. |
+| P018 | [Atkinson et al. 2003](https://doi.org/10.1037/0022-0663.95.4.774), Exp. 1, Tabela 2, B011 | Retirada de etapas não isolada no braço combinado; alvo continua em probabilidade. |

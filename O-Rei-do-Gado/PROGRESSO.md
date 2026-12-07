@@ -105,3 +105,7 @@ Sem esperar nova rodada marcada, as três trilhas Luna avançaram: [recepção f
 ### Ciclo 012 — decisão formal G2
 
 [Auditoria e decisão G2](02-Investigacao-Pedagogica/AUDITORIA-G2.md) publicadas após G1. Foram auditadas, no recorte, duas meta-análises e nove publicações primárias; a revisão corrigiu a interpretação da diferença imediata de Corral Exp. 2 e precisou a leitura do fecho de Machado. Aprovar a síntese não comprova eficácia do livro. G3 em elaboração de hipóteses e critérios, enquanto G4/G5 seguem em paralelo; sem manuscrito.
+
+## 2026-12-07 — ciclo 013, método candidato e bancada
+
+Passamos a usar seis subagentes quando as frentes independentes permitem; quatro Luna e dois Sol. [Matriz M1–M5](02-Investigacao-Pedagogica/G3-MECANISMOS-CANDIDATOS.md), [bancada de validação](02-Investigacao-Pedagogica/G3-BANCADA-DE-VALIDACAO.md) e [ensaio sintético](02-Investigacao-Pedagogica/G3-ENSAIO-SINTETICO.md) em revisão: oito respostas fictícias já foram classificadas para conferir a rubrica e corrigir ambiguidades; ninguém foi recrutado ou testado. P015–P018 receberam IDs estáveis no [acervo](04-Acervo/REFERENCIAS-RASTREAVEIS.md), sem dupla contagem. G3 não aprovado nesta publicação. A pesquisa pecuária segue em paralelo; sem manuscrito.
