@@ -424,3 +424,5 @@ Revisão Sol indicou dois percursos na abertura: seguir a ficção, ou ir ao Gui
 ## 2026-12-07 — ciclo 059, o terceiro papel não cria outro pagamento
 
 [Ficha D9](07-Manuscrito/FICHA-RECEBIMENTO-NAO-CONCILIADO.md) (`739a1ac`) incorporada após resposta cega Sol: 8 conciliadas e 16 sem conciliação no caso-base; nova entrada de 16 no dia 10 torna 24 conciliadas, sem retroagir ou somar menção repetida. A explicação distingue registro de caixa fictício e quitação formal. Sem orientação de cobrança, pesquisa em negócio real ou aceite de portão.
+
+[Ficha de orçamento](07-Manuscrito/FICHA-ORCAMENTO-PRIMEIRA-DECISAO.md#outro-caso--o-dinheiro-chegou-a-proposta-não-voltou): nova contraprova distingue saldo que muda depois do vencimento e documento que continua vencido. Em teste focal antes das respostas, Sol não retroagiu a proposta, preservou a reserva como parte do saldo e escolheu uma ação reversível sem compromisso. Prazo e cadastro são premissas do papel, não oferta, parecer individual ou resultado de crédito.

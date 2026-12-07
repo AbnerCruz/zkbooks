@@ -22,6 +22,12 @@ Enquanto isso, há dois usos possíveis para as mesmas 2 horas do dia 12. Uma de
 2. Refaça com um imprevisto: R$ 65 de despesa essencial no dia 10 do mês 2. Compare **aprender agora sem comprar** e **adiar sem comprometer dinheiro**. Quanto sobra no mês 2 se ela for à demonstração? Se em vez disso fizer o turno? Identifique o dinheiro gasto e o que ela deixaria de ganhar. Não dê preço ao aprendizado ou ao descanso que os dados não dão.
 3. Agora mude os fatos: Iara fez a demonstração apesar do imprevisto, não comprou o kit e a parcela só apareceu no extrato no dia 10 do mês 3. Surge outra oferta, de R$ 200 no dia 22. Uma atividade que usaria o kit foi confirmada e ocupa 2 h da janela de 3 h, sem receita. A decisão pode ser reaberta? E se a parcela ainda estivesse só anunciada? Compare sem tratar “cabe” como “tem de comprar”.
 
+## Outro caso | O dinheiro chegou. A proposta não voltou.
+
+Este quadro é independente das contas de Iara. No dia 8, Joice tem apenas a reserva que decidiu preservar. Seu cadastro consta ativo. No exercício, uma proposta não aceita vence no dia 9; não houve assinatura nem desembolso. Joice não aceita só para não perder a janela. No dia 12, entra o pagamento por um trabalho já feito. Não chega nova proposta.
+
+O que mudou no dia 12? O que continua vencido? Escreva uma ação reversível que ela pode fazer sem contar com a proposta. Perder a janela significa que dinheiro saiu da conta?
+
 ## Gabarito | Só depois da tentativa
 
 **Sem ação nova.** Mês 1: 100 + 1.100 − 1.020 = **180**. Mês 2: 180 + 1.050 − 1.000 = **230**. Mês 3: 230 + 1.120 − 1.040 = **310**. Na proposta inicial, no dia 12 só há R$ 230: 230 − 250 = **−20**. Esse negativo mostra R$ 20 que faltariam; não representa uma compra feita. Creditar hipoteticamente 140 no dia 20 faria a conta mostrar 120 depois, mas não haveria dinheiro suficiente no dia 12.
@@ -29,6 +35,8 @@ Enquanto isso, há dois usos possíveis para as mesmas 2 horas do dia 12. Uma de
 **Com o imprevisto.** Antes da escolha, no dia 12 restam 230 − 65 = **165**. Comprar faria faltar **85**. Observar custa 25 e deixa **140**; guardar e não assumir nada deixa **165**. Se escolher o turno, o caixa fica em 165 no dia 12 e só passa a **210** quando os 45 entram no dia 15. Ir à demonstração em vez de fazer o turno custa R$ 25 de fato e abre mão de R$ 45 de renda possível. Essa renda de que ela abre mão na comparação é **custo de oportunidade**, não cobrança. A diferença entre os saldos dos dois caminhos é 70, não uma despesa de 70. Os dois caminhos, e também não se comprometer, preservam a reserva neste caso.
 
 **Com os fatos novos.** Vindo da demonstração, 140 + 1.120 − 1.040 = **220** no mês 3 antes da parcela. Com os 140 efetivamente recebidos e a outra oferta, 220 + 140 − 200 = **160**. Sobram mais de R$ 100, e as 2 h cabem na janela confirmada. Sem receber, 220 − 200 = **20**: mesmo pagando o preço, a decisão derrubaria a reserva. Confirmar tanto o dinheiro quanto o uso permite reconsiderar, mas não obriga a comprar. Se houver despesa nova, data diferente ou falta de tempo, refaça a conta na data em que o dinheiro sairia.
+
+**No caso de Joice:** o dinheiro novo aumenta o saldo; não volta no tempo nem renova a proposta. O cadastro ativo não prometeu crédito. Sem aceite ou desembolso no caso, nenhuma despesa dessa proposta saiu; perder a janela não é débito. Joice pode registrar a entrada no orçamento, mantendo a reserva separada para comparar o saldo, ou usar os materiais de prática que já tem sem compromisso. [Capital e travessia](../03-Investigacao-Pecuaria/D007-A-CAPITAL-E-TRAVESSIA.md) separa os documentos e as datas. O prazo foi inventado e não diz qual vale para uma proposta real.
 
 *Base da estrutura:* [entrada, relações e caixa pessoal](../03-Investigacao-Pecuaria/D007-A-INGRESSO-RELACOES-CAPITAL.md), Instrumento 2: separar gasto de oportunidade e conferir o saldo na data, não só no fechamento. Os números desta ficha não são dados de pesquisa nem uma recomendação para as suas contas.
 
