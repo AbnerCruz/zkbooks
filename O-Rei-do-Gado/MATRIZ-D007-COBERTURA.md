@@ -98,3 +98,5 @@ As linhas iniciais abaixo registram as lacunas na abertura de D007. Os avanços 
 - [Janela de suporte](07-Manuscrito/FICHA-JANELA-DE-SUPORTE.md) (3/5): mudar o menor recurso pode tornar outra confirmação necessária, sem recomendar capacidade de fazenda. Revisão focal de unidades e contas concluída.
 
 - [A1/A10, reciprocidade e limites](03-Investigacao-Pecuaria/D007-A-RECIPROCIDADE-E-LIMITES.md): treino em mesa distingue troca delimitada, pedido novo e ajuda sem equivalência, com pesquisa focal e limites da inferência. Não valida exploração nem liberdade de recusa reais.
+
+- [Crescer ou manter](07-Manuscrito/FICHA-CRESCER-OU-MANTER.md) (10): atraso do maior comprador e ausência do executor testados separadamente em dois patamares. Ensina decisão de mesa, não sucessão aplicada, tamanho ideal ou aquisição.

@@ -14,4 +14,6 @@ Também há fichas sobre [como ler anatomia e registros](FICHA-ANATOMIA-E-REGIST
 
 Para fazer contas com calma, use [o orçamento antes da primeira compra](FICHA-ORCAMENTO-PRIMEIRA-DECISAO.md) e [quanto custa uma cria](FICHA-QUANTO-CUSTA-UMA-CRIA.md). A [janela de suporte](FICHA-JANELA-DE-SUPORTE.md) compara pasto, água e cuidado no mesmo intervalo. Para preparar perguntas ao responsável, consulte [antes da chegada](FICHA-ANTES-DA-CHEGADA.md).
 
+Se a pergunta é como comparar o que a operação já assume com o que uma ampliação custaria, abra [crescer ou manter](FICHA-CRESCER-OU-MANTER.md).
+
 Os dez capítulos são a espinha dorsal. Esta minuta incorpora quatro cenas intercaladas: 4A no terreno, 6A nos registros do animal, 7A na decisão sobre reposição e 9A no caixa por datas. São parte da história, não a edição integral. A [diretriz D007](../D007-ESCOPO-INTEGRAL.md) amplia e aprofunda esta mesma obra. Revisão interna não é teste com leitores ou validação no campo.
