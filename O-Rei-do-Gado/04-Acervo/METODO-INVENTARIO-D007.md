@@ -23,3 +23,5 @@ A revisão Sol do lote D/E conferiu três extrações e quatro pares de conflito
 ## Catálogo unificado, recorte auditado
 
 Consultar o [índice canônico D007](INDICE-CANONICO-D007.md): 108 registros identificados no recorte (77 históricos, 19 DEE, 12 documentos primários adicionais). O contraste de chaves e os subtotais e uma amostra de possíveis duplicatas foram revisados por Sol. Há 48 marcadas como analisadas em recortes, 33 parciais, nove resumos/registros e 18 triagens/metadados, por classe documentada do lote; consulta DEE pode ter avançado em trechos sem promoção automática. A meta indicativa de 1.050 permanece e o catálogo não pretende esgotar o material disperso.
+
+O [lote narrativo](../01-Investigacao-Literaria/D007-LABORATORIO-NARRATIVA-TRANSFERENCIA.md) acrescenta pesquisa sobre sete identidades candidatas, três analisadas em recortes e quatro triadas. A revisão focal do conteúdo não as incorpora automaticamente ao censo de 108; aguarda distinção canônica de edições, referências e aliases.

@@ -298,3 +298,11 @@ Três autores em branches separadas e duas revisões independentes: [zero](07-Ma
 ## 2026-12-07 — ciclo 039, perguntas na escolha acompanhada
 
 A [ficha de escolha acompanhada](07-Manuscrito/FICHA-ESCOLHA-ACOMPANHADA.md) (`a69065f`) mostra por que conferir que duas medidas são do mesmo animal muda o próximo passo, mas não prova método igual, adaptação ou aptidão. O revisor pediu que o gabarito não confunda número incluído, quem tem dado em cada etapa e trajetórias completas. O laboratório do zero foi respondido em mesa antes de abrir o gabarito; o revisor refez as contas e notou um objeto nomeado de forma inconsistente, corrigido para “ficha de amostra”. Sem teste com leitor humano, escolha real ou gate.
+
+## 2026-12-07 — ciclo 040, novo contraste narrativo
+
+[Recortes narrativos e transferência](01-Investigacao-Literaria/D007-LABORATORIO-NARRATIVA-TRANSFERENCIA.md) (`4aa0b06`) conferidos por Sol: concordância não mede mudança, arrependimento não é segunda tentativa, e sucesso em teste restrito não prova finalidade diferente. Três recortes analisados e quatro apenas triados; ainda fora da contagem canônica. Não reproduzimos vozes, enredos ou fórmulas como receita.
+
+Nova checagem mecânica do checkpoint `3224599` contra `1c1d0de`: 19 arquivos no projeto, 284 destinos relativos de Markdown verificados, nenhum arquivo faltante; não testa todas as âncoras ou links externos.
+
+Leitura em mesa às cegas do laboratório de pequeno rebanho confirmou a conta de matéria seca da amostra, os denominadores 3/4 e 2/3 e que rota com aceite só cobre uma janela. Nenhum problema material apareceu; isso não é validação humana, habilidade de campo ou licença.
