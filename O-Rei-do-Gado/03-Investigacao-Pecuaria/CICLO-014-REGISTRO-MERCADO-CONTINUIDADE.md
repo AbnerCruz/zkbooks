@@ -1,0 +1,12 @@
+# Ciclo 014 C | Registrar, ofertar, vender e receber
+O escopo é distinguir decisões, não escolher comprador, prever preços ou indicar investimento.
+
+| Fonte localizada | O que ajuda a separar | Limite |
+|---|---|---|
+| [Embrapa, fichas de controle, 2002](https://www.infoteca.cnptia.embrapa.br/infoteca/handle/doc/325393), pp. 11–12 e fichas de conferência | Inventário inicial, entradas, saídas e inventário final; verificar destino e se uma saída representa venda ou outro evento. | Ferramenta técnica, não prova de eficácia atual, dever jurídico ou validação de fazenda. |
+| [MAPA, SISBOV](https://www.gov.br/agricultura/pt-br/assuntos/sanidade-animal-e-vegetal/saude-animal/cgtqa/dpc/sisbov), descrição e ressalvas | Ficha interna, identificação de animal, certificação e GTA não são o mesmo. | Exigências dependem de regime/finalidade; não deduzir certificação, acesso a mercado ou adequação individual. |
+| [Christofari et al., leilões de bezerros gaúchos](https://www.scielo.br/j/rbz/a/zDgCs9rhctxF3Sqs6vHGvMw/?lang=pt), Métodos, resultados e Tabela 2 | Lances, preço por peso, lotes ofertados e lotes vendidos; associações mudaram com o período e intensidade de demanda. | Observacional, 2004–2006; não determina preço contemporâneo ou canal para uma cabeça em SC. |
+| [Pesquisa de coordenação da cadeia em MS](https://www.scielo.br/j/resr/a/dgYdy7HkZgQCMFKKNGYbsRx/?format=html&lang=pt), Método, quadros 2–3 | Pedido, entrega, pagamento prometido e recebimento; em relatos, “à vista” ainda podia envolver prazo. | Questionários não probabilísticos de 2010 e abate, não venda de bezerros em SC ou risco quantificado. |
+| [Etnografia de mobilidade patrimonial em terras gaúchas](https://www.scielo.br/j/rbcsoc/a/Dbn9shZPtFCsJj5RqW55gCP/?lang=pt), Método e trajetórias | Operação pecuária, terra e ativos fora da atividade têm papéis distintos; continuidade também depende de quem detém informações e autorização. | Contexto histórico de outra região e escala; não prova desfecho de sucessão nem autoriza conselho sobre ativos. |
+
+**Perguntas e contraprova.** Qual é o evento que se registrou: oferta, aceitação, transferência ou recebimento? Quem está autorizado a confirmar cada um? Se o responsável sai, como é que um sucessor autorizado reconcilia estoque, obrigações, próximos cuidados e pagamentos sem adivinhar? Verificar em um caso fictício onde o lote foi aceito mas o dinheiro não entrou e outro onde nem houve venda. Ainda falta trajetória longitudinal de continuidade e sucessão observadas. 

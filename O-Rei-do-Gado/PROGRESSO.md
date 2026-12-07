@@ -117,3 +117,12 @@ Passamos a usar seis subagentes quando as frentes independentes permitem; quatro
 ### Auditoria inicial de G4/G5
 
 A [matriz de lacunas](03-Investigacao-Pecuaria/AUDITORIA-DE-COBERTURA-G4-G5.md) explicita oito dimensões e as separa por criticidade. Menor cobertura no checkpoint: reprodução e sanidade de matriz/cria, responsabilidade no uso de terra alheia, ingresso/saída com desfecho corroborado e gestão de escala. G4/G5 não aprovados. Evidências novas dos pesquisadores sobre clima, reprodução e arranjos por terceiros estão em conferência; não contam ainda como cobertura publicada.
+
+## 2026-12-07 — ciclo 014, evidências focais de G4/G5
+
+- [Cadeia da cria](03-Investigacao-Pecuaria/CICLO-014-CADEIA-DA-CRIA.md): estudos de mães e filhas não medem o mesmo desfecho; simulação Itaqui não é lucro observado nem replicação biológica. A revisão Sol confirmou categorias, limites de ano/idade, fontes do modelo e discrepância estatística que impede publicar significância exata.
+- [Observação e encaminhamento](03-Investigacao-Pecuaria/CICLO-014-OBSERVACAO-E-ENCAMINHAMENTO.md): revisão Sol confirmou que Romero examina viabilidade de coleta em engorda tropical, não diagnóstico, confiabilidade entre avaliadores nem aplicabilidade à cria em SC.
+- [Mercado e continuidade](03-Investigacao-Pecuaria/CICLO-014-REGISTRO-MERCADO-CONTINUIDADE.md): distinguir inventário, oferta, venda, entrega e recebimento; recortes de estudos históricos não são projeções atuais ou validação de canal.
+- [Casos de continuidade e saída](03-Investigacao-Pecuaria/CICLO-014-CASOS-DE-CONTINUIDADE-E-SAIDA.md): duas trajetórias catarinenses em fonte participante (continuidade e fim de uma fase) e uma saída temporária individual relatada em pesquisa qualitativa, sem comprovação de corte exclusivo ou fracasso financeiro.
+
+**Estado e retomada:** G4/G5 abertos, com novas fontes e ressalvas, sem prescrever saúde/reprodução, preço ou enquadramento individual. Continuar fontes de acesso legal/continuidade sazonal em revisão, integrar registro R011–R026 já conferido pelo pesquisador, e produzir contraste de ingresso/saída triangulados; não transformar relato em prova contábil, nem anúncio de curso em acesso. Não refazer G1–G3. A investigação pode separar lacuna que impede uma conclusão de lacuna que apenas restringe seu alcance.
