@@ -112,3 +112,5 @@ As linhas iniciais abaixo registram as lacunas na abertura de D007. Os avanços 
 - [C4/C5, adaptação e escolha assistida](03-Investigacao-Pecuaria/D007-C-ADAPTACAO-E-ESCOLHA-ASSISTIDA.md) em pesquisa: objetivo, categoria e contexto antes de comparar grupos; vínculo e janela antes de atribuir medida ao indivíduo. A revisão não recomenda compra/raça nem afirma aptidão.
 
 - [Escolha acompanhada](07-Manuscrito/FICHA-ESCOLHA-ACOMPANHADA.md) (4/5): escolha de pergunta ao técnico após conferir identidade e contexto; não fecha aptidão, raça, condição clínica ou aquisição. Revisão focal concluída.
+
+- [C7, prevenção por contexto](03-Investigacao-Pecuaria/D007-C-PREVENCAO-POR-CONTEXTO.md): distingue papel, versão, fato e finalidade, com contraprova de destino apenas cogitado e guarda preservada. Revisão focal, não orientação clínica ou classificação individual.

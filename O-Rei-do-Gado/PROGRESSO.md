@@ -306,3 +306,9 @@ A [ficha de escolha acompanhada](07-Manuscrito/FICHA-ESCOLHA-ACOMPANHADA.md) (`a
 Nova checagem mecânica do checkpoint `3224599` contra `1c1d0de`: 19 arquivos no projeto, 284 destinos relativos de Markdown verificados, nenhum arquivo faltante; não testa todas as âncoras ou links externos.
 
 Leitura em mesa às cegas do laboratório de pequeno rebanho confirmou a conta de matéria seca da amostra, os denominadores 3/4 e 2/3 e que rota com aceite só cobre uma janela. Nenhum problema material apareceu; isso não é validação humana, habilidade de campo ou licença.
+
+## 2026-12-07 — ciclo 041, contexto muda a pergunta oficial, não a guarda
+
+[C7 prevenção por contexto](03-Investigacao-Pecuaria/D007-C-PREVENCAO-POR-CONTEXTO.md) (`dd06a23`) passou crivo independente dos papéis legais e do contraste. Atualizado o PDF do regimento com alterações, sem inferir vigência pelo caminho do arquivo. Trocar município de destino ou finalidade pede reabrir perguntas; não prova obrigação específica, dispensa, autorização ou estado clínico e não tira o cuidado de onde os animais ainda estão.
+
+Teste em mesa antes do gabarito no [laboratório maduro](07-Manuscrito/LABORATORIO-OPERACAO-MADURA.md) reproduziu a aritmética e encontrou ambiguidade de escolha única. Corrigida: manter agora e reconsiderar redistribuição sob prioridade declarada são respostas distintas quando as condições de execução forem conferidas. Todos os três patamares tiveram crivo de mesa; nenhum foi aplicado a leitores humanos. Cena 2A, pesquisa D10 e novos recortes B3/E12 preservados em branches aguardando parecer próprio.
