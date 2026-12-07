@@ -157,3 +157,6 @@ G5 aprovado em decisão posterior a G4: cinco rotas e quatro testes de mesa, sem
 
 ## 2026-12-07 — ciclo 018, arquitetura em revisão
 [Mapa de 10 capítulos em quatro partes](06-Arquitetura-Literaria/ARQUITETURA-PRIMEIRA-EDICAO.md) e [critérios de revisão](06-Arquitetura-Literaria/CRITERIOS-DA-REVISAO.md) publicados como candidatos. A história fictícia é uma e contínua, com explicações e relatos verificáveis em consulta separada. G8 aguarda revisão independente, sem capítulos redigidos.
+
+### Ciclo 018 — decisão formal G8
+[Auditoria G8](06-Arquitetura-Literaria/AUDITORIA-G8.md) aprova dez capítulos rastreados em quatro partes. Incluímos três marcos de continuidade entre as partes e destino da guarda/recursos. **G9 pode começar agora.** Sem manuscrito anterior, revisão de edição ou eficácia comprovada.

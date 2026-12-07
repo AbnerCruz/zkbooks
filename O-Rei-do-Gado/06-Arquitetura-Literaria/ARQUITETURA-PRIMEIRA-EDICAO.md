@@ -1,5 +1,5 @@
 # O Rei do Gado | Arquitetura candidata da primeira edição
-G8 em revisão. Sem narrativa redigida neste artefato. Público: pessoa adulta começando sem terra, capital disponível, experiência, rede, tempo garantido ou transporte. Desfecho prometido pelo livro: aprender a formular, testar e revisar decisões, não enriquecer, tornar-se proprietário até determinada data ou obter habilitação profissional.
+G8 aprovado, conforme [auditoria](AUDITORIA-G8.md). Sem narrativa redigida neste artefato. Público: pessoa adulta começando sem terra, capital disponível, experiência, rede, tempo garantido ou transporte. Desfecho prometido pelo livro: aprender a formular, testar e revisar decisões, não enriquecer, tornar-se proprietário até determinada data ou obter habilitação profissional.
 
 ## Forma, voz e continuidade
 
@@ -30,3 +30,15 @@ Cada capítulo contém situação, decisão visível, consequência ou seguiment
 - Apêndice de consulta por decisões: glossário em linguagem comum, fichas de preparo e registro, dados e limites, cenários com gabarito separado, acervo. Cada ficha aponta para capítulo, alegação, fonte/localizador, validade e condição de encaminhamento. Folha em branco testável sem assumir dinheiro, internet ou aplicativo.
 - Casos reais separados, nome de fonte, data/local, recorte/contraprova, não “prova de que você pode”. Resultados históricos não calibram risco/caixa atual. Norma e serviço conferidos na data da edição; ausência de revisão externa identificada. Perguntas de preparo, não protocolo veterinário nem minuta jurídica.
 - Revisão: quatro blocos narrativos independentes, mesmos personagens/limites e calendário contínuo, integração por coordenação e revisão Sol independente. Usar [método literário](../02-Investigacao-Pedagogica/G3-MECANISMOS-CANDIDATOS.md) e [rubrica de transferência](../02-Investigacao-Pedagogica/G3-BANCADA-DE-VALIDACAO.md). Sem capítulo iniciado antes da passagem G8.
+
+## Cartão vinculante de continuidade da minuta
+
+A forma longa permite ver decisões e consequências se acumularem no tempo, em vez de fechar cada conflito como parábola independente. Não dar a quem lê a impressão de que o acerto anterior elimina limites posteriores.
+
+| Passagem | Evento e estado que passam adiante | Titular de guarda e pendências |
+|---|---|---|
+| I → II | Lia encontra em aviso público uma oportunidade de observação, confirma por um canal de fato acessível e combina a visita só quando o deslocamento e a folga existem. Raul/Cida autorizam Lia a observar e praticar um registro fictício/sem efeito real; ela erra, refaz e leva a distinção entre ver e saber. | Raul responde por sua operação. Lia não ganha terra, direito de guarda, renda de campo ou autorização geral. O convite anterior não abre acesso permanente. |
+| II → III | Ao comparar um anúncio de área e os limites de rota/retaguarda em dois períodos, Lia encena alternativas no papel. O orçamento sem cria e a responsabilidade em caso de interrupção não estão fechados. Raul confirma que ela pode acompanhar de fora de uma área segura e registrar, sob supervisão, sem intervir. | Guarda continua com Raul; Cida tem atribuições pactuadas de registro, não substituição autônoma. Sem compra ou compromisso de Lia. Registros e a pendência de continuidade chegam a III. |
+| III → IV | O grupo termina de separar o que sabe sobre prenhez, crias, perdas e dados ausentes. Uma alteração observada foi encaminhada à pessoa habilitada, sem diagnóstico montado pelo narrador. Uma parte dos resultados comerciais ainda não tem recebimento conciliado. | Raul mantém a guarda e o dever de cuidado. Cida coordena registros acordados. Lia observa e pratica no papel; em IV decide a continuidade condicionada de aprendizagem, não ficar rica nem adquirir automaticamente. |
+
+Calendário relativo: primeiras semanas em I; em II, investigação atravessa condições distintas (por observação, registros e passagem de tempo, nunca compra instantânea); III acompanha uma janela realista de registros, sem fazer a mesma prenhez virar desmame em dias. IV discute venda/expansão e continuidade depois dos registros relevantes. Não introduzir valores reais, nova doença específica, parentes que doam terra, receitas milagrosas ou deslocamento não comprovado. Trate como eventos ficcionais quaisquer desenlaces inventados. Em caso factual, excluir fala, causa ou motivo se a fonte não o demonstra.
