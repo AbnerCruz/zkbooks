@@ -60,3 +60,5 @@ Estado inicial após a auditoria do escopo: nenhum domínio está aprovado integ
 
 - [Ficha do croqui e acesso](07-Manuscrito/FICHA-CROQUI-E-ACESSO.md), domínio 3: aprendizagem em papel com autorizações e caminhos que não se transferem, após verificação editorial focal.
 - [D9, canais e unidades](03-Investigacao-Pecuaria/D007-D-CANAIS-E-UNIDADES.md): comparação de líquido, carcaça sem apuração, remate sem venda e prazo, com fontes e contas verificadas. Sem acesso comprovado, preço ou desfecho comercial real.
+
+- [C6, primeiras fases](03-Investigacao-Pecuaria/D007-C-CICLO-E-PRIMEIRAS-FASES.md): etapas, linha temporal, permanência de lacunas e denominadores; pesquisa revisada para mesa, não assistência, aptidão ou procedimento.
