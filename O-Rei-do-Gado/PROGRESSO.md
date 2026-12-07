@@ -189,3 +189,5 @@ A revisão Sol confirmou o contraste de negociação, as contas do croqui, o loc
 
 ## 2026-12-07 — ciclo 023, arquitetura de ampliação em avaliação
 A [arquitetura D007 candidata](06-Arquitetura-Literaria/ARQUITETURA-D007-AMPLIACAO-CANDIDATA.md) mapeia as 12 competências a cenas e fichas, três patamares e interposições 4A/6A/9A. Preserva capítulos, eventos e personagens. F ainda avalia o mapa e o caixa intramês; não houve aprovação ampliada ou novo capítulo. As pesquisas em nutrição, anatomia, sanidade, terra, continuidade e fontes atualizáveis prosseguem enquanto se integra material já verificado.
+### Ciclo 023 — correções dos ensaios e contraste de capital de giro
+Sol reconferiu os dois calendários de caixa: diferença entre saldo real e insuficiência projetada, e duas alternativas para a mesma cabeça. Corrigimos os subtotais físicos do croqui e explicitamos que retirar histórico reprodutivo não retira sexo/idade da convenção que o exercício fornece. Adicionamos um controle fictício de circulante líquido positivo e falta no vencimento. A revisão da arquitetura de ampliação segue independente; sem gate integral ou ato no campo.
