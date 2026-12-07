@@ -186,3 +186,6 @@ Próximo: revisão F dos casos recentes e arquitetura de ampliação por compet�
 
 ### Ciclo 022 — ajustes de verificação e aplicação adicional
 A revisão Sol confirmou o contraste de negociação, as contas do croqui, o localizador correto da conceituação do IBGE e a anatomia digestiva em fonte Embrapa. Especificamos as rotas de B e o alcance do subtotal de água, e tornamos a classificação de categoria um exercício com dados e variante contrária. [Caixa intramês e canais](03-Investigacao-Pecuaria/D007-D-CAIXA-DENTRO-DO-MES.md) confronta mesmo líquido e custo com vencimento anterior ao dinheiro; resultado de mesa aguarda verificação independente. Não tratar estas fichas como capítulos ou G9 integral. A arquitetura de ampliação segue em produção no mesmo livro.
+
+## 2026-12-07 — ciclo 023, arquitetura de ampliação em avaliação
+A [arquitetura D007 candidata](06-Arquitetura-Literaria/ARQUITETURA-D007-AMPLIACAO-CANDIDATA.md) mapeia as 12 competências a cenas e fichas, três patamares e interposições 4A/6A/9A. Preserva capítulos, eventos e personagens. F ainda avalia o mapa e o caixa intramês; não houve aprovação ampliada ou novo capítulo. As pesquisas em nutrição, anatomia, sanidade, terra, continuidade e fontes atualizáveis prosseguem enquanto se integra material já verificado.
