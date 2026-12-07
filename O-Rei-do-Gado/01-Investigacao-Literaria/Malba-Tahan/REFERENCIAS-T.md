@@ -44,6 +44,9 @@ Data de consulta inicial: 2026-12-07. Prefixo T reservado a esta trilha. Os IDs 
 | T035 | [AABB Porto Alegre, ficha 6819](https://www.aabbportoalegre.com.br/biblioteca/detalhes/o-homem-que-calculava/6819) | Círculo do Livro, c. 1983, 346 p., JUVENIL T128h 1983, duas cópias listadas. | Catálogo presencial. Elegibilidade, circulação e acesso ao texto não confirmados. |
 | T036 | [IFSul, Pergamum 28754](https://biblioteca.ifsul.edu.br/acervo/28754) e [68802](https://biblioteca.ifsul.edu.br/acervo/68802) | Dois registros indexados sob título, autor e ilustradora. | Fichas não extraídas da interface pública nesta sessão. Formato, local, consulta por visitantes e estado do exemplar continuam pendentes. |
 
+| T037 | [O Malho, 29 dez. 1938, p. 5](https://hemeroteca-pdf.bn.gov.br/116300/per116300_1938_00291.pdf#page=5) | Anúncio de segunda edição segundo revisão anterior da coordenação. | Reabertura bloqueada nesta rodada. Registro distinto do anúncio de 22 dez. que T003 cita. |
+| T038 | [Careta, 24 set. 1938, bib=083712](https://memoria.bn.br/DocReader/docreader.aspx?bib=083712) | Anúncio contemporâneo citado em T003, nota 5. | Identificado por citação; número e página primária ainda a confrontar no fac-símile. |
+
 ## Rede inicial de citações e relações
 
 - T001 deriva da dissertação T002 (mesma pesquisadora e tema): relação de derivação, não convergência independente.
