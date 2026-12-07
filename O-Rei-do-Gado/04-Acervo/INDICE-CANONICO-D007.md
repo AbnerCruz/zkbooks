@@ -2,7 +2,7 @@
 
 **Recorte fechado em `7555c6b391e60f1b07b2d766df10b01c2d4ba8cc`.** Este arquivo reúne o catálogo nomeado; não substitui os dossiês nem declara cumprimento da meta de 1.050, leitura de tudo ou saturação de qualquer domínio. São **108 identidades documentais registradas neste recorte**: **77** do núcleo formal histórico, **19** do lote D/E conferidas como identidades distintas desse núcleo, e **12** referências primárias adicionais de D007 com localizador e acesso comprovados por registro no repositório. As duas últimas parcelas ficam separadas do piso formal de 77 para que a revisão independente possa validá-las ou reclassificá-las sem alterar o histórico. São artigos, documentos, obras, registros, bases e metadados, **não 108 estudos nem 108 leituras**. O catálogo não afirma que não existam outras fontes utilizadas pelo projeto.
 
-**Atualização:** o total corrente é 131; ver [nove ingressos primários](#ingressos-055), [três recortes literários](#ingressos-056) [seis ingressos de SC/RS](#ingressos-065) [dois estudos de formação rural](#ingressos-067) e [três recortes longitudinais](#ingressos-068). Os subtotais históricos abaixo não devem ser somados duas vezes.
+**Atualização:** o total corrente é 133; ver [nove ingressos primários](#ingressos-055), [três recortes literários](#ingressos-056) [seis ingressos de SC/RS](#ingressos-065) [dois estudos de formação rural](#ingressos-067) [três recortes longitudinais](#ingressos-068) e [duas operações em série](#ingressos-070). Os subtotais históricos abaixo não devem ser somados duas vezes.
 
 **Navegação:** [L, M e P](#nucleo-lmp) · [Registros R](#nucleo-r) · [Lote D/E](#lote-dee) · [Adições D007](#adicoes-d007) · [Não somados](#nao-somados).
 
@@ -264,3 +264,15 @@ Base `1f803d3d76cee025ea27ba702aa25d8567935300`. **Total corrente: 126 identidad
 | EML03 | [Ramos, 2014, tese Unesp 11449/110566](https://hdl.handle.net/11449/110566) | Ciência agropecuária / A | Cap. 2, §2.1 e T1–3. O número censurado muda com o critério de observação, não como comprovação de saída. Cap. 3 não é outra réplica. |
 
 [Rastreio e limites do pareamento](../03-Investigacao-Pecuaria/D007-E-MESMAS-MATRIZES-NAO-MESMAS-FAZENDAS.md).
+
+<a id="ingressos-070"></a>
+## Operações acompanhadas ao longo dos anos
+
+**Total corrente: 133 identidades: 71 A, 35 R, 9 S e 18 M.** Dois recortes A de economia (33 no domínio), de operações distintas, não amostra representativa nem prova de um caminho desde o zero.
+
+| ID | Identidade e chave | Domínio / nível | Localizador e limite |
+| --- | --- | --- | --- |
+| OP01 | [Ferreira, dissertação UFRRJ 20.500.14407/14926](https://rima.ufrrj.br/jspui/handle/20.500.14407/14926), 2019 | Economia / A | §§3.1–3.3, T4, T7–8 e T10. Mesma cria familiar, variação patrimonial não é ingresso de caixa. Projeção e registro observado ficam separados. |
+| OP02 | [Cezar et al., Embrapa Documentos 154, 316463](https://www.infoteca.cnptia.embrapa.br/infoteca/handle/doc/316463), 2005 | Economia / A | pp.22–29 e T8–10. Uma operação em duas fazendas; custos por arroba rateados. Novembro/dezembro de 2005 estimados. Apresentação preliminar não é réplica. |
+
+[Rastreio dos dois casos](../03-Investigacao-Pecuaria/D007-E-OPERACOES-PAREADAS.md).

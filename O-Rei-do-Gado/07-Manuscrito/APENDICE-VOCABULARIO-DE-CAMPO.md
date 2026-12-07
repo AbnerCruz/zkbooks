@@ -13,7 +13,7 @@ Estes são usos que você encontra na história e nas fichas. Numa tabela ou an�
 
 Se a ficha diz “uma matriz e uma cria”, ela não relata um parto observado nem a desmama. Procure que fato foi anotado e a qual animal se refere. Veja [o primeiro registro da cria](FICHA-PRIMEIRO-REGISTRO-DA-CRIA.md) e [antes de ter um animal](APENDICE-GUIA-DE-CONSULTA.md#1-antes-de-ter-um-animal).
 
-Fontes para o vocabulário de fases e categorias: [glossário Embrapa Gado de Corte, verbetes 15, 60 e 82–84](https://www.embrapa.br/documents/1355108/77023402/Gloss%25C3%25A1rio%2BEletr%25C3%25B4nico%2B-%2BTermos%2BGado%2Bde%2BCorte/61350fca-bc56-2ab2-d0af-0e2d70c1d590#page=7) e [conceitos da Pesquisa Trimestral do Abate, IBGE](https://www.ibge.gov.br/biblioteca/visualizacao/livros/liv101552.pdf#page=64). São definições para ler, não um cronograma de manejo.
+Fontes para o vocabulário de fases e categorias: [glossário Embrapa Gado de Corte, verbetes 15, 60, 82–84 e 116](https://www.embrapa.br/documents/1355108/77023402/Gloss%25C3%25A1rio%2BEletr%25C3%25B4nico%2B-%2BTermos%2BGado%2Bde%2BCorte/61350fca-bc56-2ab2-d0af-0e2d70c1d590#page=7) e [conceitos da Pesquisa Trimestral do Abate, IBGE](https://www.ibge.gov.br/biblioteca/visualizacao/livros/liv101552.pdf#page=64). São definições para ler, não um cronograma de manejo.
 
 ## Mais termos para consultar
 
