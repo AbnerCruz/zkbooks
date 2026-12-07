@@ -15,8 +15,8 @@ No dia 1, o caixa do exercício tem **70 fichas**. No dia 6 vence uma obrigaçã
 | O que Vera tem no dia 1 | O que o papel informa |
 | --- | --- |
 | **A. Negociação direta com outro criador** | Duas fichas por kg de peso **vivo**. Os **360 kg** foram aferidos e são a base que os dois usariam. Se seguir, saem **18 fichas** no dia 3 e o comprador propõe pagar no dia 4. |
-| **B. Remate** | O evento aceitou inscrever a novilha. **Se** houver lance aceito de **790 fichas pela cabeça**, o evento desconta **79 fichas** no acerto do dia 12. A despesa de **25 fichas** é paga no dia 3 e não volta se a novilha não for vendida. Não há lance aceito. Custos de eventual retorno não estão informados. |
-| **C. Frigorífico** | Aceita a categoria e o dia do lote, mas oferece cinco fichas por kg de **carcaça que serviria de base ao pagamento**. Ninguém confirmou quantos quilos seriam pagos, nem qual registro comprovaria a apuração. Se seguir, saem **35 fichas** no dia 3 e o acerto final é previsto para o dia 14. |
+| **B. Remate** | O evento aceitou inscrever a novilha. **Se** houver lance aceito de **790 fichas pela cabeça**, o evento desconta **79 fichas** no acerto do dia 12. Se Vera escolher B, as **25 fichas** saem no dia 3 e não voltam se a novilha não for vendida. Se não escolher B, não assume essa despesa. Não há lance aceito. Custos de eventual retorno não estão informados. |
+| **C. Frigorífico** | Aceita a categoria; a data de entrega ainda não foi confirmada. Oferece cinco fichas por kg de **carcaça que serviria de base ao pagamento**. Ninguém confirmou quantos quilos seriam pagos, nem qual registro comprovaria a apuração. Se seguir, saem **35 fichas** no dia 3 e o acerto final é previsto para o dia 14. |
 
 As janelas são parte deste exercício, não um calendário de venda. Trate as três linhas como alternativas para o mesmo animal: o que entra ou sai em uma linha não pode financiar outra. Quando se fala em valor líquido nas perguntas, descontam-se apenas as despesas da transação informadas no quadro. Isso não apura lucro.
 

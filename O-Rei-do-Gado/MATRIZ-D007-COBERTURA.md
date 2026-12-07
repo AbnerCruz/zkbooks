@@ -100,3 +100,9 @@ As linhas iniciais abaixo registram as lacunas na abertura de D007. Os avanços 
 - [A1/A10, reciprocidade e limites](03-Investigacao-Pecuaria/D007-A-RECIPROCIDADE-E-LIMITES.md): treino em mesa distingue troca delimitada, pedido novo e ajuda sem equivalência, com pesquisa focal e limites da inferência. Não valida exploração nem liberdade de recusa reais.
 
 - [Crescer ou manter](07-Manuscrito/FICHA-CRESCER-OU-MANTER.md) (10): atraso do maior comprador e ausência do executor testados separadamente em dois patamares. Ensina decisão de mesa, não sucessão aplicada, tamanho ideal ou aquisição.
+
+- [B5, laudos de forragem e minerais](03-Investigacao-Pecuaria/D007-B-FORRAGEM-E-MINERAIS.md) e [C6, opções reprodutivas](03-Investigacao-Pecuaria/D007-C-OPCOES-REPRODUTIVAS.md): aprofundam o contraste de medida, momento e desfecho. Crivos focais não escolhem dieta, diagnóstico, procedimento ou opção de campo.
+
+- [E12, perdas e mudança](03-Investigacao-Pecuaria/D007-E-TRAJETORIAS-COM-PERDAS.md), em recortes no apêndice: perda, venda, mudança de renda e tentativa de recomeço não são a mesma coisa; fontes não provam recuperação, lucro ou saída definitiva.
+
+- [Opções reprodutivas](07-Manuscrito/FICHA-OPCOES-REPRODUTIVAS.md) (6), revisada focalmente: informação suficiente pode levar uma opção para avaliação, não para execução. Adiar preserva deveres já existentes.

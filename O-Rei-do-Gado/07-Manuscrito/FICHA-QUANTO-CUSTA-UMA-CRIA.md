@@ -10,7 +10,7 @@ Nara riscou a barra que ligava as perguntas e deixou espaço para duas contas.
 
 ## Exercício | O mesmo caderno, dois divisores
 
-No período da história, **quatro matrizes foram expostas**: foram incluídas na oportunidade de reprodução, independentemente do que aconteceu depois. Na data de fechamento usada na ficha, **duas crias vivas chegaram ao ponto de saída definido para este caso**. Esse é o evento que conta como “cria” nas contas do exercício. Não se está contando prenhezes nem afirmando por que as outras duas matrizes não tiveram uma cria contabilizada.
+No período da história, **quatro matrizes foram expostas**: foram incluídas na oportunidade de reprodução, independentemente do que aconteceu depois. Na data de fechamento usada na ficha, **duas crias vivas chegaram ao ponto de saída definido para este caso**. Esse é o evento que conta como “cria” nas contas do exercício. A ficha não conta prenhezes, não vincula cada cria à sua matriz e não explica por que só duas crias entraram no cálculo.
 
 | O que Nara encontrou nas anotações | Fichas inventadas |
 | --- | ---: |
