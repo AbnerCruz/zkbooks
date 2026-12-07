@@ -8,4 +8,4 @@ O livro não promete terra, renda ou uma cria. Também não substitui prática s
 
 **Leia a história** na sequência: [Parte I](PARTE-I.md), [Parte II](PARTE-II.md), [Parte III](PARTE-III.md), [Parte IV](PARTE-IV.md). Não é preciso consultar fichas durante a leitura. Quando uma cena trouxer um problema parecido com o seu, use o [Guia de consulta](APENDICE-GUIA-DE-CONSULTA.md). Se quiser checar o que ficou, faça o [Caderno de decisões](CADERNO-DE-DECISOES.md) antes de abrir as [respostas comentadas](CADERNO-RESPOSTAS.md). Os exercícios usam situações fictícias, não fazem do leitor um profissional.
 
-Os dez capítulos são a espinha dorsal, não a edição integral. A [diretriz D007](../D007-ESCOPO-INTEGRAL.md) amplia e aprofunda esta mesma obra. Revisão interna não é teste com leitores ou validação no campo.
+Os dez capítulos são a espinha dorsal. Esta minuta incorpora três cenas intercaladas: 4A no terreno, 6A nos registros do animal e 9A no caixa por datas. São parte da história, não a edição integral. A [diretriz D007](../D007-ESCOPO-INTEGRAL.md) amplia e aprofunda esta mesma obra. Revisão interna não é teste com leitores ou validação no campo.

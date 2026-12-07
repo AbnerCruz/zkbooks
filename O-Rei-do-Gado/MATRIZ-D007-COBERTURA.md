@@ -24,4 +24,12 @@ Estado inicial após a auditoria do escopo: nenhum domínio está aprovado integ
 - [C: biologia, cria e genética](03-Investigacao-Pecuaria/D007-C-BIOLOGIA-REPRODUCAO-GENETICA.md): DEP/ambiente, coortes e verificação de origem. Linhas 4, 6 e 7 ainda carecem de anatomia funcional, reprodução por fase e prevenção contextualizada.
 - [D: economia, mercado e escala](03-Investigacao-Pecuaria/D007-D-ECONOMIA-MERCADO-ESCALA.md): três patamares numéricos fictícios e ponto de equilíbrio, prazo e proposta por unidade. Linhas 8–10 ganham exercício, ainda sem governança integral da operação madura.
 - [E: Brasil, SC e casos](03-Investigacao-Pecuaria/D007-E-BRASIL-SC-REGISTROS-E-HISTORIAS.md): contraste de documentos fiscais, fundiários e ambientais com histórias e fonte competente. Linhas 11–12 avançam sem enquadrar situações reais.
-- F fez pré-revisão dos limites, apontou prioridades e inicia verificação nesta versão. Ausente a integração dos novos materiais à ampliação narrativa. Nenhum domínio recebeu aceite completo.
+- F fez pré-revisão dos limites, apontou prioridades e inicia verificação nesta versão. As três cenas em recortes já revisados estão incorporadas; ver abaixo. Nenhum domínio recebeu aceite completo.
+
+## Três inserções no manuscrito após revisão focal
+
+- [4A, Parte II](07-Manuscrito/PARTE-II.md#4a-o-pasto-que-dá-para-contar) ([rastreio](07-Manuscrito/INTERPOSICAO-4A-RASTREIO.md)): separa área acessível, funcionamento do ponto de água e cobertura por época (3 e 5). Não prova aptidão do imóvel.
+- [6A, Parte III](07-Manuscrito/PARTE-III.md#6a-antes-de-dizer-que-serve) ([rastreio](07-Manuscrito/INTERPOSICAO-6A-RASTREIO.md)): figura descrita e registros de história x convenção, sem julgar aptidão (4 e 6). Figura gráfica e prática presencial não validadas.
+- [9A, Parte IV](07-Manuscrito/PARTE-IV.md#9a-do-outro-lado-do-caderno) ([rastreio](07-Manuscrito/INTERPOSICAO-9A-RASTREIO.md)): dois canais, uma cabeça hipotética e o vencimento que antecede o dinheiro (8–10). Não resolve condições sanitárias nem escala aplicada.
+
+- [E11, contraste documental](03-Investigacao-Pecuaria/D007-E-TRANSITO-E-PROVA-DOCUMENTAL.md): exercício em bancada separa consulta, certificado, finalidade/destino e atos posteriores; sem conclusão sobre data ou trânsito concretos.
