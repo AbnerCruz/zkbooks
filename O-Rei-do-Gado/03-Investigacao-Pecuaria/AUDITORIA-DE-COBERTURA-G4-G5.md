@@ -1,0 +1,15 @@
+# Auditoria focal G4–G5 | O que é crítica para a entrada e para o escopo inteiro
+Parecer independente em Sol médio, base `0846524f4083767aeb0e63d19b3e16eb2551857a`. Estado **não aprovado**, com investigação em paralelo. Julgar o que está documentado e seus limites, não considerar pendência como fonte.
+
+| Dimensão | Evidência já publicada | Lacuna que impede concluir | Fora do aceite ou adiável |
+|---|---|---|---|
+| Bem-estar e observação | [C010](CICLO-010-MAPA-DE-PRONTIDAO.md), BPA p.37 e WOAH 7.9.5 distinguem estrutura e responsabilidade humana. | Fases, observações que merecem escalada e quem está habilitado para avaliar. | Diagnóstico, intervenção clínica, receitas universais e alegação de segurança comprovada. |
+| Matriz, reprodução, parto, sobrevivência | O checkpoint anterior tem bem-estar geral e trânsito, sem extração focal desta cadeia. | Fontes de cria que separem aptidão, prenhez, parto, sobrevivência e desmame, com comparadores/contexto; apoio, limites e continuidade. | Calendário prescrito, doses, protocolos, genética avançada como requisito para começar. |
+| Água, forragem e local | C010, BPA e Epagri sobre excesso de chuva. | Limites na seca e no inverno, variação regional, acesso efetivo e contraprova quando o local deixa de servir. | Cota, capacidade e dimensionamento universais. |
+| Legitimidade e cuidado | C010 distingue cadastro da estrutura, sem resolver arranjo por terceiros. | Base oficial de acesso, titularidade dos animais versus área, responsabilidade diária, contingência e encerramento. | Contrato modelo, enquadramento individual, promessa de autorização. |
+| Trânsito | C010, manual SDA 4.2, cadastro/origem/destino e condições. | Conferência de versão e finalidade na data; não equivale a titularidade, bem-estar ou autorização de compra. | Listar todos os regimes de outros estados quando não usados. |
+| Economia | [C011](CICLO-011-CAIXA-E-CUSTO.md), caixa, ativos, depreciação, trabalho sem pagamento e oportunidade. | Ordenar compromissos, custo sem receita, atraso, perda e recuperação de ativos em caso realista, sem prometer retorno. | Preços, taxas de sucesso ou rendimento individual como alegação sem fonte. |
+| Entrada, fracasso e saída | C007–C010, perfis com terra/apoio, formação possível, cessão e não sucessão. | Alternativas de entrada e um caso negativo rastreável com condições iniciais e desfecho; separar encerramento de intenção/cessão. | Exigir caso idêntico ao leitor ou preencher lacunas com história composta apresentada como real. |
+| Escala e continuidade | Insuficiente para a amplitude da fundação. | Fontes sobre comercialização, gestão, risco e sucessão; separar primeiro passo do salto para patrimônio. | Variantes raras ou detalhe que não altere entendimento, sem misturar meta futura com garantia. |
+
+Aprovação dependerá da relação entre recorte demonstrável e lacunas críticas; ausência de protocolo operacional para leigo não é falha. G6/G7 ainda exigirão consolidar alternativas e cenários adversos. Nenhuma investigação aqui valida compra, arranjo individual ou manejo real.

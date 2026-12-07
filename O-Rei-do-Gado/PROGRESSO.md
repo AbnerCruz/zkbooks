@@ -113,3 +113,7 @@ Passamos a usar seis subagentes quando as frentes independentes permitem; quatro
 ### Ciclo 013 — decisão formal G3
 
 [Auditoria G3](02-Investigacao-Pedagogica/AUDITORIA-G3.md) aprova os cinco mecanismos como método candidato testável após revisão independente. A equipe explicitou as quatro fichas do ensaio sintético de oito respostas e tornou equivalente a pausa no contraste narrativo/expositivo. Sem teste em leitores e sem eficácia comprovada. Próximo portão é a investigação pecuária aplicada G4/G5, que já está em andamento; ninguém vai redigir capítulos antes das dependências.
+
+### Auditoria inicial de G4/G5
+
+A [matriz de lacunas](03-Investigacao-Pecuaria/AUDITORIA-DE-COBERTURA-G4-G5.md) explicita oito dimensões e as separa por criticidade. Menor cobertura no checkpoint: reprodução e sanidade de matriz/cria, responsabilidade no uso de terra alheia, ingresso/saída com desfecho corroborado e gestão de escala. G4/G5 não aprovados. Evidências novas dos pesquisadores sobre clima, reprodução e arranjos por terceiros estão em conferência; não contam ainda como cobertura publicada.
