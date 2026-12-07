@@ -130,7 +130,7 @@ A bolsa enfim subiu do banco. No caderno de verdade da fazenda, nada tinha entra
 
 ## 10. Quem chega amanhã
 
-O último encontro não começou cedo. Raul tivera uma manhã ocupada na fazenda e Cida deixara o caderno longe da janela, para que a umidade da noite não envergasse mais folhas. Lia chegara no horário que de fato conseguira combinar. Na porta, antes de entrar, esperou que um deles a visse. O costume de visitar não tinha transformado a casa numa passagem livre.
+Aquele encontro não começou cedo. Raul tivera uma manhã ocupada na fazenda e Cida deixara o caderno longe da janela, para que a umidade da noite não envergasse mais folhas. Lia chegara no horário que de fato conseguira combinar. Na porta, antes de entrar, esperou que um deles a visse. O costume de visitar não tinha transformado a casa numa passagem livre.
 
 Cida estava lendo em voz baixa um trecho escrito por Raul. Ele pusera ali, ao lado de cada tarefa que não podia ficar sem alguém, o nome que imaginava chamar. Alguns já estavam riscados. Num canto, numa letra mais apertada, havia um comentário: “aguarda resposta”. Raul morava com aquela rotina havia tanto tempo que conhecia o que faltava antes de se dar conta de que outra pessoa não teria como saber. Agora precisava descobrir o que deixaria numa página útil mesmo se não pudesse ser consultado.
 
@@ -175,4 +175,4 @@ Abriu o caderno da fazenda. Riscou “amanhã” no recado e copiou da margem a 
 
 Cida leu de novo e abriu o caderno na página indicada. Prendeu o recado ali, com a fita que já marcava o lugar. Lia esperou que ela erguesse os olhos. Cida fez que sim, ainda com o dedo em cima do dia.
 
-Lia pôs a folha no caderno. Foi isso que levou quando saiu: não uma chave, um horário garantido ou um animal que alguém cuidaria por ela. Levou o que sabia perguntar e o que ainda não estava resolvido, no mesmo papel que antes queria manter tão limpo. Dali a pouco teria de cuidar do próprio amanhã. Ao ouvir o trinco atrás de si, não sentiu que a porteira tivesse fechado para sempre. Sentiu que já sabia a diferença entre ouvi-la abrir e ter para onde ir.
+Lia guardou no próprio caderno a folha antiga do primeiro animal. Foi isso que levou quando saiu: não uma chave, um horário garantido ou um animal que alguém cuidaria por ela. Levou o que sabia perguntar e o que ainda não estava resolvido, no mesmo papel que antes queria manter tão limpo. Dali a pouco teria de cuidar do próprio amanhã. Ao ouvir o trinco atrás de si, não sentiu que a porteira tivesse fechado para sempre. Sentiu que já sabia a diferença entre ouvi-la abrir e ter para onde ir.
