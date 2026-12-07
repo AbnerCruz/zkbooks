@@ -1,6 +1,30 @@
 # D007 | Matriz de competências da mesma obra
 Estado inicial após a auditoria do escopo: nenhum domínio está aprovado integralmente. Dez capítulos formam a espinha dorsal. O registro abaixo orienta execução em paralelo; “parcial” significa que os recortes citados existem, não que cada competência foi ensinada. Fichas novas só entram no livro após fonte e revisão proporcionais. Abreviações: C = capítulo da minuta; R/P = IDs do acervo; A–F = frentes de trabalho, não papéis na narrativa.
 
+## Auditoria independente de cobertura da leitura
+
+Comparação Sol de README, D007, matriz e manuscrito em `702cbf9`. A coluna “ensinado” indica prática de texto/mesa presente, não aprendizagem verificada, assistência profissional ou aceite de domínio. A pesquisa posterior e os rastreios estão mais abaixo; não marcam o que foi efetivamente incorporado à leitura.
+
+| Domínio | O leitor já pode aprender e exercitar | O que ainda bloqueia o domínio integral |
+|---|---|---|
+| 1. Zero e relações | C1–2 e ficha de ingresso: perguntar, lidar com recusa, delimitar convite e verificar ida/volta. | Estratégia sem indicação, reputação/reciprocidade e reconhecer pressão para assumir trabalho ou guarda indefinida. |
+| 2. Capital | C5: prever ausência de receita da cria, separar tempo, ativo e dinheiro. | O orçamento pessoal por datas, reserva, aquisição, crédito e choque está em pesquisa; falta calcular como leitor sem copiar cenários como conselho. |
+| 3. Terra e estrutura | C3–4A e croqui: autoridade, acesso humano/animal, água observada e período que limita. | Confrontar objetos e poderes dos contratos, dimensionamento contextualizado, conservação e capacidade de suporte verificável; mapa hipotético não autoriza obra. |
+| 4. Bovinos | C6/6A e caderno: anatomia digestiva, registro e categorias de diferentes finalidades, observação e encaminhamento. | Esquemas locomotores/reprodutivos aguardam entrada na leitura; seleção/adaptação e manejo seguro acompanhado ainda não demonstrados. |
+| 5. Nutrição | 4A, ficha de pasto e caderno: MS, composição, fase e reposição da forragem sem inferir lotação. | Dados comparáveis de qualidade, consumo, água e minerais por fase, espécie e época; não prescrever dieta. |
+| 6. Reprodução | C7/7A: denominador, reposição não instantânea e DEP só numa base comparável. | Ciclo e início da cria ainda estão sobretudo como pesquisa; comparar opções/seleção com evidência sem instrução clínica. |
+| 7. Sanidade | C6 e ficha de cuidado: descrição, cobertura, responsabilidade, aceite, canal e notificação não subordinada à chefia quando aplicável. | Instrumento de prevenção/contingência por situação. Não converter programa, idade, data ou sintomas em protocolo universal. |
+| 8. Economia | C5/C9/9A, guia e caderno: ativo x caixa, vencimento x pagamento e líquido. | Leitor calcular custo unitário por fase e alternância, equilíbrio, depreciação/trabalho e perdas. A bancada de 27 cenários está em pesquisa. |
+| 9. Comercialização | C8/9A: interesse, aceite, autoridade, unidade de uma proposta e prazo. | Transferir canais/unidades, avaliar reter/vender/reinvestir e atraso/inadimplência sem contar promessas como caixa. |
+| 10. Escala e patrimônio | C9–10: três patamares, retaguarda, delegação distinta de propriedade. | Ponte calculada de reinvestimento, terra, equipe e infraestrutura; contraprovas de concentração, continuidade e sucessão além de cenários de pesquisa. |
+| 11. Brasil e SC | C3–6/C8 e glossário distinguem escopos; ficha de cuidado aponta o serviço oficial. | Percurso de verificação com versão, finalidade, autoridade, privacidade e situações em que um documento não serve. Não oferece aval concreto. |
+| 12. Casos | Apêndice: distinguir saída local, transição de fase, depoimento, observação e lacuna. | Mais trajetórias e exercícios que liguem recursos, tempo, decisão, perdas e desfecho. Sem caso de ingresso do zero absoluto comprovado até aqui. |
+
+## Matriz de abertura e trilhas de evidência (histórico)
+
+As linhas iniciais abaixo registram as lacunas na abertura de D007. Os avanços posteriores ficam nas notas de revisão e no quadro corrente acima.
+
+
 | Competência / responsável | Pergunta do iniciante e pré-requisitos | Conhecimento, opções e critério | Passo reversível e aplicação verificável | Riscos, fonte localizada, destino e estado |
 |---|---|---|---|---|
 | 1. Zero, relações (A) | Como aprender sem rede, dinheiro, carona ou horário? Saber distinguir anúncio, autorização, acesso e prática. | Abordar sem prometer, pedir orientação específica, obter resposta e lidar com não; escolher canal/tempo que de fato existem; reciprocidade não é dependência. | Redigir uma pergunta curta e lista de condições para poder participar. Num cenário novo, identificar interesse, recusa, limites e alternativa sem assumir contato. | C1–2 e [G5](03-Investigacao-Pecuaria/G5-DO-ZERO-A-VERIFICACAO.md), R019–026/R032–033. Parcial: falta prática de negociação, reputação, exploração e vocabulário; revisão F pendente. |
@@ -62,3 +86,7 @@ Estado inicial após a auditoria do escopo: nenhum domínio está aprovado integ
 - [D9, canais e unidades](03-Investigacao-Pecuaria/D007-D-CANAIS-E-UNIDADES.md): comparação de líquido, carcaça sem apuração, remate sem venda e prazo, com fontes e contas verificadas. Sem acesso comprovado, preço ou desfecho comercial real.
 
 - [C6, primeiras fases](03-Investigacao-Pecuaria/D007-C-CICLO-E-PRIMEIRAS-FASES.md): etapas, linha temporal, permanência de lacunas e denominadores; pesquisa revisada para mesa, não assistência, aptidão ou procedimento.
+
+- [E11, terra, água e fiscal](03-Investigacao-Pecuaria/D007-E-TERRA-AGUA-FISCAL.md): recorte de pesquisa com confronto independente de fontes oficiais e uma bancada de quatro linhas. Não emite certidão, não define validade de portaria nem autoriza caso real.
+
+- Após a auditoria de base, [anatomia e registros](07-Manuscrito/FICHA-ANATOMIA-E-REGISTROS.md) e [oferta a recebimento](07-Manuscrito/FICHA-OFERTA-ATE-RECEBIMENTO.md) passaram revisão focal e entraram no leitor (4/6 e 9/10). Não completam seleção acompanhada, eficácia externa, reinvestimento ou trânsito.

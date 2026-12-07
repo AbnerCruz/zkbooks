@@ -252,3 +252,11 @@ Uma segunda leitura em mesa, a cego antes do gabarito, reproduziu a decisão e a
 
 ### Ciclo 031 — primeiras fases da cria
 [Ciclo e primeiras fases](03-Investigacao-Pecuaria/D007-C-CICLO-E-PRIMEIRAS-FASES.md) (`cd4200b`) foi auditado por Sol: estudo do DF conta parições históricas, não fêmeas únicas ou expostas; estudo de SP excluiu eventos, tem dados ausentes e não testa efeito de assistência. As bancadas ensinam que 4/5 registros de desmame em crias vinculadas não medem a taxa de todas as 11 expostas. Pesquisa de mesa, não procedimento, nova cena ou fechamento de domínio.
+
+## 2026-12-07 — ciclo 032, confronto de escopo e versões oficiais
+
+F auditou as doze competências contra README, D007 e o manuscrito em `702cbf9`. A [matriz](MATRIZ-D007-COBERTURA.md) distingue agora o que o leitor efetivamente consegue exercitar do que ainda é só pesquisa. Os principais vazios estão na passagem do orçamento, custo por fase, seleção acompanhada, prevenção, mercado e operação madura para aplicações legíveis. Não tratamos revisão editorial ou respostas de agentes em mesa como validação de leitores, manejo ou eficácia.
+
+[Terra, água e fiscal](03-Investigacao-Pecuaria/D007-E-TERRA-AGUA-FISCAL.md) põe uma versão histórica em confronto com a anotação legislativa oficial de decisão posterior; Sol confirmou datas, escopo e diferença entre retribuição e partilha. Não foi obtido o inteiro teor do acórdão nem se determinou validade atual de portaria ou situação individual. A ficha para leitores ainda passa pelo crivo editorial. Ausentes alterações em registros reais, contato ou aprovação integral.
+
+Depois da auditoria de recorte, entraram as fichas de [anatomia e registros](07-Manuscrito/FICHA-ANATOMIA-E-REGISTROS.md) (`fbe6b28`) e [oferta a recebimento](07-Manuscrito/FICHA-OFERTA-ATE-RECEBIMENTO.md) (`d2d1114`). Sol conferiu identificação, limites de observação e contas; corrigimos que caixa suficiente no dia 6 não prova autoridade, data de entrega ou continuidade do cuidado. O quadro da matriz usa `702cbf9` como base temporal; esses avanços posteriores não eliminam as demais lacunas.

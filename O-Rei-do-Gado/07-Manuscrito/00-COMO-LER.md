@@ -10,4 +10,6 @@ O livro não promete terra, renda ou uma cria. Também não substitui prática s
 
 Para praticar antes de avançar, há fichas curtas: [como buscar a primeira oportunidade](FICHA-PRIMEIRA-OPORTUNIDADE.md), [como ler o pasto e a fase do animal](FICHA-PASTO-E-FASE.md), [como observar e passar a informação a quem responde](FICHA-OBSERVACAO-E-CUIDADO.md) e [como ler um croqui e verificar caminhos diferentes](FICHA-CROQUI-E-ACESSO.md). Não precisa delas para seguir a história.
 
+Também há fichas sobre [como ler anatomia e registros](FICHA-ANATOMIA-E-REGISTROS.md) e [o caminho entre oferta e recebimento](FICHA-OFERTA-ATE-RECEBIMENTO.md).
+
 Os dez capítulos são a espinha dorsal. Esta minuta incorpora quatro cenas intercaladas: 4A no terreno, 6A nos registros do animal, 7A na decisão sobre reposição e 9A no caixa por datas. São parte da história, não a edição integral. A [diretriz D007](../D007-ESCOPO-INTEGRAL.md) amplia e aprofunda esta mesma obra. Revisão interna não é teste com leitores ou validação no campo.
