@@ -5,7 +5,7 @@ Não execute uma operação de risco para testar o que aprendeu. Não há aqui d
 
 Os exercícios são de papel. Escolha o problema que quer entender, não uma ordem obrigatória.
 
-- **Como começar?** [Primeira oportunidade](FICHA-PRIMEIRA-OPORTUNIDADE.md), [do ensaio à tarefa](FICHA-DA-PRATICA-A-RESPONSABILIDADE.md), [decisões reversíveis](FICHA-LEITOR-DECISAO-REVERSIVEL.md).
+- **Como começar?** [Primeira oportunidade](FICHA-PRIMEIRA-OPORTUNIDADE.md), [do ensaio à tarefa](FICHA-DA-PRATICA-A-RESPONSABILIDADE.md), [decisões reversíveis](FICHA-LEITOR-DECISAO-REVERSIVEL.md), [indicação não é garantia](FICHA-INDICACAO-NAO-E-GARANTIA.md).
 - **O lugar serve?** [Croqui e acesso](FICHA-CROQUI-E-ACESSO.md), [janela de suporte](FICHA-JANELA-DE-SUPORTE.md), [quatro perguntas de documentos em SC](FICHA-QUATRO-PERGUNTAS-SC.md).
 - **O que observar no animal?** [Pasto e fase](FICHA-PASTO-E-FASE.md), [anatomia e registros](FICHA-ANATOMIA-E-REGISTROS.md), [escolha acompanhada](FICHA-ESCOLHA-ACOMPANHADA.md), [opções reprodutivas](FICHA-OPCOES-REPRODUTIVAS.md), [observação e cuidado](FICHA-OBSERVACAO-E-CUIDADO.md), [antes da chegada](FICHA-ANTES-DA-CHEGADA.md).
 - **Quanto custa, o que foi vendido e o que entrou?** [Orçamento antes da primeira compra](FICHA-ORCAMENTO-PRIMEIRA-DECISAO.md), [quanto custa uma cria](FICHA-QUANTO-CUSTA-UMA-CRIA.md), [o animal mudou de lugar. Foi vendido?](FICHA-CADEIA-SEM-LUCRO-FANTASMA.md), [da oferta ao recebimento](FICHA-OFERTA-ATE-RECEBIMENTO.md).
