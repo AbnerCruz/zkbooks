@@ -16,7 +16,7 @@ Ainda não li de ponta a ponta prefácio/itens preliminares ou outras edições.
 
 ## Leitura por unidade (1930)
 
-### 1. “The Richest Man in Babylon” — pp. 3–18 (transcrição integral lida)
+### 1. “The Richest Man in Babylon” — pp. 3–15 (transcrição integral lida)
 
 Arkad, chamado de homem mais rico, responde a amigos que atribuem sua condição à sorte. Conta que desejou aprender a acumular, trabalhou como escriba e obteve de Algamish uma regra: guardar parte do que ganha. O relato prossegue por retornos periódicos de Algamish, fracasso de Arkad ao confiar em um fabricante de tijolos para comprar joias, outra tentativa de poupar, rendimentos consumidos em gastos, orientação para buscar competência específica e trabalho posterior administrando propriedades. No enquadramento final, ouvintes discutem sorte, disciplina, oportunidade, investimento, risco, conselhos competentes e prazer de viver.
 
@@ -24,7 +24,7 @@ Arkad, chamado de homem mais rico, responde a amigos que atribuem sua condição
 
 **Pressupostos e limites:** o exemplo dá por disponíveis algum excedente, trabalho remunerado e oportunidades de investimento e retrata ganhos de capital e mobilidade numa economia ficcional. Percentual de 10%, consulta a “homens que lidam com dinheiro” e ideia de retorno seguro não constituem recomendação atual universal; faltam produtos, inflação, tributação, diversificação, risco sistêmico e possíveis conflitos de interesse. O enredo atribui ascensão de Arkad à regra, mas ficção não estabelece causalidade.
 
-### 2. “The Gold Lender of Babylon” — pp. 19–34 (transcrição integral lida)
+### 2. “The Gold Lender of Babylon” — pp. 19–31 (transcrição integral lida)
 
 Rodan, armeiro, recebe 50 moedas como recompensa e procura Mathon para decidir se empresta o valor ao marido da irmã. Mathon enquadra empréstimo como decisão sobre finalidade, competência, capacidade de restituição e garantia. Uma fábula encaixada sobre boi e asno ilustra limites de ajudar; depois um baú de tokens apresenta empréstimos de tipos diferentes: com garantia material; respaldados por renda/trabalho; sem ativos nem renda confiável, que dependem de garantidores. Casos dos tokens contrapõem perda causada por paixão/descontrole, empréstimo produtivo ao agricultor, risco de jovem sem experiência e empréstimo a comerciantes conhecidos. Mathon recomenda avaliar plano e segurança, não ceder por pressão familiar e emprestar com cautela.
 
@@ -32,11 +32,11 @@ Rodan, armeiro, recebe 50 moedas como recompensa e procura Mathon para decidir s
 
 **Pressupostos e limites:** ponto de vista é de credor que protege capital e cobra remuneração; o texto não examina adequadamente assimetria de poder, custo do crédito, insolvência, risco de confisco da garantia nem deveres legais modernos. A categoria de risco baseada em garantias/“caráter” simplifica avaliação. Não transpor moral de família, gênero ou dívida sem leitura crítica.
 
-### 3. “The Camel Trader of Babylon” — pp. 35–48 (transcrição integral lida)
+### 3. “The Camel Trader of Babylon” — pp. 35–47 (transcrição integral lida)
 
-Tarkad está faminto e endividado quando Dabasir o confronta e conta sua trajetória: gastos acima da renda, saída de Babilônia, adesão a bandidos, captura e escravização. Como servo da esposa Sira, ouve dela uma interpretação moral sobre dívida e identidade; ela cria ocasião para fuga, que quase termina em morte no deserto. Dabasir decide voltar, enfrentar credores, negociar prazo e usar a experiência de cuidar de camelos para conseguir trabalho e depois prosperar com Nebatur. Retornando à moldura, Tarkad reage à história e Dabasir oferece comida e reconciliação.
+Tarkad está faminto e endividado quando Dabasir o confronta e conta sua trajetória: gastos acima da renda, saída de Babilônia, adesão a bandidos, captura e escravização. Como servo da esposa Sira, ouve dela uma interpretação moral sobre dívida e identidade; ela, uma das esposas do senhor sírio, cria ocasião para fuga, que quase termina em morte no deserto. Dabasir decide voltar, enfrentar credores, negociar prazo e usar a experiência de cuidar de camelos para conseguir trabalho com Nebatur por indicação de Mathon e depois prosperar. Retornando à moldura, Tarkad reage à história e Dabasir oferece comida.
 
-**Forma/mecanismos observáveis:** a história aninhada espelha o impasse de Tarkad; privação alimentar e audiência de comensais criam forte pressão emocional; mudança de perspectiva é marcada pela imagem do “vidro colorido”; culmina em uma máxima de determinação. A resolução combina retorno, conversa com credores, habilidade prévia (manejo de camelos), contato útil, emprego e parceria — mais componentes concretos que pura vontade.
+**Forma/mecanismos observáveis:** a história aninhada espelha o impasse de Tarkad; privação alimentar e audiência de comensais criam forte pressão emocional; mudança de perspectiva é marcada pela imagem do “pedra colorida”; culmina em uma máxima de determinação. A resolução combina retorno, conversa com credores, habilidade prévia (manejo de camelos), contato útil, emprego e parceria — mais componentes concretos que pura vontade.
 
 **Pressupostos e problemas éticos:** narração culpa Dabasir por dívida e celebra determinação mesmo diante de escravização e quase morte; Sira articula também sua própria opressão como mulher, mas a história não resolve sua condição. A narrativa desloca mecanismos estruturais e coerção para julgamento de “alma livre” versus “alma de escravo”, com linguagem humilhante. Não converter a moral em explicação real de pobreza, nem sugerir que fome/perigo seja ferramenta pedagógica segura. As condições de trabalho e escravidão são ficcionais e não evidência de mobilidade real.
 
@@ -57,8 +57,12 @@ Pendências críticas:
 
 ## Retomada exata
 
-Edição base provisória é 1930, OCLC 2209256, três histórias; todas as três transcrições foram lidas integralmente em inglês e analisadas acima. Próxima ação: verificar em catálogo bibliográfico independente dados de publicação e escopo do OCLC 2209256 e localizar/confirmar o exemplar de 1926; comparar unidades/variantes e consultar fontes acadêmicas e críticas. Conservar a página de 90 p. rotulada 1926 apenas como item não validado. Sem manuscrito e sem declaração de portão aprovado.
+Edição base provisória é 1930, OCLC 2209256, três histórias; todas as três transcrições foram lidas integralmente em inglês e analisadas acima. Próxima ação: localizar o exemplar de origem do scan rotulado 1926 e confirmar sua data e escopo; comparar unidades/variantes e consultar fontes acadêmicas e críticas. Conservar a página de 90 p. rotulada 1926 apenas como item não validado. Sem manuscrito e sem declaração de portão aprovado.
 
 ### Ampliação acadêmica inicial
 
 Busca específica localizou um artigo de 2025 de Gyan, Prempeh e Yeboah sobre os princípios econômicos do livro (C017). Está hospedado como preprint no ResearchGate e a plataforma explicita que itens nessa condição podem não ter peer review; o resumo descreve análise interpretativa sem avaliação empírica. Vale auditar referências e método como uma leitura acadêmica exploratória, mas não tratar linguagem de impacto ou causalidade como resultado verificado. Não foi encontrado nesta rodada estudo experimental sobre efeito pedagógico das histórias. PRH e Wiley repetem a história dos folhetos distribuídos por bancos/seguradoras (C006, C018); são fontes editoriais convergentes, não prova bibliográfica primária.
+
+### Rechecagem em revisão independente (2026-12-07)
+
+A [rota canônica WorldCat](https://search.worldcat.org/title/The-richest-man-in-Babylon-and-other-stories/oclc/2209256) confirmou OCLC 2209256, Denver, Clason Pub. Co., [1930], impresso em inglês. As páginas finais das narrativas são 15, 31 e 47 (imagens 31, 47 e 63 do fac-símile); os abres estão no sumário (imagem 15). A [Library of Congress](https://guides.loc.gov/fire-insurance-maps/copyright) confirma a regra de domínio público nos EUA para publicações estadunidenses anteriores a 1931 em 2026. A etiqueta da plataforma usa uma faixa posterior à data deste exemplar. A regra estadunidense não foi extrapolada a outras jurisdições nem a edições posteriores. C001/C002 representam um único artefato de edição incerta. C010–C016 representam uma edição e seus localizadores. C018 e L001 compartilham origem editorial para a alegação sobre 1926.
