@@ -11,3 +11,6 @@ A coordenação deve redistribuir as trilhas de descoberta em paralelo, inclusiv
 
 ## D007 — execução integral
 Aplicar imediatamente [D007](D007-ESCOPO-INTEGRAL.md): preservar a minuta, expandir pesquisa e conteúdo até cobrir o escopo original do zero à escala, registrar matriz de competências, inventário do acervo, aceite e entregas no PR/diário. Não declarar o livro completo com cobertura apenas introdutória.
+
+## D008 — formação por ação
+Aplicar [D008](D008-ARCO-DE-FORMACAO.md) imediatamente: expandir a trajetória de Lia além da preparação, com primeira matriz, cria, rebanho, terra e operação madura; integrar pesquisa D007, decisões realizadas, consequências e registro de continuidade. Preservar a minuta e produzir capítulos novos, não outro planejamento isolado.
