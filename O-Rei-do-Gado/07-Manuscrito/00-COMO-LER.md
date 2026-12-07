@@ -22,6 +22,6 @@ Na [ficha de retomada](FICHA-RETOMADA-SEM-RESPOSTA.md), o responsável não resp
 
 Na [ficha de decisões reversíveis](FICHA-LEITOR-DECISAO-REVERSIVEL.md), compare o que ainda é ensaio com o que já fez outra pessoa agir.
 
-Se quiser juntar as decisões, os **laboratórios** mudam mais de uma condição: [começar do zero](LABORATORIO-ZERO.md), [responder por um pequeno rebanho](LABORATORIO-PEQUENO-REBANHO.md) e [equilibrar uma operação madura](LABORATORIO-OPERACAO-MADURA.md). Você não precisa seguir as três situações como se fossem uma única trajetória. Em cada uma, responda antes de ler o gabarito.
+Se quiser juntar as decisões, os **laboratórios** mudam mais de uma condição: [verificar uma primeira oportunidade](LABORATORIO-ZERO.md), [sustentar uma janela de cuidado](LABORATORIO-PEQUENO-REBANHO.md) e [caixa e cobertura numa operação madura](LABORATORIO-OPERACAO-MADURA.md). Você não precisa seguir as três situações como se fossem uma única trajetória. Em cada uma, responda antes de ler o gabarito.
 
 Os dez capítulos são a espinha dorsal. Esta minuta incorpora cinco cenas intercaladas: 2A no mural, 4A no terreno, 6A nos registros do animal, 7A na decisão sobre reposição e 9A no caixa por datas. São parte da história, não a edição integral. A [diretriz D007](../D007-ESCOPO-INTEGRAL.md) amplia e aprofunda esta mesma obra. Revisão interna não é teste com leitores ou validação no campo.
