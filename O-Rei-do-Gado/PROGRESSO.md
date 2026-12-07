@@ -466,3 +466,7 @@ PDF A5 de 206 páginas e EPUB exportados de `bdbe59fc400dbfd43abf2b5d975f24e897e
 ### Continuação do ciclo 065 — seis ingressos sem multiplicar amostras
 
 [Acervo](04-Acervo/INDICE-CANONICO-D007.md#ingressos-065) atualizado a partir de chaves e recortes cotejados: Peron, Coimbra, Matte e Schopf em A; IFC Videira e evento de Araquari em R. Total 126 (64 A em recortes, 35 R, 9 S e 18 M); 120 é o subtotal anterior. Preservadas as distinções entre entidades, campi, épocas e documentos do mesmo experimento. Lemos ficou no dossiê sem promoção porque a Fig. 1 não teve confirmação visual separada. Não alegamos saturação ou acervo completo.
+
+## 2026-12-07 — ciclo 066, participar não é desempenhar
+
+[Comparação pedagógica de registros rurais](02-Investigacao-Pedagogica/D007-FORMACAO-RURAL-O-QUE-FOI-OBSERVADO.md): observação da docência e análise de plano não equivalem a manejo por iniciante; dados de início/fim/seguimento do PER não pareiam automaticamente as pessoas nem mostram exercício reobservado. Consultados textos e tabela primários, sem inventar participantes ou declarar retenção humana. A peça de escala segue com prova de mesa separada.
