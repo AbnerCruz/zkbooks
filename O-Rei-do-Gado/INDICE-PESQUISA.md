@@ -11,3 +11,5 @@ Mapa de navegação, não catálogo bibliográfico novo. Comece pelo [diário de
 **Contagem:** obra, edição, unidade narrativa, estudo e evento de acesso não são a mesma coisa. O registro L002 é um índice; as duas prévias T009/T024 dão acesso à mesma obra de Tahan; P001 segue o mesmo artigo quando aprofundado em outro ciclo; C001 não conta como leitura adicional. Uma releitura muda o nível de evidência, não o número de fontes únicas.
 
 **Portões:** G0 documentado. Sem aprovação de G1–G2 ou G4–G5; G3 e G6–G11 aguardam dependências. Nenhum manuscrito. A ordem das aprovações continua válida durante pesquisa paralela. Ver [próximas ações no diário](PROGRESSO.md).
+
+**Ciclo 010:** [matriz F01–F04](01-Investigacao-Literaria/CICLO-010-COBERTURA-G1.md), [síntese provisória G2](02-Investigacao-Pedagogica/CICLO-010-SINTESE-PROVISORIA.md), [pré-requisitos pecuários](03-Investigacao-Pecuaria/CICLO-010-MAPA-DE-PRONTIDAO.md) e [referências rastreáveis](04-Acervo/REFERENCIAS-RASTREAVEIS.md). Sem mudança de portões.

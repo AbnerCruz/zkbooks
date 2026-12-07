@@ -1,0 +1,20 @@
+# Ciclo 010 | Cobertura literária e acesso crítico
+
+| Pergunta | Evidência em confronto | O que fica em aberto |
+|---|---|---|
+| F01: restrições antes da solução? | Clason C015 expõe casos e critérios; Tahan III informa frações e indivisibilidade, mas a destinação da sobra surge na resolução. T039 permite cotejar partilha e contribuição líquida. CONEF X018 publica escolhas com condições e custos. | Não dizer que toda condição é visível antes de agir. Separar restrição física, premissa matemática e acordo entre personagens. |
+| F02: erro e nova tentativa? | C014 encena perda e troca de conduta. Em X019, Quaresma erra, recebe demonstração e melhora lentamente, sem êxito instantâneo. X016 tem correção verbal, mas não nova tentativa comprovada. X017 mostra nova tentativa no mesmo exercício, não retenção. | Os novos vizinhos não autorizam atribuir a Beremiz um ciclo de erro/correção em capítulos não lidos. |
+| F03: quem tem autoridade e recursos? | C016 tem habilidade e indicação; C014 e a recepção C025/RC01 põem oportunidade em tensão com mérito. T034 mostra mediação e adaptação em Libras; o acerto da multiplicação não audita a estimativa física. X019 contrapõe prestígio do proprietário à habilidade do empregado. | Para Tahan, discriminar leitura primária de formulações recuperadas por crítica, adaptação ou sumário. Não transportar relações sociais das ficções como normas. |
+| F04: transfere sem que lhe indiquem o princípio? | Nenhuma narrativa, por si só, demonstra autonomia do leitor. L003/L008 têm mediação em condições específicas. P011–P014 ajudam a formular testes, não a fechar este desfecho. | G1 precisa delimitar o que a leitura mostra; eficácia/transferência são perguntas de G2 ou validação posterior, não pré-requisito de G1. |
+
+## Três unidades em contraste
+
+- **X020.** Machado de Assis, [*O caso da vara*, PDF MEC, _Páginas recolhidas_](https://machado.mec.gov.br/obra-completa-lista/item/download/25_fcddef9a9bd325ad2003c64f4f4eb884#page=2), da fuga de Damião ao fecho antes de *O dicionário*. A rede dá abrigo e intercessão, não resolução demonstrada. A promessa de amparar Lucrécia cede quando Damião depende da protetora. Isso confronta narrativas em que o acesso ao patrono só teria benefícios; o texto não mostra agressão final nem saída definitiva do seminário.
+- **X021.** Júlia Lopes de Almeida, [*A Falência*, cap. XXII](https://pt.wikisource.org/wiki/A_Fal%C3%AAncia/XXII), transcrição da edição A Tribuna, 1901, pp. 397–411. Na crise, Nina rearranja espaço e ferramentas; Noca mobiliza contatos; capacidades e recursos anteriores abrem escolhas. Não há lucro ou pagamento da aula comprovados nessa unidade. Contraste com tratar poupança como resposta suficiente à ausência de renda.
+- **X022.** Maria Firmina dos Reis, [*Úrsula*, cap. IX](https://pt.wikisource.org/wiki/%C3%9Arsula/IX), transcrição da edição de 1859, pp. 88–95. Susana interroga a autonomia de Túlio diante da promessa implícita de proteção, a partir de sua própria memória de liberdade. A bênção não elimina a objeção; o desfecho da viagem não está nesta unidade. Analisar representação e agência; não equiparar escravização a restrições econômicas atuais.
+
+Unidades completas consultadas em transcrições, não obras integrais nem cotejo de cada página com os originais. A amostra amplia gênero, autoria e perspectiva; não é representativa.
+
+## Parecer focal Sol e estado
+
+O parecer pós-ciclo 009 reconheceu que F01–F04 já têm contrapesos e que C001, íntegras específicas de Tahan e variantes históricas não são automaticamente críticas, desde que nenhuma tese dependa dos trechos omitidos. Falta demonstrar diversidade da recepção crítica e justificar diminuição do ganho explicativo com uma busca focal, com incluídos/excluídos e objeções concretas. A presente matriz responde à lacuna documental de síntese, mas não simula saturação nem revisão independente das três novas unidades. G1 permanece aberto. Próxima busca: recepção crítica com texto e edição/limite identificados, sobretudo em Tahan, e comparação atualizada com objeções já registradas; encerrar a busca de edições assim que não mudar a conclusão.
