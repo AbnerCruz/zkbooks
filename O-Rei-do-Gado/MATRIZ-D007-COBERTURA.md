@@ -90,3 +90,5 @@ As linhas iniciais abaixo registram as lacunas na abertura de D007. Os avanços 
 - [E11, terra, água e fiscal](03-Investigacao-Pecuaria/D007-E-TERRA-AGUA-FISCAL.md): recorte de pesquisa com confronto independente de fontes oficiais e uma bancada de quatro linhas. Não emite certidão, não define validade de portaria nem autoriza caso real.
 
 - Após a auditoria de base, [anatomia e registros](07-Manuscrito/FICHA-ANATOMIA-E-REGISTROS.md) e [oferta a recebimento](07-Manuscrito/FICHA-OFERTA-ATE-RECEBIMENTO.md) passaram revisão focal e entraram no leitor (4/6 e 9/10). Não completam seleção acompanhada, eficácia externa, reinvestimento ou trânsito.
+
+- [B3/B5, limite sazonal](03-Investigacao-Pecuaria/D007-B-LIMITE-SAZONAL.md): distinguimos limite estimado/observado e coincidência de recursos no tempo. [Quatro perguntas em SC](07-Manuscrito/FICHA-QUATRO-PERGUNTAS-SC.md): quatro linhas de verificação podem mudar independentemente. Ambos crivos focais sem decisão aplicada.
