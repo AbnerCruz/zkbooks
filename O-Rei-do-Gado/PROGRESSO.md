@@ -154,3 +154,6 @@ G5 aprovado em decisão posterior a G4: cinco rotas e quatro testes de mesa, sem
 ### Ciclo 017 — decisão formal G7
 
 [Cobertura e checagem adversa](05-Metodo/G7-CENARIOS-ADVERSOS-E-CHECAGEM.md) receberam os complementos da revisão Sol. G7 aprovado como bancada, não como teste com pessoas ou validação de campo. G8 em arquitetura; sem manuscrito.
+
+## 2026-12-07 — ciclo 018, arquitetura em revisão
+[Mapa de 10 capítulos em quatro partes](06-Arquitetura-Literaria/ARQUITETURA-PRIMEIRA-EDICAO.md) e [critérios de revisão](06-Arquitetura-Literaria/CRITERIOS-DA-REVISAO.md) publicados como candidatos. A história fictícia é uma e contínua, com explicações e relatos verificáveis em consulta separada. G8 aguarda revisão independente, sem capítulos redigidos.
