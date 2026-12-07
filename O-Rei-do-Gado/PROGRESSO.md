@@ -64,3 +64,10 @@ Recebi e apliquei a [D006](https://github.com/AbnerCruz/zkbooks/pull/3#issuecomm
 Adiados: autenticação material do scan C001 (a edição de Denver 1930 basta ao recorte), datação fina sem efeito na interpretação, e repetir os acessos sem rendimento a Tahan. A lacuna da edição Record fica registrada no ciclo 006; retomar se houver exemplar legítimo identificável ou conclusão material que dependa dele. G1 aberto, G2/G4/G5 em pesquisa paralela; nenhum portão adicional aprovado. Sem manuscrito.
 
 Retomada: A comparar exemplo com feedback e tentativa refeita; B testar fonte sobre seleção autônoma do princípio sem pista; C buscar caso de saída efetiva do corte ou de entrada verificável com restrições iniciais, e contrastar com exigências atuais de oportunidades e capacitação apenas por fontes públicas. Cruzar por pergunta, não somar URLs como produtividade.
+
+
+### Parecer independente focal do ciclo 007
+
+O revisor Sol médio confirmou no artigo CC&T (p. 3) as 35 propriedades de nove municípios e o período de entrevistas (22/09–01/10/2020, publicação em 2023). O item 17 do questionário é percepção declarada, não custo contábil. A prosa e a Tabela 4 invertem a distribuição; nenhum percentual do item 17 é utilizável. Os 8/35 do item 18 manifestaram intenção de sair: não foram observadas oito saídas. O comparativo censitário da Epagri não sustenta vagas atuais nem renda. Além disso, há divergências entre os resumos em português e inglês nas taxas por cadeia de leite, suínos e frangos; esses números ficam fora até auditoria das tabelas de origem.
+
+Na aprendizagem, a meta-análise de Mar não mede execução ou decisão prática, e a estimativa de memória apresenta sinal de viés de publicação. Na literatura, a apresentação institucional da Embrapa descreve trabalho experimental e coletivo, mas não demonstra que a narrativa causou aprendizagem, transferência ou retorno econômico. A revisão foi focal, não aprovação de um portão. A próxima rodada mantém as três trilhas e as hipóteses abertas.
