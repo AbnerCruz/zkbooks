@@ -1,0 +1,6 @@
+# Diário de execução
+## 2026-12-07 — ciclo 001
+Autorização integral recebida; princípio cozinha incorporado. Fundação publicada na main em diretório isolado; repositório público, dados pessoais omitidos. Protocolo v0.1 e lote inicial de 20 registros-semente. Consultas iniciais: Malba Tahan metodologia/resolução de problemas, Clason parábolas/folhetos, narrativa versus exposição meta-análise, técnicas de aprendizagem, TARCiS, PRISMA-ScR, transferência National Academies, exemplos resolvidos/carga cognitiva, persuasão narrativa, livros semelhantes a Clason. Triagem de páginas/resumos, nenhuma leitura integral contabilizada. 
+Hipóteses a testar: narrativa para compreensão; problemas contextualizados para raciocínio; exemplos guiados antes de autonomia; recuperação e variação de contextos para transferência; narrativa pode persuadir sem demonstrar veracidade. 
+Próximo passo: obter acesso legal às obras fundadoras, realizar leitura analítica por unidade, extrair referências das pesquisas, expandir por citações e críticas e registrar evidências específicas. Ainda não é momento de definir o método ou redigir capítulos. 
+Bloqueios: acesso integral às edições ainda não confirmado; sem entrevistas ou validação de campo realizadas. Não há processo contínuo em execução.
