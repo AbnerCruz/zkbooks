@@ -18,5 +18,6 @@ Auditoria focal de outro pesquisador, baseada em `93f14cc3b438af88607c670c81399b
 | Operações pareadas, OP01–02 | Handle e PDF do programa de pós-graduação da UFRRJ = OP01. Infoteca e BDPA do Documento 154 = OP02; anais antecedentes de 2004 não contam como réplica, nem geram nova linha. |
 | Entrada em trabalho, IT01–02 | URL do PDF editorial e DOI REVER = mesmo artigo; páginas e UUID do PDF do IF Goiano = um único relatório, não um documento por visita. Não equivalem a Costa/Vale, PER ou notícias de oferta e visita. |
 | Terra e capital, DI01/TA02 | Fernandes (handle UFRGS 10183/72249) já é DI01, mesmo quando cotejado por páginas novas; DOI/Interações/SciELO = o artigo de Guedes e Cazella, TA02. Não contar entrevistas como publicações, nem trabalho relacionado dos autores como nova amostra sem cotejo. |
+| Relógios de cria, RC01–03 | Embrapa/SciELO/DOI de Cavalcante são o mesmo artigo. PDF Embrapa/RBZ/SciELO/DOI de Forster são um artigo e duas comparações na mesma amostra; não somar uma identidade por raça ou época. BP18 em PDF/ISBN/Infoteca é um boletim (2005), não uma linha por ano. |
 
 Para promover uma ficha futuramente, registrar chave, edição, acesso legal, localizador, relação com fontes já fichadas e crivo. Distinguir uma unidade bibliográfica nova de evidência independente e da profundidade de leitura.

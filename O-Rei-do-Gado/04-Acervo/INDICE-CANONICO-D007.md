@@ -2,7 +2,7 @@
 
 **Recorte fechado em `7555c6b391e60f1b07b2d766df10b01c2d4ba8cc`.** Este arquivo reúne o catálogo nomeado; não substitui os dossiês nem declara cumprimento da meta de 1.050, leitura de tudo ou saturação de qualquer domínio. São **108 identidades documentais registradas neste recorte**: **77** do núcleo formal histórico, **19** do lote D/E conferidas como identidades distintas desse núcleo, e **12** referências primárias adicionais de D007 com localizador e acesso comprovados por registro no repositório. As duas últimas parcelas ficam separadas do piso formal de 77 para que a revisão independente possa validá-las ou reclassificá-las sem alterar o histórico. São artigos, documentos, obras, registros, bases e metadados, **não 108 estudos nem 108 leituras**. O catálogo não afirma que não existam outras fontes utilizadas pelo projeto.
 
-**Atualização:** o total corrente é 137; ver [nove ingressos primários](#ingressos-055), [três recortes literários](#ingressos-056) [seis ingressos de SC/RS](#ingressos-065) [dois estudos de formação rural](#ingressos-067) [três recortes longitudinais](#ingressos-068) [duas operações em série](#ingressos-070) [um recorte de sucessão](#ingressos-072) [dois estudos sobre entrada e tarefa](#ingressos-073) e [um recorte novo de acesso à terra](#ingressos-077). Os subtotais históricos abaixo não devem ser somados duas vezes.
+**Atualização:** o total corrente é 140; ver [nove ingressos primários](#ingressos-055), [três recortes literários](#ingressos-056) [seis ingressos de SC/RS](#ingressos-065) [dois estudos de formação rural](#ingressos-067) [três recortes longitudinais](#ingressos-068) [duas operações em série](#ingressos-070) [um recorte de sucessão](#ingressos-072) [dois estudos sobre entrada e tarefa](#ingressos-073) [um recorte novo de acesso à terra](#ingressos-077) e [três recortes do ciclo biológico](#ingressos-078). Os subtotais históricos abaixo não devem ser somados duas vezes.
 
 **Navegação:** [L, M e P](#nucleo-lmp) · [Registros R](#nucleo-r) · [Lote D/E](#lote-dee) · [Adições D007](#adicoes-d007) · [Não somados](#nao-somados).
 
@@ -310,3 +310,16 @@ Base `1f803d3d76cee025ea27ba702aa25d8567935300`. **Total corrente: 126 identidad
 | TA02 | [Guedes e Cazella, Interações, 2019, DOI 10.20435/inter.v20i4.1877](https://doi.org/10.20435/inter.v20i4.1877) | Economia / A | §§1, 4.1–4.2. Tomadores e cedentes no Meio-Oeste de SC; pesquisa qualitativa agrícola, não cálculo de capacidade para uma matriz ou oferta vigente. |
 
 [Rastreio e contraste](../03-Investigacao-Pecuaria/D008-FONTES-DE-ACESSO-A-TERRA-E-PRIMEIRA-MATRIZ.md).
+
+<a id="ingressos-078"></a>
+## Ciclos de gestação e desmama
+
+**Total corrente: 140 identidades: 78 A, 35 R, 9 S e 18 M.** Ciência agropecuária: 26. São três textos distintos em recortes, não normas de duração ou desmama, nem três provas de uma fazenda catarinense.
+
+| ID | Identidade e chave | Domínio / nível | Localizador e limite |
+| --- | --- | --- | --- |
+| RC01 | [Cavalcante et al., RBZ 2001, 10.1590/S1516-35982001000600010](https://doi.org/10.1590/S1516-35982001000600010) | Ciência agropecuária / A | pp.1452–1454, T2. Gestação estimada no rebanho consultado, não a partir da compra; mês/ano não isolam efeito de clima ou dieta. |
+| RC02 | [Forster, Pimentel e Moraes, RBZ 2010, 10.1590/S1516-35982010001100030](https://doi.org/10.1590/S1516-35982010001100030) | Ciência agropecuária / A | pp.2546–2550, Métodos e T3–4. 95 pares; época de nascimento e grupo racial são recortes diferentes; peso ajustado não data cada desmama. |
+| RC03 | [Vieira et al., BP18 Embrapa, 2005, 326265, ISBN 8529702069](https://www.infoteca.cnptia.embrapa.br/infoteca/handle/doc/326265) | Ciência agropecuária / A | pp.29–31, T7 e Fig.10. Um sistema de Terenos; média dos desmamados, não proporção de todos os nascidos; observação de pasto não é calendário universal. |
+
+[Rastreio e confronto](../03-Investigacao-Pecuaria/D008-RELOGIOS-DA-PRIMEIRA-CRIA.md).
