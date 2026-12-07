@@ -4,3 +4,5 @@
 - D003 — 2026-12-07 — Decisão operacional: diretório isolado na main; preservar outros projetos; privacidade por se tratar de repo público; não publicar dados pessoais. Título provisório.
 - D004 — 2026-12-07 — Decisão operacional: metas de referência indicativas; distinguir descoberta, acesso, leitura, análise e utilização. Revisão da qualidade e cobertura antes de fechar cada fase.
 - D005 — 2026-12-07 — Decisão operacional: delegação por fases com portões, modelos, rastreabilidade e coordenação. Permitir aprofundamento e reorganização justificada sem antecipar conclusões. Não há aprovação de conteúdo ainda não pesquisado.
+
+- D006 — 2026-12-07 — Correção autorizada pelo leitor após fiscalização: distinguir descoberta de aprovação; paralelizar frentes independentes; limitar bloqueios de acesso; priorizar relevância pedagógica e pecuária; revisão proporcional ao risco e à importância; comprovar alinhamento no PR, diário e artefatos. Ver GOVERNANCA.md v2. Preservados rigor, portões e trabalho anterior.
