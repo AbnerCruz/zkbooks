@@ -8,7 +8,7 @@ Naquele sábado, o primeiro a chegar à mesa foi um ruído. O telefone de Raul, 
 
 Raul disse aquilo olhando para o pátio, como se a frase já tivesse aberto espaço lá fora. Lia o acompanhou com os olhos. Do lugar onde estava, via a lateral do galpão, a sombra curta da calha e um bezerro que ainda levava uns segundos para achar a mãe quando ela passava atrás de outro animal. A notícia não tinha mudado nada naquele quadro. Mas, na voz de Raul, havia mudado o sábado inteiro.
 
-Cida puxou a nota que o telefone deslocara e alisou o papel com a mão. O movimento deixou à mostra o caderno aberto. Numa linha antiga, um animal já tinha saído da fazenda. Na casa do recebimento restava um risco a lápis. Lia se lembrava dele. Fazia tempo que passava por aquela página e imaginava que o risco fosse só um jeito de Cida marcar o que já estava resolvido.
+Cida puxou a nota que o telefone deslocara e alisou o papel com a mão. O movimento deixou à mostra o caderno aberto. Numa linha antiga estava a saída de um lote anterior, que não era o da mensagem de Raul. Aqueles animais já tinham deixado a fazenda. Na casa do recebimento restava um risco a lápis. Lia se lembrava dele. Fazia tempo que passava por aquela página e imaginava que o risco fosse só um jeito de Cida marcar o que já estava resolvido.
 
 — E esse daqui? — perguntou.
 
