@@ -450,3 +450,7 @@ No [laboratório maduro](07-Manuscrito/LABORATORIO-OPERACAO-MADURA.md), dois for
 ### Continuação do ciclo 063 — segunda prova editorial entregue
 
 PDF A5 de 206 páginas e EPUB exportados de `bdbe59fc400dbfd43abf2b5d975f24e897e0421a` e entregues ao leitor como **minuta parcial em revisão**, no lugar da prova de 181 páginas para leitura nova. Dez capítulos, cinco interposições, 24 fichas e quatro laboratórios. As seis fichas novas e a abertura por percursos estão no arquivo. Conferidas páginas representativas do PDF, numeração, destinos internos, passagem da pergunta ao gabarito; 162 marcadores e 266 links. EPUB: 45 arquivos XML parseados, 254 destinos internos conferidos e zero inválidos. Não é teste em dispositivo do leitor, prova com humanos nem G9–G11. A passagem de prática sob supervisão para guarda real e a transição sustentada para grande escala/patrimônio seguem lacunas.
+
+## 2026-12-07 — ciclo 064, decidir uma vez não é ter alçada permanente
+
+[Nova ficha D10](07-Manuscrito/FICHA-QUEM-DECIDE-NA-SEGUNDA-VENDA.md) (`dd501f1`) incorporada após resposta cega Sol. Uma proposta no lote autorizado foi aprovada dentro do limite e da data; a seguinte segue em aberto depois do fim da autorização. Prorrogar só a janela permite decidir, sem provar decisão, entrega, recebimento, titularidade nova ou sucessão. Renomeamos os eventos como propostas; os papéis são fictícios e não são modelos legais. Sem campo, teste de leitor humano ou novo gate.
