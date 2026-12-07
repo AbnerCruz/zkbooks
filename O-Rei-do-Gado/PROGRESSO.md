@@ -414,3 +414,7 @@ Após cotejo contra chaves e aliases, entraram [Franklin, Edgeworth e Defoe](04-
 ### Continuação do ciclo 057 — achar a ficha sem interromper a história
 
 Revisão Sol indicou dois percursos na abertura: seguir a ficção, ou ir ao Guia por uma pergunta. A abertura conserva Vocabulário, Casos, Caderno e respostas; o Guia agrupa os vinte títulos de fichas e os quatro laboratórios já disponíveis. Teste mecânico: todo destino Markdown presente na abertura anterior continua na abertura ou no Guia. Mantido o rótulo de minuta parcial em revisão. Não é teste com leitores nem publicação integral.
+
+## 2026-12-07 — ciclo 058, não preencher o que ficou fora de vista
+
+[C6: primeiro registro da cria](03-Investigacao-Pecuaria/D007-C-PRIMEIRO-REGISTRO-DA-CRIA.md) e [D9: entrega e recebimento contestado](03-Investigacao-Pecuaria/D007-D-ENTREGA-E-RECEBIMENTO-CONTESTADO.md) preservam duas fronteiras. Dos 185 nascimentos observados na pesquisa da Embrapa, 146 foram vistos até o fim da primeira mamada; o restante não vira ausência. Um segundo desenho selecionou 90 crias em condições delimitadas, sem medir pelo mesmo denominador. No recorte de leilão do TJPR, arremate, entrega e vencimento aparecem no relato judicial, mas não o recebimento. No TJMS, 50 processos não representam todas as vendas; a categoria de pagamentos alegados a terceiros não demonstra quitação ou taxa de mercado. Foram excluídas cifras incoerentes no acórdão. Nenhum documento novo promovido ao catálogo, nenhuma aplicação veterinária, aconselhamento jurídico ou fechamento de gate.
