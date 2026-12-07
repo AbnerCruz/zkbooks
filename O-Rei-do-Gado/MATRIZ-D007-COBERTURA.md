@@ -33,3 +33,6 @@ Estado inicial após a auditoria do escopo: nenhum domínio está aprovado integ
 - [9A, Parte IV](07-Manuscrito/PARTE-IV.md#9a-do-outro-lado-do-caderno) ([rastreio](07-Manuscrito/INTERPOSICAO-9A-RASTREIO.md)): dois canais, uma cabeça hipotética e o vencimento que antecede o dinheiro (8–10). Não resolve condições sanitárias nem escala aplicada.
 
 - [E11, contraste documental](03-Investigacao-Pecuaria/D007-E-TRANSITO-E-PROVA-DOCUMENTAL.md): exercício em bancada separa consulta, certificado, finalidade/destino e atos posteriores; sem conclusão sobre data ou trânsito concretos.
+
+- [C6, reprodução e retenção](03-Investigacao-Pecuaria/D007-C-REPRODUCAO-RETENCAO.md): distingue projeção, eventos documentados e mérito estimado. Acrescenta cartão comparativo em bancada, não escolha de reprodutor, protocolo ou domínio integral.
+- [Caderno de decisões](07-Manuscrito/CADERNO-DE-DECISOES.md) e [gabarito](07-Manuscrito/CADERNO-RESPOSTAS.md): itens 8–10 exigem aplicar as três cenas em dados diferentes; não foram aplicados a leitores.

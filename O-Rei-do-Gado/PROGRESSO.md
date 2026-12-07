@@ -199,3 +199,9 @@ Três agentes redigiram em branches isoladas: 4A (e7114fa19d831812e89345d3ffa6e0
 Prosseguem em paralelo as investigações de entrada e aprendizado, pressão de pastejo, reprodução e retenção, economia/escala e inventário, trânsito/documentos e revisão técnica. A matriz registra o que ainda não foi ensinado ou medido.
 
 No mesmo ciclo, a [bancada E11](03-Investigacao-Pecuaria/D007-E-TRANSITO-E-PROVA-DOCUMENTAL.md) confrontou o mapa e guia de 2025 com as Portarias 48/71, Nota DIDAG 002/2026 e manual MAPA. Sol confirmou que as datas não coincidem e que consulta pública não substitui o certificado no recorte analisado. Não foi emitida guia, classificado trânsito real ou convertida a divergência em data operacional para o leitor.
+
+## 2026-12-07 — ciclo 025, transferência de leitura e reprodução em recorte
+
+O [caderno](07-Manuscrito/CADERNO-DE-DECISOES.md) acrescenta três exercícios com novos dados e [respostas separadas](07-Manuscrito/CADERNO-RESPOSTAS.md): acesso/água e janelas de forragem, categoria/histórico e observação, caixa com despesa efetivamente em aberto. O [guia](07-Manuscrito/APENDICE-GUIA-DE-CONSULTA.md) acrescenta o esquema textual dos quatro compartimentos e o retorno à boca. Os gabaritos foram recalculados em mesa; não foram aplicados a leitores. A [frente C](03-Investigacao-Pecuaria/D007-C-REPRODUCAO-RETENCAO.md), original `41802db`, recebeu revisão Sol: 16/20 avaliadas, 12/16 positivas na avaliação, 11 e 9 crias registradas por 20 fêmeas expostas, 2/4 vínculos de fêmeas conciliados; não inferir mães ou perdas entre estágios sem rastreio. As pistas de seleção não são indicação de acasalamento.
+
+A, B e o lote do acervo D/E foram produzidos em branches isoladas; entram no próximo checkpoint após verificação. A investigação nova de saúde, forragem por fase, histórias documentadas e governança continua em paralelo. Gates integrais abertos.

@@ -26,6 +26,19 @@ Uma anotação útil contém **o que mudou**, **quando foi visto**, **quem obser
    
 [Observação e encaminhamento](../03-Investigacao-Pecuaria/CICLO-014-OBSERVACAO-E-ENCAMINHAMENTO.md) distingue referência técnica internacional, serviço oficial e estudo de viabilidade feito em outros animais e contexto. Uma fonte não substitui a outra.
 
+## 3A. Quatro compartimentos, um estômago
+
+Esquema funcional simplificado, legível sem figura. Não representa escala, posição anatômica exata ou o destino de toda partícula.
+
+| Parte | Pergunta que o desenho responde |
+|---|---|
+| Rúmen | Onde microrganismos fermentam parte do alimento? |
+| Retículo | O que trabalha junto ao rúmen na movimentação do conteúdo? |
+| Omaso | Onde há passagem adiante e participação na absorção de água? |
+| Abomaso | Qual é o compartimento glandular? |
+
+**Duas setas, não uma fila de quatro bolsas:** boca → rúmen e retículo; uma parte do conteúdo pode voltar à boca e ser mastigada de novo. O conteúdo que prossegue passa pelo omaso e pelo abomaso. O movimento observado da mandíbula é uma descrição, não uma inspeção do interior do animal. Veja a base e seus limites no [rastreio da cena 6A](INTERPOSICAO-6A-RASTREIO.md).
+
 ## 4. A cria em uma linha do tempo, não em uma porcentagem solta
 **Coorte** é o grupo que você consegue identificar e acompanhar no mesmo recorte. Para cada etapa, escreva data, identificação, definição usada, número de registros válidos e quantidade desconhecida. Se avaliou apenas parte do grupo, informe cobertura. Uma ficha de prenhez não é ficha de nascimento. Um parto não garante sobrevivência. Desmame é um ponto posterior de acompanhamento. Se o pesquisador pesa só os sobreviventes, a média de peso não descreve quem não chegou até lá.
 
