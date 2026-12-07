@@ -47,3 +47,36 @@ IDs conferidos nos documentos existentes. [Mapa C010](../03-Investigacao-Pecuari
 | R024 | [IFC Camboriú, curso técnico integrado](https://portal.datacenter.ifc.edu.br/cursos/tecnico-agropecuaria-integrado-camboriu/) | Correlato ao setor, não acesso avulso. |
 | R025 | [Senar/SC, chamada de empresas](https://sistemafaesc.com.br/senar/noticias/senar-sc-abre-vagas-para-empresas-rurais-no-programa-jovem-aprendiz-cotista) | Não confirma vaga de corte. |
 | R026 | [MTE CONAP, CBO 623110 p.332](https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/aprendizagem-profissional/arquivos-aprendizagem-profissional/conap-janeiro-2021-v-1-1.pdf#page=332) | Catálogo ocupacional, não contratação. |
+
+## R027–R053 — evidências já localizadas, agora indexadas
+Recortes e fichas documentais, não leitura integral. Casos em C014/C015, técnicos em C012/C014/C016, sucessão em C016. O diário das extrações identifica quais tiveram revisão Sol. Espelho e edição de mesma fonte não são IDs adicionais. Dependência de autoria/linhagem não significa confirmação independente.
+
+| ID | Fonte/localizador | Domínio primário | Limite |
+|---|---|---|---|
+| R027 | [Ribeiro 2009, §6.7](https://lume.ufrgs.br/handle/10183/17261) | Histórias | Após acesso a lote; não começo sem recursos. |
+| R028 | [Melo 2012, quadros pp.225–226, pp.228–230](https://repositorio.ufscar.br/items/4912b414-cb29-4a90-87a0-3c2a3de881e7) | Histórias | Cessação comercial naquela unidade; não liquidação total. |
+| R029 | [Silva 2007, §4.5.2 p.104](https://acervodigital.ufpr.br/handle/1884/17461) | Histórias | Saída temporária relatada, p.139 é outro caso. |
+| R030 | [Reprotec, manejo e transição](https://blog.epagri.sc.gov.br/projeto-impulsiona-producao-de-carne-bovina/) | Histórias | Dois casos, uma publicação participante. |
+| R031 | [Souza & Cleps Junior, Tópos §3.3](https://revista.fct.unesp.br/index.php/topos/article/view/2235) | Histórias | Contexto de contratos, não corroboração individual. |
+| R032 | [Senar/SC Jaguaruna, 16/10/2026](https://sistemafaesc.com.br/senar/noticias/mulheres-conhecem-tecnicas-de-criacao-de-gado-de-corte-em-jaguaruna) | Habilidades humanas | Visita realizada; não oferta ou prática autônoma. |
+| R033 | [Senar/SC São Miguel do Oeste, 29/10/2026](https://sistemafaesc.com.br/senar/noticias/alunos-do-curso-tecnico-em-zootecnia-do-polo-de-sao-miguel-do-oeste-vivenciam-rotina-de-propriedades-da-regiao) | Habilidades humanas | Visita curricular, não acesso avulso. |
+| R034 | [Vaz & Lobato, matrizes, Métodos e T.5](https://doi.org/10.1590/S1516-35982010000500016) | Ciência agropecuária | Desfecho das mães; limite ano/idade. |
+| R035 | [Vaz & Lobato, novilhas, Métodos e T.5](https://doi.org/10.1590/S1516-35982010000100019) | Ciência agropecuária | Categorias distintas; não equivalência, p conflitante. |
+| R036 | [Vaz, Lobato & Restle 2014, pp.1838–45](https://seer.ufu.br/index.php/biosciencejournal/article/view/22209) | Economia | Modelo com dados relacionados, não lucro observado. |
+| R037 | [Epagri, Pecuária de Corte, §15.3](https://docweb.epagri.sc.gov.br/website_epagri/Livro/Pecuaria-de-Corte.pdf#page=103) | Ciência agropecuária | Relato de pacote de assistência, taxas não reconciliadas. |
+| R038 | [Cidasc, notificação](https://www.cidasc.sc.gov.br/defesasanitariaanimal/vigilancia-epidemiologica-notificacao/) | Legislação/contexto | Portal de encaminhamento, não diagnóstico. |
+| R039 | [MAPA, Sistema de Informação em Saúde Animal](https://www.gov.br/agricultura/pt-br/assuntos/defesa-agropecuaria/animal/planejamento-saude-animal/sistema-de-informacao-em-saude-animal) | Legislação/contexto | Nível nacional, não avaliação clínica nem prazo individual. |
+| R040 | [Romero 2023, §§2–5](https://doi.org/10.3390/ani13233659) | Ciência agropecuária | Viabilidade de indicadores em engorda tropical, não validação SC. |
+| R041 | [Embrapa fichas 2002, pp.11–12](https://www.infoteca.cnptia.embrapa.br/infoteca/handle/doc/325393) | Ciência agropecuária | Ferramenta de registro, não efetividade ou dever jurídico. |
+| R042 | [MAPA, SISBOV](https://www.gov.br/agricultura/pt-br/assuntos/sanidade-animal-e-vegetal/saude-animal/cgtqa/dpc/sisbov) | Legislação/contexto | Rastreabilidade e certificação não equivalem a GTA. |
+| R043 | [Christofari, leilões gaúchos T.2](https://doi.org/10.1590/S1516-35982009000100024) | Economia | Lotes vendidos/ofertados, não dinheiro recebido. |
+| R044 | [Caleman e Zylbersztajn, MS, quadros 2–4](https://doi.org/10.1590/S0103-20032012000200002) | Economia | Questionários retrospectivos, sem taxa de inadimplência. |
+| R045 | [Piccin, patrimônio e trajetória, método](https://www.scielo.br/j/rbcsoc/a/Dbn9shZPtFCsJj5RqW55gCP/?lang=pt) | Economia | Etnografia, não prova de sucessão jurídica. |
+| R046 | [Decreto 59.566, arts.3–4](https://www.planalto.gov.br/ccivil_03/decreto/antigos/d59566.htm) | Legislação/contexto | Texto vigente não classifica caso concreto. |
+| R047 | [Estatuto da Terra, art.96 §§1 e 4](https://www.planalto.gov.br/ccivil_03/leis/l4504compilada.htm) | Legislação/contexto | Lei 11.443 identificada como ato modificador; não teste universal. |
+| R048 | [Código Civil, arts.593–594](https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm) | Legislação/contexto | Não substitui leis especiais ou trabalhistas. |
+| R049 | [Epagri/Cepa estiagem 2020, fig.8/tab.4](https://docweb.epagri.sc.gov.br/website_cepa/publicacoes/Efeitos_socieconomicos_da_estiagem_e_pandemia.pdf#page=19) | Ciência agropecuária | Recorte histórico, efeitos regionais heterogêneos. |
+| R050 | [Schmidek et al., Métodos/T.1](https://www.scielo.br/j/rbz/a/m5NMtj9tmxLMdD6hcKhHmTK/?lang=en) | Ciência agropecuária | Janelas cumulativas, não somar taxas. |
+| R051 | [Ruminants 2023, §§2.6–3.1](https://doi.org/10.3390/ruminants3040029) | Ciência agropecuária | Sobrevivência e desempenho entre sobreviventes não são equivalentes. |
+| R052 | [Embrapa BP13, §§4.1–4.3](https://old.cnpgc.embrapa.br/publicacoes/bp/bp13/04resultados.html) | Ciência agropecuária | Três denominadores de mortalidade, histórico, números não aplicáveis. |
+| R053 | [Nottar & Favretto 2021, T.7–9](https://doi.org/10.21527/2237-6453.2021.55.11597) | Habilidades humanas | Consulta/intenção não são autoridade ou sucessão, rótulo da T.8 em quarentena. |
