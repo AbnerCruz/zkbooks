@@ -80,7 +80,7 @@ Raul entrou, ouviu a última parte e riu.
 
 — Sozinho? — perguntou Cida.
 
-Ele riu de novo, mas menos. Passou o dedo na linha da dobra e guardou a folha sem rasgá-la. A abertura continuaria no desenho. Não chamaria ninguém para começar a mexer no lugar, nem ia contar com um lote maior naquela estação. Pediu a Cida que deixasse o caderno da rotina e o de entradas disponíveis para o que de fato combinassem sobre o trabalho de amanhã.
+Ele riu de novo, mas menos. Pôs o recibo do conserto da porteira velha no caderno do caixa. Estava pago. No verso do desenho, ao lado da medida da velha, anotou: *troca, falta separar o dinheiro*. Passou o dedo na linha da dobra e guardou a folha sem rasgá-la. A abertura continuaria no desenho. Não chamaria ninguém para começar a mexer no lugar, nem ia contar com um lote maior naquela estação. Pediu a Cida que deixasse o caderno da rotina e o de entradas disponíveis para o que de fato combinassem sobre o trabalho de amanhã.
 
 Quando Lia se levantou para ir, viu pelo vão da janela o mesmo terreno que Raul desenhara. Nada impedia que ele voltasse ao papel mais tarde. Mas, naquele dia, desistir de iniciar os trabalhos significava que o que já existia não teria de pagar o preço de uma promessa que ninguém havia aceitado.
 
