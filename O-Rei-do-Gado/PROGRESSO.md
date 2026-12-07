@@ -4,3 +4,6 @@ Autorização integral recebida; princípio cozinha incorporado. Fundação publ
 Hipóteses a testar: narrativa para compreensão; problemas contextualizados para raciocínio; exemplos guiados antes de autonomia; recuperação e variação de contextos para transferência; narrativa pode persuadir sem demonstrar veracidade. 
 Próximo passo: obter acesso legal às obras fundadoras, realizar leitura analítica por unidade, extrair referências das pesquisas, expandir por citações e críticas e registrar evidências específicas. Ainda não é momento de definir o método ou redigir capítulos. 
 Bloqueios: acesso integral às edições ainda não confirmado; sem entrevistas ou validação de campo realizadas. Não há processo contínuo em execução.
+
+## Ciclo 002 — fechamento da fundação operacional
+Verificados os quatro arquivos iniciais na main. Publicados GOVERNANCA.md, MODELOS-PESQUISA.md, DECISOES.md e MISSAO-AGENTE.md. G0 operacional completo: escopo, protocolo, critérios de portão, modelos, continuidade e delegação. Sem revisão independente ainda. Pesquisa não avançou neste ciclo; 20 registros-semente permanecem sujeitos à validação bibliográfica. Próxima missão: executar MISSAO-AGENTE.md, começando pela auditoria das sementes e acesso legal às obras fundadoras. Nenhum capítulo escrito. Sem execução autônoma em andamento.
