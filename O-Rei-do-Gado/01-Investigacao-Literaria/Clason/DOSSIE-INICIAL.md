@@ -58,3 +58,7 @@ Pendências críticas:
 ## Retomada exata
 
 Edição base provisória é 1930, OCLC 2209256, três histórias; todas as três transcrições foram lidas integralmente em inglês e analisadas acima. Próxima ação: verificar em catálogo bibliográfico independente dados de publicação e escopo do OCLC 2209256 e localizar/confirmar o exemplar de 1926; comparar unidades/variantes e consultar fontes acadêmicas e críticas. Conservar a página de 90 p. rotulada 1926 apenas como item não validado. Sem manuscrito e sem declaração de portão aprovado.
+
+### Ampliação acadêmica inicial
+
+Busca específica localizou um artigo de 2025 de Gyan, Prempeh e Yeboah sobre os princípios econômicos do livro (C017). Está hospedado como preprint no ResearchGate e a plataforma explicita que itens nessa condição podem não ter peer review; o resumo descreve análise interpretativa sem avaliação empírica. Vale auditar referências e método como uma leitura acadêmica exploratória, mas não tratar linguagem de impacto ou causalidade como resultado verificado. Não foi encontrado nesta rodada estudo experimental sobre efeito pedagógico das histórias. PRH e Wiley repetem a história dos folhetos distribuídos por bancos/seguradoras (C006, C018); são fontes editoriais convergentes, não prova bibliográfica primária.
