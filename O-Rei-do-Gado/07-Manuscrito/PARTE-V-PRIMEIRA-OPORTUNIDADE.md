@@ -60,7 +60,7 @@ Adélia perguntou o que ela faria se Ivo não estivesse no portão. Lia lembrou 
 
 — Se o Ivo não estiver lá, me chama. Não vai ter de resolver tudo sozinha.
 
-Acertaram setenta e dois no fim da manhã pelo trabalho na baixada. Se houvesse margem para ir ao alto, decidiriam antes de começar outra viagem. Adélia faria o transporte no carrinho junto com Lia até o ponto de entrega, fora da área dos animais. Ivo receberia lá. Lia conferiu as passagens: doze de ida e volta. Tinha esse dinheiro de uma sobra do transporte da fábrica, depois das contas de casa. Pôs o troco junto à chave. Se não houvesse mais trabalho depois daquele sábado, a volta ainda estava paga.
+Acertaram setenta e dois no fim da manhã pelo trabalho na baixada. Se houvesse margem para ir ao alto, decidiriam antes de começar outra viagem. Adélia faria o transporte no carrinho junto com Lia até o ponto de entrega, fora da área dos animais. Ivo receberia lá. Lia conferiu as passagens: doze de ida e volta. Tinha esse dinheiro de uma sobra do transporte da fábrica, depois das contas de casa. Pôs o troco junto à chave de casa. Se não houvesse mais trabalho depois daquele sábado, a volta ainda estava paga.
 
 No sábado seguinte, às oito e meia, Lia encontrou Adélia na beira do caminho. Da primeira curva dava para ver Ivo junto ao portão da baixada. Foi até lá com as mãos vazias para ver onde o carrinho pararia. Dali, o depósito parecia perto. Na volta, disse que dava para fazer as duas viagens de entrega e ainda ir ao alto antes de Ivo sair.
 
@@ -78,7 +78,7 @@ Lia também queria. Tinha se imaginado acabando tudo cedo. Perguntou se dava par
 
 Às nove e quarenta, as duas saíram com o que faltava para a baixada. No último trecho, Lia viu que Ivo tinha posto o balde do outro lado do portão. Dessa vez não esperaram. A roda ainda bateu no mesmo ressalto e ainda foi preciso voltar debaixo de sol. O carrinho entrou vazio no depósito às dez e quinze. Ivo tinha recebido os quatro; de cima Lia já não conseguia vê-los, mas tinha visto o último fardo passar da sua mão para a dele. Os outros dois continuavam no lugar. Antes de descer, ela pensara que terminar com dois fardos ainda lá seria sinal de ter feito pouco. Agora sabia onde estavam todos os seis e, mais que isso, por que quatro tinham chegado.
 
-No tempo que faltava, empurraram o carrinho para o abrigo e deixaram a roda que batia à vista de Adélia, que ia examiná-la depois. Quando chegaram à rua, uma mão de Lia custou a soltar a manopla. Abriu e fechou os dedos enquanto Adélia contava o dinheiro. Na semana anterior, diária ainda era só uma palavra. Agora havia setenta e dois na mão.
+Antes de ir embora, empurraram o carrinho para o abrigo e deixaram a roda que batia à vista de Adélia, que ia examiná-la depois. Quando chegaram à rua, uma mão de Lia custou a soltar a manopla. Abriu e fechou os dedos enquanto Adélia contava o dinheiro. Na semana anterior, diária ainda era só uma palavra. Agora havia setenta e dois na mão.
 
 Em casa, subtraiu os doze da condução. Escreveu sessenta. Dos sessenta, pôs quarenta num envelope para o projeto e deixou vinte com o dinheiro da casa. Aquele envelope não pagava uma vaca; tampouco era uma nova renda de todo mês. Adélia poderia procurá-la outra vez, tinham dito. Não havia outra manhã acertada. Lia dobrou o papel com o nome do Ivo, que já não precisava para aquela entrega. A mão ainda se lembrava do peso quando a caneta desceu.
 
