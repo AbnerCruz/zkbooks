@@ -8,7 +8,7 @@ Cida tornou a abrir. Da porta já não se via Raul. Na mesa, o caderno continuav
 
 — Me empresta a ponta da mesa?
 
-Lia não tirou da bolsa a folha do primeiro animal. Na limpa escreveu que Raul adiara a saída, que a manhã de amanhã continuava com ele e que Cida anotaria se alguém respondesse ao pedido. Pôs a folha diante de Cida e fechou o caderno da fazenda. Empurrou a folha para o lado de Cida, sem contar o que tinha escrito.
+Lia não tirou da bolsa a folha do primeiro animal. Na limpa escreveu que Raul adiara a saída, que a manhã de amanhã continuava com ele e que Cida anotaria se alguém respondesse ao pedido. Fechou o caderno da fazenda e empurrou o bilhete para Cida, sem ler em voz alta.
 
 Cida aproximou o papel da janela.
 
