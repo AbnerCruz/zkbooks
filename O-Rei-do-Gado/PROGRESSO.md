@@ -138,3 +138,7 @@ R011–R026 foram atribuídos e linkados no [acervo](04-Acervo/REFERENCIAS-RASTR
 ## 2026-12-07 — ciclo 016, decisão formal G4
 
 [Extração sobre perdas até desmame](03-Investigacao-Pecuaria/CICLO-016-PERDAS-ENTRE-NASCIMENTO-E-DESMAME.md), [continuidade e voz na sucessão](03-Investigacao-Pecuaria/CICLO-016-VOZ-RESPONSABILIDADE-E-SUCESSAO.md) e [parecer G4](03-Investigacao-Pecuaria/AUDITORIA-DE-COBERTURA-G4-G5.md) publicados. G4 aprovado após cumprir condição Sol sobre fontes pós-parto e preservar limites. G5 foi avaliado no mérito e recebe registro separado após G4. Nenhuma recomendação individual, treinamento em campo, manuscrito ou decisão sobre compra.
+
+### Ciclo 016 — decisão formal G5
+
+G5 aprovado em decisão posterior a G4: cinco rotas e quatro testes de mesa, sem atribuir recursos iniciais ou alegar experiência real. [Critério, evidências e limites](03-Investigacao-Pecuaria/AUDITORIA-DE-COBERTURA-G4-G5.md#decisão-de-g5--ciclo-016-2026-12-07) fixados. Candidatos G6/G7 em preparação independente; nenhum capítulo ou integração à main.
