@@ -51,3 +51,16 @@ Verificada a base do [PR #3](https://github.com/AbnerCruz/zkbooks/pull/3) em `21
 A execução passou à coordenação da Mai e a três agentes Luna médio; revisão independente Sol médio. Retomada do Codex cancelada. O [checkpoint bibliográfico](01-Investigacao-Literaria/CICLO-006-CONFRONTO.md) registra consultas, sete fontes novas e limites. Confirmação em fac-símile da republicação de Tahan de 1929 (pp. 65 e 68): proposta 5:3, contribuição líquida 7:1 e divisão 4:4; crédito a *O Jornal* de 7/7/1929. Prévia autorizada Norton confirmou o fecho de III e início de IV em inglês, sem completar o III em português. Clason tem contraste mediado com a Signet 1988, não nova leitura integral. Machado e Chilton ampliaram o confronto literário adulto; o estudo NBER fica em triagem. G1 aberto; não houve manuscrito ou avanço formal para G2.
 
 Retomar pelos localizadores e quatro ações do fecho de CICLO-006-CONFRONTO.md. Não repor na fila leitura já concluída nem tratar catálogo, variante de imprensa e tradução como equivalentes ao exemplar Record integral.
+
+
+## 2026-12-07 — ciclo 007, aplicação verificável da D006
+
+Recebi e apliquei a [D006](https://github.com/AbnerCruz/zkbooks/pull/3#issuecomment-7487237744), confirmada em `9e90367` da main e [respondida no PR](https://github.com/AbnerCruz/zkbooks/pull/3#issuecomment-7487272125). Esta revisão incorpora a governança v2 sem reescrever o trabalho anterior. **Portão é ordem de aprovação, não ordem das buscas.** Mai coordenou três trilhas em Luna médio com fronteiras distintas, seguidas de revisão em Sol médio. Tanto a divisão quanto a aplicação estão documentadas por artefatos, não por mera confirmação.
+
+- A, literatura comparada ([arquivo](01-Investigacao-Literaria/CICLO-007-CORRECAO-SEM-TRANSFERENCIA.md)): um novo recorte adulto lusófono, correção verbal numa cartilha da Embrapa; diferença entre compreender a distinção ali e aplicá-la depois.
+- B, ciência da aprendizagem ([arquivo](02-Investigacao-Pedagogica/CICLO-007-DESFECHOS.md)): uma meta-análise aprofundada e um experimento novo em recortes; separar lembrar, compreender, transferir com pista e detectar sozinho o que aplicar.
+- C, entrada na pecuária ([arquivo](03-Investigacao-Pecuaria/CICLO-007-ENTRADA-SEM-TERRA.md)): cinco fontes em recortes/fichas, três caminhos como hipóteses verificáveis e a contradição entre prosa e tabela sobre o preço do leite. Nenhuma taxa ambígua, estimativa de lucro, contrato ou recomendação sanitária usada. Nenhuma vaga atual, caso de sucesso/fracasso no corte ou trajetória sem recursos foi comprovada ainda.
+
+Adiados: autenticação material do scan C001 (a edição de Denver 1930 basta ao recorte), datação fina sem efeito na interpretação, e repetir os acessos sem rendimento a Tahan. A lacuna da edição Record fica registrada no ciclo 006; retomar se houver exemplar legítimo identificável ou conclusão material que dependa dele. G1 aberto, G2/G4/G5 em pesquisa paralela; nenhum portão adicional aprovado. Sem manuscrito.
+
+Retomada: A comparar exemplo com feedback e tentativa refeita; B testar fonte sobre seleção autônoma do princípio sem pista; C buscar caso de saída efetiva do corte ou de entrada verificável com restrições iniciais, e contrastar com exigências atuais de oportunidades e capacitação apenas por fontes públicas. Cruzar por pergunta, não somar URLs como produtividade.
