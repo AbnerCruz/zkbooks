@@ -348,3 +348,5 @@ O relato de cria em São Joaquim foi cotejado por pesquisador distinto em duas a
 ### Continuação do ciclo 047 — uma ajuda não vira compromisso aberto
 
 A [cena 2A](07-Manuscrito/PARTE-I.md#2a-antes-de-soltar-o-papel) (`5380129`) entra na Parte I após crivo focal por outro pesquisador e pela coordenação. Cida só retira o aviso da visita que pôs, Lia pratica a marca num recorte separado e recusa tarefa nova sem presumir intenção. A capa preserva o ensaio; o contato do anúncio só é copiado em C3. Harmonizada a espessura do risco com C2. [Rastreio](07-Manuscrito/INTERPOSICAO-2A-RASTREIO.md) separa ficção, evidência e contraprova. Sem leitores humanos, reconhecimento de risco no campo ou novo gate.
+
+[Mapa de aliases do acervo](04-Acervo/AUDITORIA-DE-ALIASES-D007.md) preserva as relações conferidas: duas rotas da mesma obra não são dois estudos, mesma empresa não é réplica e duas bases administrativas não são o mesmo denominador. Nenhum candidato promovido; o subtotal auditado continua 108.
