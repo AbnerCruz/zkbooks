@@ -434,3 +434,7 @@ Revisão Sol indicou dois percursos na abertura: seguir a ficção, ou ir ao Gui
 ### Continuação do ciclo 060 — a água chegou; alguém viu beber?
 
 [4A](07-Manuscrito/PARTE-II.md#4a-o-pasto-que-dá-para-contar) agora mostra Lia corrigir o que registrou. Depois de verificar o ponto e a rota, um bilhete inventado naquela manhã indica duas ocorrências, sem provar dois animais distintos nem todo o lote. A inserção preserva os números, a foto do reservatório, o corte da passagem humana, a dúvida de reposição e a cadência da cena. Revisão Sol antes da publicação; sem nova prática ou gate.
+
+## 2026-12-07 — ciclo 061, não observado não quer dizer que não ocorreu
+
+[Ficha C6](07-Manuscrito/FICHA-PRIMEIRO-REGISTRO-DA-CRIA.md) (`775376a`) entrou após crivo Sol antes do gabarito. O papel permite uma cria registrada, uma mamada vista e zero resultados vinculados. Rui responde pelo turno, mas isso não identifica maternidade; a data de um papel não vincula a amostra, e uma janela vista não define a primeira mamada ou quanto foi ingerido. Os horários só identificam a ficção e o exercício não contém manejo, tratamento ou procedimento. Não é validação humana ou liberação integral.
