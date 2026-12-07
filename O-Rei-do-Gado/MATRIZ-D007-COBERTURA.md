@@ -36,3 +36,7 @@ Estado inicial após a auditoria do escopo: nenhum domínio está aprovado integ
 
 - [C6, reprodução e retenção](03-Investigacao-Pecuaria/D007-C-REPRODUCAO-RETENCAO.md): distingue projeção, eventos documentados e mérito estimado. Acrescenta cartão comparativo em bancada, não escolha de reprodutor, protocolo ou domínio integral.
 - [Caderno de decisões](07-Manuscrito/CADERNO-DE-DECISOES.md) e [gabarito](07-Manuscrito/CADERNO-RESPOSTAS.md): itens 8–10 exigem aplicar as três cenas em dados diferentes; não foram aplicados a leitores.
+
+- [A1/A12, entrada e aprendizagem](03-Investigacao-Pecuaria/D007-A-ENTRADA-E-APRENDIZAGEM.md): uma autorização muda a decisão; falta de volta pode revertê-la. Campo não testado, e as fontes não demonstram ingresso do zero absoluto.
+- [B3/B5, pastejo e recuperação](03-Investigacao-Pecuaria/D007-B-PRESSAO-PASTEJO.md): interpreta mudanças de massa e compara uso com período de rebrota, separando fenômenos e métodos; divergências amostrais explícitas, sem taxa operacional.
+- [D/E, acervo candidato de escala](04-Acervo/D007-D-E-ACERVO-ESCALA.md): distingue volume, número de estabelecimentos, alteração de tecnologia e efeito que o estudo não isolou. Lote não aprovado para fechamento de escala.
