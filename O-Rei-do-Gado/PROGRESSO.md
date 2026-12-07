@@ -334,3 +334,7 @@ O relato de cria em São Joaquim foi cotejado por pesquisador distinto em duas a
 ## 2026-12-07 — ciclo 045, termos do iniciante e cautela sobre uso compartilhado
 
 [B3 responsáveis](03-Investigacao-Pecuaria/D007-B-CONSERVACAO-E-RESPONSAVEIS.md) recebeu cotejo focal de trechos primários. Retirados detalhes de setores e fontes que a revisão não conseguiu reabrir; cursos, açudes e áreas úmidas não são prova de destino efetivo ou atribuição de manutenção. Uma troca de equipe não demonstra que o abastecimento ficou resolvido. Acrescentados ao [vocabulário](07-Manuscrito/APENDICE-VOCABULARIO-DE-CAMPO.md) brinco, lote e desmame, sem confundir número ou categoria com evidência de evento.
+
+## 2026-12-07 — ciclo 046, contexto econômico e documental de Santa Catarina
+
+[Lote Contexto 02](04-Acervo/D007-LOTE-CONTEXTO-02.md) (`867c51e`): doze candidatos, quatro recortes analisados e oito triados, sem elevar a contagem canônica de 108. Na edição de 2025, a faixa de 1–2 animais destinados a abate inspecionado representa 37,9% dos produtores e 2,1% das cabeças; Chapecó e Tubarão trocam de ordem ao mudar a coluna de destino. O total da faixa de 1–10 na prosa não foi reconciliado com o denominador da T14. Autorização, entrega, registro financeiro e dinheiro disponível são estados distintos. Cotejo dos quatro recortes em andamento, antes do uso no texto prático. Nenhuma validação humana ou mudança de gate.
