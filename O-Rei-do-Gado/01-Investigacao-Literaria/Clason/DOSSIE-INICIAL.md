@@ -66,3 +66,7 @@ Busca específica localizou um artigo de 2025 de Gyan, Prempeh e Yeboah sobre os
 ### Rechecagem em revisão independente (2026-12-07)
 
 A [rota canônica WorldCat](https://search.worldcat.org/title/The-richest-man-in-Babylon-and-other-stories/oclc/2209256) confirmou OCLC 2209256, Denver, Clason Pub. Co., [1930], impresso em inglês. As páginas finais das narrativas são 15, 31 e 47 (imagens 31, 47 e 63 do fac-símile); as aberturas estão no sumário (imagem 15). A [Library of Congress](https://guides.loc.gov/fire-insurance-maps/copyright) confirma a regra de domínio público nos EUA para publicações estadunidenses anteriores a 1931 em 2026. A etiqueta da plataforma usa uma faixa posterior à data deste exemplar. A regra estadunidense não foi extrapolada a outras jurisdições nem a edições posteriores. C001/C002 representam um único artefato de edição incerta. C010–C016 representam uma edição e seus localizadores. C018 e L001 compartilham origem editorial para a alegação sobre 1926.
+
+## Cotejo editorial no ciclo 005
+
+A entrada A971689 / R124904 confirma o registro do título isolado em 1926 e a renovação em 1954 (C023). C001 começa no sumário e termina na p. 90, embora anuncie material na p. 91. A ficha Smithsonian de 1926 (C019) não especifica se guarda o mesmo impresso. O catálogo WorldCat e as folhas preliminares continuam a identificar separadamente a coletânea de Denver de 1930. A [trilha de buscas](DIARIO-DE-BUSCAS.md) preserva os localizadores e a sequência das verificações.
