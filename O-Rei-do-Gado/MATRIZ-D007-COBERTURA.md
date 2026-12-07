@@ -46,3 +46,12 @@ Estado inicial após a auditoria do escopo: nenhum domínio está aprovado integ
 - [B5, matéria seca e fase](03-Investigacao-Pecuaria/D007-B-QUALIDADE-E-FASE.md): composição numa base coerente, limites de estimativa, fase vs dieta. Revisão focal concluída, sem validação de adequação.
 - [C7, prevenção e cuidado](03-Investigacao-Pecuaria/D007-C-PREVENCAO-OBSERVACAO.md): relata sem diagnosticar e distingue responsabilidade e canal oficial. Não validado em campo.
 - [D10, governança e caixa](03-Investigacao-Pecuaria/D007-D-GOVERNANCA-CONTINUIDADE.md): comparação em mesa de concentração percentual e exposição absoluta, responsabilidade operacional e aceites; em revisão, não prova sucessão.
+
+- [D8–10, fases e escala](03-Investigacao-Pecuaria/D007-D-FASES-E-ESCALA.md): 27 cenários sintéticos reproduzidos aritmeticamente; preço e prazo podem causar falhas distintas. Recria não calibrada, leitura não validada em campo.
+
+- [C4/C6, anatomia funcional](03-Investigacao-Pecuaria/D007-C-ANATOMIA-FUNCIONAL.md): esquemas locomotor e reprodutivo e cartões para delimitar o que se observa; sem constatação clínica.
+- [A2, travessia sem capital](03-Investigacao-Pecuaria/D007-A-CAPITAL-E-TRAVESSIA.md): orçamento fictício com choque, liberação posterior e oportunidade não garantida; revisão de alcance em andamento.
+
+- [B3, solo e estrutura](03-Investigacao-Pecuaria/D007-B-SOLO-E-ESTRUTURA.md): redes e condições contrastadas; foto não prova via transitável na semana nem adequação da água. Não dimensiona obra.
+
+- Fichas do leitor [pasto e fase](07-Manuscrito/FICHA-PASTO-E-FASE.md) e [observação e cuidado](07-Manuscrito/FICHA-OBSERVACAO-E-CUIDADO.md): orientação de papel, exercícios com gabaritos e revisão editorial independente; sem habilitação ou ocupação real.
