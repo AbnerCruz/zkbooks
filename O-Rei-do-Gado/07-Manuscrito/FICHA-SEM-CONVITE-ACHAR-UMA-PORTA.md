@@ -1,0 +1,36 @@
+# Ficha | Sem convite: achar uma porta
+
+*Exercício de papel. Lugares, horários e mensagens abaixo são inventados. Não procure pessoas, não mande perguntas e não faça inscrição. Ao contrário de [A primeira oportunidade de aprender](FICHA-PRIMEIRA-OPORTUNIDADE.md), aqui o ponto de partida não é decidir sobre um aviso que você já encontrou. É descobrir o que cada fonte permite procurar quando ninguém está esperando por você.*
+
+## Primeira leitura | Quatro papéis, nenhum convite
+
+Nina não conhece ninguém que trabalhe com gado. Não tem terra, animal, prática ou quem a leve. Quer aprender a distinguir numa ficha o que foi observado do que ainda falta verificar. Tem a tarde do sábado 12 livre, mas ainda não sabe se há ida e volta compatíveis com alguma atividade. Ela reúne quatro papéis:
+
+| Papel | O que está escrito |
+| --- | --- |
+| **A. Catálogo geral** | Há uma seção sobre registros na pecuária. Não diz se a atividade terá turma, quando, para quem ou com qual responsável. |
+| **B. Aviso datado** | No sábado 12 haverá uma demonstração das 14h às 16h30. O aviso não informa se quem nunca trabalhou no campo pode participar, se ainda há lugar, como pedir confirmação ou se é possível ficar só para observar. Nina ainda não verificou o retorno nesse horário. |
+| **C. Página de uma instituição de ensino** | Mostra sala de aula, setor de bovinos e registros usados no curso regular. Indica a secretaria acadêmica para informações sobre o curso. Não menciona visita avulsa nem diz que esse setor recebe pessoas de fora. |
+| **D. Exercício disponível** | Duas fichas inventadas já estão na mesa. Uma diz “conferência prevista”; a outra traz uma observação feita e datada. Nina pode praticar a distinção agora, sem sair, pagar, inscrever-se ou pedir acesso a registros de verdade. |
+
+1. Ordene as quatro opções pelo que você faria **agora**, não pela mais atraente. Marque ao lado de cada uma: *posso fazer*, *posso investigar* ou *não tenho por onde avançar ainda*. Se dois papéis empatarem, diga por quê.
+2. Escreva uma pergunta para destravar **uma** opção. Anote quem ou qual documento poderia respondê-la. Se o papel não indicar um canal que exista, escreva a pergunta mesmo assim e deixe o envio em branco.
+3. Salve sua primeira ordem. O que precisaria estar confirmado para separar aprender no papel, participar de uma observação e fazer uma tarefa sob supervisão?
+
+## Segunda leitura | Abra só depois de anotar
+
+**Dado 1.** A nova edição do aviso B indica que apenas a coordenação da demonstração responde se iniciantes podem participar e se há lugar. Mostra o canal da coordenação, mas não traz nenhuma resposta para Nina. Não houve outra mudança. Reordene o que você investigaria primeiro e risque apenas a dúvida que o novo papel realmente resolveu.
+
+**Contraprova.** Depois, o quadro de horários para a data confirma que o último retorno que Nina pode usar sai às 16h. A demonstração continua até 16h30 e o aviso não prevê participação parcial. Não há outro retorno confirmado. Reordene mais uma vez. Ter encontrado o canal certo basta para colocar a saída na agenda?
+
+---
+
+## Gabarito | Depois das três ordens
+
+**No começo**, D é a única ação de aprendizagem que Nina pode começar. Pode usar A para nomear o tema a procurar; o catálogo não marca turma. B aponta atividade e data, mas ainda não dá caminho para verificar público e lugar. C localiza uma estrutura e um canal para informações sobre curso; não confirma que a secretaria possa autorizar uma visita avulsa. Uma ordem defensável é **D, A, B, C** se a prioridade for fazer algo e depois organizar a busca. **D, B, A, C** também vale se B sobe por ter prazo e a próxima ação for procurar a versão completa do aviso, não sair ou se inscrever. Uma pergunta para B seria: “Quem nunca trabalhou com gado pode participar só como observador nessa data, e ainda há lugar?” A fonte que pode responder é a coordenação; antes da atualização, ainda falta saber como a alcançar.
+
+**Com o canal confirmado**, B passa à frente das pistas genéricas como investigação datada. D continua disponível agora. O que mudou foi saber onde verificar. Continue sem marcar “admitida”, “horário viável” ou “prática supervisionada”. Um lugar para observar não dá autorização para preencher fichas reais ou realizar tarefas.
+
+**Com o retorno incompatível**, B perde prioridade como opção para aquele sábado, mesmo tendo canal oficial. Dá para voltar ao catálogo, verificar no papel se C tem alguma atividade aberta ou continuar com D; nenhuma alternativa precisa ser inventada. Sem outra janela e retorno comprovados, não planeje a saída. Se Nina só mantiver D, isso não significa ter entrado numa turma ou aprendido a executar uma tarefa.
+
+*Base:* [C010, Aprender sem ter rebanho](../03-Investigacao-Pecuaria/CICLO-010-APRENDIZAGEM-SUPERVISIONADA.md), quadros **Formação curta** (catálogo e agenda) e **Estrutura de ensino** (registro dos setores e página do curso); [D007 A/P0, Entrar na aprendizagem](../03-Investigacao-Pecuaria/D007-A-ENTRADA-E-APRENDIZAGEM.md), recorte de Iomerê, pp. 152–153 impressas, e ficha P0-A. São bases para distinguir pista, acesso e permanência, não anúncios vigentes, avaliação de elegibilidade nem prova de ingresso do zero. Sem aplicação com leitores.
