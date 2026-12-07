@@ -13,6 +13,8 @@ Os exercícios são de papel. Escolha o problema que quer entender, não uma ord
 
 **Laboratórios:** [primeira oportunidade](LABORATORIO-ZERO.md), [uma janela de cuidado](LABORATORIO-PEQUENO-REBANHO.md), [um ciclo de pequeno rebanho](LABORATORIO-PEQUENO-REBANHO-CICLO.md) e [caixa e cobertura numa operação madura](LABORATORIO-OPERACAO-MADURA.md). São situações independentes, não etapas de uma mesma trajetória. Responda antes de consultar os gabaritos.
 
+[A dobra do horário](ENSAIO-NARRATIVO-A-PRIMEIRA-RESPONSABILIDADE.md) é uma história curta à parte: Silvano procura uma primeira oportunidade sem indicação e termina com uma tarefa de prática, não com um rebanho.
+
 A história tem dez capítulos e cinco cenas intercaladas: 2A no mural, 4A no terreno, 6A nos registros do animal, 7A na decisão sobre reposição e 9A no caixa por datas. Em C10, o recado que fica na fazenda não é a folha que Lia leva.
 
 ## 1. Antes de ter um animal
