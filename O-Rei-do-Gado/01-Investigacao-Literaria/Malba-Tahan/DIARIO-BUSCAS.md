@@ -1,0 +1,54 @@
+# Diário de buscas — Malba Tahan
+
+Pesquisador: executor da trilha Malba Tahan. Data registrada: 2026-12-07 (UTC). Bases e serviços usados via busca web: Google Books, Open Library, SciELO, BDTD/IBICT, páginas institucionais universitárias, UFSC DSpace, OBMEP, Planalto e imprensa. Consulta é triagem, não conta como leitura integral da fonte indicada.
+
+## Rodada MT-01 — acesso legal / edição / críticas e estudos
+
+Pergunta: qual edição e via legítima permitem examinar *O Homem que Calculava*, e que análises, críticas e estudos ajudam a orientar uma leitura crítica?
+
+Consultas literais executadas:
+
+- `O Homem que Calculava Malba Tahan edição Google Books preview`
+- `O Homem que Calculava Malba Tahan acervo digital acesso legal biblioteca`
+- `Malba Tahan O Homem que Calculava estudos dissertação críticas artigo`
+- `Malba Tahan O Homem que Calculava análise literatura matemática críticas`
+- `"O Homem que Calculava" "Internet Archive" Malba Tahan`
+- `"O Homem que Calculava" "Google Books" "visualização"`
+- `site:books.google.com "O homem que calculava" Malba Tahan preview`
+- `site:archive.org/details "o homem que calculava" Malba Tahan`
+
+Vistos: Google Books 2021 Record e catálogo 1949 Saraiva; Open Library/Internet Archive edition metadata; estudo T001; dissertação T002; ficha do Instituto Lúcia T012. Resultados úteis T001–T003, T009–T013. Não foi confirmada pré-visualização integral nem empréstimo digital em português. Uma edição espanhola aparece com recurso “Borrow” no Open Library, mas não foi emprestada; tradução tem direitos próprios e não foi usada como cópia.
+
+Triagem: obra original publicada em 1938, protegida no Brasil conforme art. 41 da Lei 9.610/98, dado falecimento em 1974; edição de 2021 é uma via comercial contemporânea, compra não autorizada nem realizada. Ficha/catalogação não equivale a acesso ao livro. Artigo acadêmico de acesso aberto cita/anota alguns trechos e páginas da 75ª edição (Record, 2009) como evidência secundária; essa citação localizada não substitui leitura do romance.
+
+Limite/retomada: buscar empréstimo em biblioteca pública/universitária ou consulta presencial e comparar exemplar com 75ª Record 2009 / 100ª Record 2021; obter permissão de leitura pelo catálogo local. Até lá dossiê permanece parcial, sem declarar leitura do romance.
+
+## Rodada MT-02 — busca independente em repositórios e história crítica
+
+Consultas literais:
+
+- `site:bdtd.ibict.br Malba Tahan O Homem que Calculava dissertação`
+- `"O Homem que Calculava" "críticas" gênero orientalismo matemática artigo`
+- `Malba Tahan obra literatura matemática recreativa análise crítica ensino problemas pesquisa`
+- `Malba Tahan pedagogia educação matemática método ensino livro Didática da Matemática citações estudo`
+- `site:planalto.gov.br lei 9610 art 41 direitos autorais vida autor 70 anos`
+- `Malba Tahan morreu 1974 data fonte oficial biografia`
+
+Resultados novos: T003 (SciELO, história persona e ensino nos anos 1920–1930), T004 (estado do conhecimento), T005 (orientalismo), T006 (fonte primária Didática da Matemática, PDF institucional aberto), T007 (dissertação HQs), T008 (revisão 2026), T013 (Planalto), T014 (OBMEP), T015 (Guardian), T017 (estudo do lúdico), T018 (pista Segantini). T016 confirma detalhe do resumo da semente L005. Opened integral HTML T001 e T003. T002 página/resumo. PDF T006 listado como aberto mas leitura ainda não feita. T004 apenas resultado de busca; clique retornou erro de acesso. T005 apenas catálogo BDTD; identidade bibliográfica precisa confirmação no repositório de origem.
+
+Filtros/razões: retidos estudos com instituição/periódico/editor identificável ou catálogo acadêmico; reportagens marcadas como recepção; descartados como não evidência cópias em agregadores sem licença e listas comerciais automáticas. Deduplicação: T016 é a semente L005, não nova referência; T001 e T002 são produtos do mesmo projeto, portanto não independentes.
+
+Próxima busca concreta: seguir referências bibliográficas do T004 para obter os PDFs institucionais de Oliveira 2007, Lorenzato 1995/2004, Scopel 2010, Santos 2016, Siqueira Filho 2008 e Souza & Moreira 2018; extrair resultados e limites. Para recepção adversarial, ampliar a críticos de representação orientalista/gênero e à matemática recreativa como entretenimento versus raciocínio demonstrativo.
+
+## Balanço operacional parcial
+
+- Referências T únicas: 18 listadas, uma pista sem registro plenamente confirmado (T018) e duas páginas acadêmicas sem texto integral consultado (T002/T007 etc.).
+- Estudos integralmente lidos nesta rodada: artigos T001 e T003 (texto HTML); demais estados marcados por fonte.
+- Leitura da obra fundadora: zero unidades lidas diretamente nesta sessão; unidade/capítulo IX aparece em T001 como análise de pesquisadoras com localizadores para edição Record 2009; não converter isso em leitura própria.
+- Saturação: não atingida. Pesquisa em expansão e cobertura bibliográfica rasa; crítica, recomendações de leitores e história da recepção ainda requerem diversificação.
+
+## Atualização de conferência — cronologia da publicação / crítica cultural
+
+Em resposta a alerta da coordenação, conferi a divergência: Alex Bellos (T015, Guardian, 2014) afirma que *The Man Who Counted* teria sido publicado em 1932; artigo histórico de Ana Gomes Porto (T003), publicado em SciELO, identifica o romance como publicado em 1938, inclui referências de anúncios/referências contemporâneas em *Careta* 24 set. 1938 e *O Malho* 22 dez. 1938, e lista a edição *O homem que calculava: Aventuras de um singular calculista persa*, Editora A.B.C., 1938 (seção de referências do artigo). Por ora uso 1938 apoiado em trabalho histórico com referências arquivísticas e edições identificáveis; registro que Guardian/Bellos é divergente e provavelmente impreciso quanto a essa data, sem apagar a divergência.
+
+Rastro crítico adicionado: Hassan, capítulo “Oriental Wisdom: Malba Tahan and Humberto de Campos” (T019), OUP 2024; metadados/resumo, mas não texto integral (página informa sem acesso). Held, dissertação UNESP *O homem que orientalizava* (T020), 2012, 188 páginas, repositório declara acesso aberto e lista PDF; BDTD T005 é o mesmo trabalho e deve ser deduplicado. Essas fontes abrem crítica de orientalismo além do recorte de gênero de T001.
