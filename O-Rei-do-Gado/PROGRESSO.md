@@ -233,3 +233,13 @@ No mesmo ciclo, entraram [anatomia funcional](03-Investigacao-Pecuaria/D007-C-AN
 [Solo e estrutura](03-Investigacao-Pecuaria/D007-B-SOLO-E-ESTRUTURA.md) (`ea7b3fa`) também integra como bancada, após revisão focal: enxurrada em evento experimental não é perda anual, e divergência de percentagem entre resumo e Tabela 2 sobre sombra permanece sinalizada. A ficha separa drenagem, água, sombra, acesso do cuidador e separação sem propor obra ou acesso real.
 
 Com pareceres editoriais independentes para os recortes, [pasto e fase](07-Manuscrito/FICHA-PASTO-E-FASE.md) (`2ea3b87`) e [observação e cuidado](07-Manuscrito/FICHA-OBSERVACAO-E-CUIDADO.md) (`7c17f7b`) entram como fichas adicionais ligadas ao índice. As respostas usam dados inéditos e ficam separadas; não são verificação com leitores, atendimento ou prática com animais.
+
+### Checagem pós-integração do ciclo 029
+
+Foram percorridos **238 links relativos para Markdown**, em 32 arquivos que mudaram desde `3f16bc8` até `2313617`: nenhum caminho de arquivo faltou. Não foi uma prova de todas as âncoras/URLs externas, formatação PDF ou aprendizagem. A revisão Sol do lote D/E confirmou três extrações e quatro pares de conflito; [corrigimos alcance e vínculos](04-Acervo/D007-D-E-ACERVO-ESCALA.md) sem declarar todas as 19 entradas auditadas em profundidade.
+
+## 2026-12-07 — ciclo 030, retenção entra na história
+
+A cena 7A (`e88eccc`) foi incorporada à Parte III após revisão Sol de continuidade e contas. Lia compara reter uma possibilidade de reposição com aceitar redução temporária, sem contar cria, prontidão ou compra antecipadamente. Diferença entre estimativas comparáveis não prevê peso da cria individual. O texto não muda guarda, lote antigo, proposta do capítulo 8 ou entrada de dinheiro. Rastreio em separado; não foi aplicada no campo e não fecha domínio ou portão integral.
+
+[Primeira oportunidade](07-Manuscrito/FICHA-PRIMEIRA-OPORTUNIDADE.md) (`118ba29`) também passou revisão focal. Um agente distinto respondeu as fichas de pasto e cuidado sem ler seus gabaritos e só depois confrontou as respostas. Reproduziu limites centrais; apontou clareza de termos e do escopo de aceite. Isso detecta ambiguidade em mesa, **não** equivale a leitor humano, aptidão, retenção, campo ou G11.

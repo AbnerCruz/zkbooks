@@ -55,3 +55,5 @@ Estado inicial após a auditoria do escopo: nenhum domínio está aprovado integ
 - [B3, solo e estrutura](03-Investigacao-Pecuaria/D007-B-SOLO-E-ESTRUTURA.md): redes e condições contrastadas; foto não prova via transitável na semana nem adequação da água. Não dimensiona obra.
 
 - Fichas do leitor [pasto e fase](07-Manuscrito/FICHA-PASTO-E-FASE.md) e [observação e cuidado](07-Manuscrito/FICHA-OBSERVACAO-E-CUIDADO.md): orientação de papel, exercícios com gabaritos e revisão editorial independente; sem habilitação ou ocupação real.
+
+- [7A na Parte III](07-Manuscrito/PARTE-III.md#7a-a-linha-que-ficava) ([rastreio](07-Manuscrito/INTERPOSICAO-7A-RASTREIO.md)): distingue reposição possível, saídas projetadas e estimativa comparável, em ficção (domínio 6). [Ficha da primeira oportunidade](07-Manuscrito/FICHA-PRIMEIRA-OPORTUNIDADE.md) leva ao leitor o discernimento de convite, recusa e retorno viável (domínio 1). Ambas passaram revisão focal, não teste com leitores.

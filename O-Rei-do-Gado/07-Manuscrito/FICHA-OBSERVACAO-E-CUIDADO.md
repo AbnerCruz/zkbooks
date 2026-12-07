@@ -4,7 +4,7 @@ Você não precisa saber o nome de uma doença para fazer um bom relato. Precisa
 
 ## 1. O que você viu?
 
-Se estiver numa visita autorizada, observe só de uma posição segura, fora da área de manejo. Não se aproxime, toque ou faça o animal se mover para preencher um espaço em branco. Sem lugar seguro, não observe de campo.
+Se estiver numa visita autorizada, observe só de uma posição segura, fora da área de manejo. Não se aproxime, toque ou faça o animal se mover para preencher um espaço em branco. Sem lugar seguro, não tente conferir no local.
 
 Anote **quando e onde**, **qual animal ou grupo** (se deu para identificar), **o que aconteceu** e **o que não deu para ver**. Se contou apenas os animais visíveis, diga isso. “O animal saiu da minha vista” é um fato; “depois ficou bem” já é uma conclusão que a anotação não sustenta. Faça a mesma distinção com relato de outra pessoa: escreva quem contou, não como se você tivesse visto.
 

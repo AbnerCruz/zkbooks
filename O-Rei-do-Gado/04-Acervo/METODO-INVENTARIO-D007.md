@@ -17,3 +17,5 @@ Aliases e homonímias verificados: C001/C002 é um mesmo scan incerto e em quare
 ## Lote focal D/E incorporado, revisão de contagem em andamento
 
 O [lote de escala e contexto](D007-D-E-ACERVO-ESCALA.md) distingue 19 identidades candidatas fora dos 77 registros formais: três analisadas em recortes, sete parcialmente consultadas e nove apenas triadas. Três fontes já citadas no projeto aparecem em ponte separada, não incluídas nas 19. Não interpretar 19 como leituras integrais nem somá-las ao piso auditado enquanto a contagem independente não terminar. A divergência do artigo Torres fica sinalizada; não transferir a taxa do texto para a obra.
+
+A revisão Sol do lote D/E conferiu três extrações e quatro pares de conflito. Corrigidos coautoria/DOI, alcance das GTAs tabuladas como fluxo, ligação das versões Epagri e operações contratadas no Sicor. 3 analisadas em recorte + 7 parciais + 9 triadas permanece a contagem interna de 19 candidatas, sem somar ao piso auditado ou declarar leitura integral.
