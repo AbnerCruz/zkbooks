@@ -1,0 +1,12 @@
+# Caderno de decisões
+Casos inteiramente fictícios. Não são instruções de operação. Escreva uma decisão, a razão, o que falta saber e o que faria mudar de ideia. Não leia o comentário antes da primeira resposta. Se houver duas alternativas justificáveis, escolha uma e assuma seus custos.
+
+1. **O sábado do anúncio.** Um aviso antigo diz “visita técnica”, sem destinatário ou data de nova turma. A visita anterior era no mesmo horário do seu trabalho e você não sabe se consegue chegar. O que existe e o que você não deveria contar como confirmado? Qual passo ainda cabe se não houver canal para perguntar?
+2. **A chave depois da ponte.** Há autorização para usar um terreno e uma pessoa que normalmente passa lá. Choveu, a ponte fechou e o substituto foi apenas citado, não confirmou se pode chegar. Responda em duas versões: A, você ainda não assumiu guarda; B, já responde pelo animal. O que muda?
+3. **Duas fichas sem nome.** Uma ficha diz “dez incluídas, oito avaliadas, seis prenhezes registradas”. Outra, sem identificação, diz “cinco nascimentos vivos”. Escreva duas frações ou contagens úteis. O que não se pode inferir? 
+4. **A dúvida da caminhada.** Uma pessoa notou mudança de marcha depois de uma alteração de local. Outra afirma que sabe a causa porque “já viu igual”. Que informação entra na ficha? O que precisa ser encaminhado e a quem cabe avaliar, sem diagnosticar?
+5. **O dinheiro que não entrou.** O comprador aceitou. A pessoa que enviou a mensagem não pode decidir a saída e o destino ainda não foi confirmado. A projeção conta o dinheiro para esta semana. O que é fato? O que não pode ser executado ou lançado como recebido? Refaça a decisão se, depois, autoridade, entrega e crédito forem comprovados.
+6. **O inventário bonito.** O valor estimado dos bens aumentou. Querem dobrar a quantidade antes de conhecer a estação mais difícil. A alternativa é manter o número atual. Que diferença existe entre poder manter e poder crescer? O que mudaria a decisão?
+7. **Quem abre a porta na segunda.** A pessoa que escrevia os registros sai do trabalho. A cria foi interrompida, mas outra fase prossegue. Faltam informações sobre o destino de parte do rebanho. É possível declarar encerramento? Que conciliação faria sem inventar o que não sabe?
+
+A regra não é sempre responder “não”. É conseguir dizer em nome de que fato você age e exatamente quando a mesma ideia não serve. [Respostas comentadas](CADERNO-RESPOSTAS.md).

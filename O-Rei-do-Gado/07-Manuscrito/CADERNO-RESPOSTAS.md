@@ -1,0 +1,12 @@
+# Respostas comentadas do caderno
+Estas são respostas defensáveis, não sentenças para decorar. Uma escolha alternativa pode passar se respeitar a restrição e sustentar a razão. Esta rubrica foi avaliada em mesa com respostas fictícias; não é teste de aptidão.
+
+1. **Anúncio não é vaga.** Existe prova de que houve divulgação; falta oferta vigente, público, horário e acesso viável. Se existir canal, conferir um dado por vez. Sem canal ou material acessível, adiar é válido; não inventar curso remoto, tempo ou transporte.
+2. **O passado muda a responsabilidade.** Em A não assumir nova guarda sem continuidade verificável. Em B não abandonar a obrigação: acionar a retaguarda/responsáveis competentes e conferir o encaminhamento, sem improvisar travessia. Um nome no papel não é um substituto que aceitou e consegue chegar.
+3. **Um denominador para cada pergunta.** Houve avaliação de oito das dez incluídas (8/10); seis prenhezes registradas entre oito avaliadas (6/8). Não declarar os demais negativos se o estado não foi informado. Os cinco nascimentos não se ligam automaticamente a essa coorte, muito menos a desmames.
+4. **Descrever e encaminhar.** Anotar a mudança observada, data, local, quantidade e contexto, separando observação da hipótese do colega. Informar a quem responde e buscar avaliação habilitada conforme a situação. Não aguardar “certeza” leiga para relatar nem induzir o sinal para provar.
+5. **Aceite não é caixa ou autorização.** Registrar aceite, verificar autoridade, destino e requisitos antes de deslocamento. Não contar dinheiro não recebido. Se a variante confirma autoridade, entrega e crédito, é legítimo registrar o recebimento e conciliar; negar o fato comprovado também seria erro.
+6. **Crescer acrescenta uma obrigação.** Valor estimado não paga conta vencida e capacidade atual não mostra capacidade adicional sob condição desfavorável. Consultar continuidade de recursos, cobertura humana e caixa incremental. Manter pode ser válido; a boa situação do mês não prova a do próximo período.
+7. **Saída parcial não é fim da operação.** Distinguir saída de pessoa, de fase e de operação. Procurar responsáveis autorizados, conciliar inventário e destino e preservar as obrigações atuais. Se o destino não foi confirmado, marcar desconhecido; não substituir com a palavra “falência”.
+
+Razão incompleta vale menos que uma decisão explicada. Resposta vazia não é recusa informada. Não compense um erro de segurança, autoridade, abandono de cuidado ou dado inventado com outras respostas certas.

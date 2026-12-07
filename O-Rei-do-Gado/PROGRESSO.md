@@ -160,3 +160,6 @@ G5 aprovado em decisão posterior a G4: cinco rotas e quatro testes de mesa, sem
 
 ### Ciclo 018 — decisão formal G8
 [Auditoria G8](06-Arquitetura-Literaria/AUDITORIA-G8.md) aprova dez capítulos rastreados em quatro partes. Incluímos três marcos de continuidade entre as partes e destino da guarda/recursos. **G9 pode começar agora.** Sem manuscrito anterior, revisão de edição ou eficácia comprovada.
+
+## 2026-12-07 — ciclo 019, redação e materiais da primeira edição
+G9 em produção, não concluído neste checkpoint. Quatro frentes Luna escrevem as partes I–IV em branches isoladas, derivadas de `8305b81451578af9dec9e2ae09d9cdf6b81706bd`. A coordenação publicou [abertura](07-Manuscrito/00-COMO-LER.md), [guia de consulta](07-Manuscrito/APENDICE-GUIA-DE-CONSULTA.md), [casos documentados](07-Manuscrito/APENDICE-CASOS-DOCUMENTADOS.md), [caderno](07-Manuscrito/CADERNO-DE-DECISOES.md) e [respostas separadas](07-Manuscrito/CADERNO-RESPOSTAS.md). O Sol de revisão identificou ambiguidade de posição no cartão II→III, corrigida antes da integração da prosa. As fichas e casos estão em minuta, sem validação de campo ou revisão concluída. Revisor Sol vai conferir os dez capítulos no head integrado; não declarar G10 em andamento antes de entregar o manuscrito ao revisor.

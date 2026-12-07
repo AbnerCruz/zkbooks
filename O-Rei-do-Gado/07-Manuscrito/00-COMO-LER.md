@@ -1,0 +1,11 @@
+# O Rei do Gado
+### Ficção de formação e caderno de decisões
+**Minuta da primeira edição, para revisão interna**
+
+Lia, Raul, Cida e os acontecimentos dos capítulos são ficção. As histórias de pessoas e propriedades reais aparecem somente em [Casos documentados](../07-Manuscrito/APENDICE-CASOS-DOCUMENTADOS.md), separados da narrativa, com fontes e limites. Nenhuma fala ficcional atribui palavras a um entrevistado real.
+
+O livro não promete terra, renda ou uma cria. Também não substitui prática supervisionada, atendimento veterinário, avaliação jurídica ou verificação da autoridade competente. O propósito é ajudar a transformar vontade em uma decisão que o leitor consiga explicar, testar e, se necessário, recusar.
+
+**Leia a história** na sequência: Parte I, Parte II, Parte III, Parte IV. Não é preciso consultar fichas durante a leitura. Quando uma cena trouxer um problema parecido com o seu, use o [Guia de consulta](APENDICE-GUIA-DE-CONSULTA.md). Se quiser checar o que ficou, faça o [Caderno de decisões](CADERNO-DE-DECISOES.md) antes de abrir as [respostas comentadas](CADERNO-RESPOSTAS.md). Os exercícios usam situações fictícias, não fazem do leitor um profissional.
+
+A edição é uma minuta rastreável. Revisão interna não é teste com leitores ou validação no campo.

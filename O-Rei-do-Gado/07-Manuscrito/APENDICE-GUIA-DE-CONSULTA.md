@@ -1,0 +1,51 @@
+# Guia de consulta | Da primeira pergunta à continuidade
+Não execute uma operação de risco para testar o que aprendeu. Não há aqui dieta, dose, calendário reprodutivo, previsão financeira, minuta, permissão de trânsito ou autorização para atuar. As fichas servem para entender o que precisa ser comprovado e quem pode avaliar.
+
+## 1. Antes de ter um animal
+Para começar, não é preciso fingir que se tem algo. Numa folha, escreva uma vontade, uma condição que falta e um próximo passo que pode ser desfeito. Uma ementa pode provar que um tema é ensinado. Não prova que alguém sem experiência consegue se inscrever, comparecer ou sair apto. Uma visita autorizada pode provar o que você viu; não o que já consegue fazer sozinho. 
+   
+| Evidência | O que ela permite dizer | Pergunta seguinte |
+|---|---|---|
+| Catálogo, edital ou anúncio | Uma oferta foi descrita ou prevista em determinada data. | Está aberta e me inclui? Tenho horário e acesso? |
+| Visita combinada e realizada | Observei uma atividade delimitada. | Quem pode me acompanhar numa primeira prática segura? |
+| Prática com supervisão e retorno | Executei uma tarefa específica nessas condições. | Em situação diferente, reconheceria quando pedir ajuda? |
+   
+Use [Rotas de formação](../03-Investigacao-Pecuaria/CICLO-010-APRENDIZAGEM-SUPERVISIONADA.md) e [Matriz do zero](../03-Investigacao-Pecuaria/G5-DO-ZERO-A-VERIFICACAO.md) para ver o que as fontes realmente confirmaram. Nenhuma vaga atual é prometida.
+
+## 2. Lugar, acesso, cuidado e autorização
+Desenhe quatro caixas. Uma área pode passar numa e falhar na outra:
+1. **Lugar:** em qual área, por qual período e em que condições? Água e forragem podem existir sem estar acessíveis.
+2. **Permissão de uso:** quem tem autoridade para permitir o acesso, qual limite e como o comprova? Permissão de entrar numa visita não é direito de manter um animal.
+3. **Quem cuida:** quem aceitou as funções, sabe o que observar e tem como chegar? Se faltar, quem tem autorização, disponibilidade e meios de substituí-lo?
+4. **Registros e deslocamento:** qual cadastro e finalidade se aplicam? O que o serviço competente exige naquele cenário? Uma anotação ou um cadastro não substitui titularidade, adequação do lugar nem condições de trânsito.
+
+Preencha cada célula com `fato / fonte / desde quando / quem confirma / desconhecido / quando revisar`. Se uma estrada fechar, um plano que tinha gente mas não tinha acesso falhou. Se houver seca com estrada aberta, a condição limitante talvez seja água ou forragem. São perguntas diferentes, não receita de manejo. Consulte [Prontidão](../03-Investigacao-Pecuaria/CICLO-010-MAPA-DE-PRONTIDAO.md) e [Terra, cuidado e sazonalidade](../03-Investigacao-Pecuaria/CICLO-012-TERRA-CUIDADO-E-SAZONALIDADE.md). Qualificar uma relação concreta exige orientação competente; seu nome no papel não determina sua natureza.
+
+## 3. Cuidar não é diagnosticar
+Uma anotação útil contém **o que mudou**, **quando foi visto**, **quem observou**, **em quantos animais**, **em que contexto** e **a quem foi comunicado**. Separe a descrição da hipótese. Pergunte antes quem responde e por qual canal consegue encaminhar observações ou suspeitas. Não espere virar especialista para descrever o que viu. Em caso concreto, avaliação clínica, orientação de urgência e atribuição oficial não cabem a esta ficha. Não reproduza um sinal para observá-lo nem se exponha a risco.
+   
+[Observação e encaminhamento](../03-Investigacao-Pecuaria/CICLO-014-OBSERVACAO-E-ENCAMINHAMENTO.md) distingue referência técnica internacional, serviço oficial e estudo de viabilidade feito em outros animais e contexto. Não são permutas.
+
+## 4. A cria em uma linha do tempo, não em uma porcentagem solta
+**Coorte** é o grupo que você consegue identificar e acompanhar no mesmo recorte. Para cada etapa, escreva data, identificação, definição usada, número de registros válidos e quantidade desconhecida. Se avaliou apenas parte do grupo, informe cobertura. Uma ficha de prenhez não é ficha de nascimento. Um parto não garante sobrevivência. Desmame é um ponto posterior de acompanhamento. Se o pesquisador pesa só os sobreviventes, a média de peso não descreve quem não chegou até lá.
+
+| Evento registrado | O que não concluir automaticamente |
+|---|---|
+| Fêmea incluída ou exposta | Que foi avaliada, estava prenhe ou teve cria. |
+| Prenhez registrada | Que o parto será bem-sucedido. |
+| Nascimento vivo observado | Que a cria chegou viva a outra data. |
+| Desmame ou desfecho confirmado | Que se repetirá no ano seguinte ou que houve recebimento. |
+   
+Uma taxa de fazenda, raça ou estudo é descritiva da população e condições informadas. Ao ouvir uma comparação de genética ou alimentação, pergunte **qual fase, qual característica, em qual ambiente e com que incerteza**. Não escolha dieta, raça ou intervenção a partir de uma classificação isolada. Veja [Cadeia da cria](../03-Investigacao-Pecuaria/CICLO-014-CADEIA-DA-CRIA.md) e [Perdas e denominadores](../03-Investigacao-Pecuaria/CICLO-016-PERDAS-ENTRE-NASCIMENTO-E-DESMAME.md). Antes de agir, confirme o caso com profissional habilitado.
+
+## 5. Caixa, patrimônio e trabalho
+Use colunas separadas para: dinheiro realmente recebido/pago; obrigações ainda sem pagamento; bens e valores apenas estimados; tempo de trabalho de quem não recebeu. Faça dois quadros com o mesmo período: sequência possível e sequência sem a venda esperada ou com atraso. Se só um fecha, encontrou uma dependência, não um erro que se resolve lançando uma receita fictícia.
+   
+Valor de ativo não é saldo disponível. Não conte desgaste como nova compra integral no mesmo quadro de custo recorrente; defina o que cada quadro mede. Não some pagamento e valor imputado pela mesma hora como se fossem dois trabalhos. Se precisar atribuir valores reais, verifique custos, vencimentos e condições com fonte atual e apoio qualificado, sem copiar os números históricos de [Caixa e custo](../03-Investigacao-Pecuaria/CICLO-011-CAIXA-E-CUSTO.md).
+
+## 6. Oferta, saída, aumento de escala e continuidade
+Monte a sequência em cartões distintos: oferecido, aceito, liberado por quem de direito, movimentado quando aplicável, entregue, recebido. São registros com evidências diferentes, não um único “sim”. Concilie inventário antes/depois com o destino realmente confirmado. Não confunda sistema de identificação com documento de trânsito, documento comercial ou pagamento.
+   
+Para crescer, pergunte o que o compromisso adicional exige **quando a condição é pior**, não só no dia em que a operação foi bem. Manter a escala é decisão; interromper uma fase pode preservar outra. Se já existe obrigação de cuidado, interromper novos compromissos não dissolve a obrigação anterior. Antes de delegar, veja se quem entra aceitou o papel, pode chegar, conhece os registros e sabe o que não está autorizado a decidir. A transferência efetiva e a sucessão patrimonial são assuntos distintos.
+   
+Fontes: [Mercado e continuidade](../03-Investigacao-Pecuaria/CICLO-014-REGISTRO-MERCADO-CONTINUIDADE.md), [Voz e sucessão](../03-Investigacao-Pecuaria/CICLO-016-VOZ-RESPONSABILIDADE-E-SUCESSAO.md), [Método de decisões](../05-Metodo/G6-MAPA-DE-DECISOES-E-DEPENDENCIAS.md).
