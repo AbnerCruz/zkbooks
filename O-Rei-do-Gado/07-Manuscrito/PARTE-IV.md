@@ -4,7 +4,7 @@
 
 ## 8. O sim do comprador
 
-No sábado da mensagem, um ruído atravessou a conversa. O telefone de Raul, largado de costas sobre a madeira, vibrou e arrastou consigo o canto de uma nota antiga. Ele o virou com dois dedos. Na tela havia a fotografia dos animais que mostrara ao comprador e, embaixo, uma resposta curta.
+Naquele sábado, o primeiro a chegar à mesa foi um ruído. O telefone de Raul, largado de costas sobre a madeira, vibrou e arrastou consigo o canto de uma nota antiga. Ele o virou com dois dedos. Na tela havia a fotografia dos animais que mostrara ao comprador e, embaixo, uma resposta curta.
 
 — Ele fica com o lote.
 
@@ -40,7 +40,7 @@ A perda possível não era imaginária. Raul queria a venda. Na véspera, tinha 
 
 Ele foi ver o que ainda precisava ser feito naquela tarde. A guarda continuava com ele. Cida ficou na mesa, procurando na pasta o registro da venda anterior. Lia não sabia ajudar naquela procura: não tinha acesso às contas nem entendia os papéis o suficiente para concluir que eram todos do mesmo negócio. Cida pediu que deixasse a pasta onde estava. Lia deixou.
 
-O comprador respondeu antes que Raul voltasse. A pessoa que faria a retirada também dependia de uma confirmação e não tinha como dar a informação naquele dia. Não era um golpe desmascarado, nem uma desculpa para castigar o homem da mensagem. Era uma negociação que podia ou não prosseguir. Raul voltou enxugando as mãos na própria camisa. Leu, ficou irritado um instante e saiu para avisar que não haveria retirada pela manhã. Foi ele quem precisou explicar por que desmarcara com tanta rapidez uma coisa que anunciara com tanta certeza.
+O comprador respondeu antes que Raul voltasse. A pessoa que faria a retirada também dependia de uma confirmação e não tinha como dar a informação naquele dia. Não era um golpe desmascarado, nem uma desculpa para castigar o homem da mensagem. Era uma negociação que podia ou não prosseguir. Raul voltou enxugando as mãos na própria camisa. Leu, ficou irritado um instante e saiu para avisar que não haveria retirada pela manhã. Foi ele quem precisou explicar por que desfazia, tão depressa, uma previsão que já dera por certa.
 
 Na mesa, Lia escreveu “interesse confirmado; saída não marcada”. Fez isso no seu papel, não no registro de Cida. Quando ergueu os olhos, viu Raul alcançar a entrada do pátio sem tirar o telefone do bolso. Esperava o retorno, ela sabia. Mesmo assim ele não parou junto ao portão, como se já tivesse alguém do outro lado. Continuou pelo caminho que teria de fazer com venda ou sem venda.
 

@@ -48,7 +48,7 @@ Aquele pedaço de papel não resolvia a conta de Lia. Também não era a mesma c
 
 No ponto onde Raul a deixara, Lia tirou da bolsa o papel com as datas possíveis. Queria ver se conseguia encaixar uma delas entre o trabalho e o dia em que prometera ajudar em casa. Debaixo da folha vieram duas fichas menores, presas uma à outra por um clipe. Cida as tinha posto ali um pouco antes, na varanda, enquanto Raul guardava a agenda no bolso e ia buscar a chave do carro.
 
-Naquele momento, Lia ainda estava incomodada com a palavra que riscara no caderno. Tinha visto a vaca erguer a pata e se adiantara ao que de fato sabia. Cida não voltou àquele animal. Puxou do fundo de uma gaveta um desenho de bovino feito num pedaço de papelão. O contorno tinha sido remendado com fita. A mão de quem o desenhara apertara tanto o lápis que era possível sentir, pelo lado de trás, a curva comprida da barriga.
+Mais cedo, ainda na varanda, Lia estava incomodada com a palavra que riscara no caderno. Tinha visto a vaca erguer a pata e se adiantara ao que de fato sabia. Cida não voltou àquele animal. Puxou do fundo de uma gaveta um desenho de bovino feito num pedaço de papelão. O contorno tinha sido remendado com fita. A mão de quem o desenhara apertara tanto o lápis que era possível sentir, pelo lado de trás, a curva comprida da barriga.
 
 — Eu achava que eram quatro estômagos — disse Lia.
 
@@ -66,7 +66,7 @@ Cida ficou com o dedo no papelão.
 
 — Você sabe que o viu mastigar naquele intervalo. Eu posso te mostrar o que acontece neste desenho. Não posso usar o desenho para dizer o que aconteceu dentro daquele animal.
 
-Lia tentou escrever a pergunta de outro jeito. Queria comparar o pasto que o lote encontrava em duas épocas, mas a anotação que tinha feito era só de uma tarde. Pôs data, lugar e duração aproximada na primeira linha. Na de baixo, escreveu: *o que teria de observar em outro dia para comparar?* Deixou a resposta em branco. Não precisaria levar mais nada da varanda além da folha.
+Lia tentou escrever a pergunta de outro jeito. Queria comparar o pasto que o lote encontrava em duas épocas, mas a anotação que tinha feito vinha de uma observação só. Pôs data, lugar e duração aproximada na primeira linha. Na de baixo, escreveu: *o que teria de observar em outro dia para comparar?* Deixou a resposta em branco. Não precisaria levar mais nada da varanda além da folha.
 
 Foi quando Cida pegou as duas fichas. Avisou que tinha inventado ambas para fazer uma demonstração. Não correspondiam à fêmea da mancha no focinho, nem a qualquer animal da propriedade. Na primeira, a fêmea tinha trinta meses. Um campo de uma tabela de abate classificava-a como vaca pela idade. O registro de parto, na outra metade da mesma folha, estava vazio. Na segunda, a fêmea era mais nova e já havia uma data de primeiro parto registrada. A pergunta impressa abaixo das duas histórias era simples: *de qual delas você consegue afirmar que houve um primeiro parto?*
 
@@ -90,7 +90,7 @@ A conversa aconteceu na mesa da cozinha, quase um mês depois. A veterinária ti
 
 Cida o trouxe porque uma parte de suas anotações precisava ser passada a limpo. Pôs à esquerda os registros mais antigos e, à direita, as folhas das visitas recentes. Lia conhecia aquele jeito de organizar coisas: quando chegava ao trabalho depois de uma folga, gostava que as pendências a esperassem separadas do que já estava resolvido. Não gostava de ser a pessoa que descobria, no meio da tarde, que o papel mais limpo era o menos confiável.
 
-Na lista antiga havia dez fêmeas que tinham entrado no grupo de reprodução. Cida explicou que as duas novilhas eram fêmeas que ainda não tinham tido o primeiro parto. Entre as outras havia vacas que já tinham parido mais de uma vez e uma que tivera seu primeiro bezerro. Lia apontou para dez marcas no alto da folha, ao lado dos números dos animais.
+Na lista antiga havia dez fêmeas que tinham entrado no grupo de reprodução. Na data daquela lista, duas ainda não tinham parido e estavam anotadas como novilhas. Entre as outras, a lista registrava vacas que já tinham parido mais de uma vez e uma que já tivera seu primeiro bezerro. Lia apontou para dez marcas no alto da folha, ao lado dos números dos animais.
 
 — Essas dez já estavam prenhes?
 
@@ -106,7 +106,7 @@ Lia refez a linha. Quando terminou, parecia estranha de tão comprida para caber
 
 Raul entrou, tirou o boné e ficou de pé ao lado da cadeira, examinando uma anotação que tinha trazido do bolso. Era sobre um nascimento recente. Ele conseguia identificar a mãe, havia visto a cria viva e lembrava a data. Lia anotou os três fatos no papel de treino. Deixou espaço para outro campo. Já tinha visto gente escrever *garantido* numa lista de trabalho para algo que nem saíra do lugar de origem. Ali seria ainda mais estranho dar por concluído o que mal começara.
 
-Naquele fim de tarde, esperaram a hora tranquila de ir até o ponto combinado do lado de fora. Raul mostrou a novilha que tinha acabado de ter a cria. Agora ela era uma vaca de primeiro parto. O bezerro avançou uma distância curta e voltou para perto da mãe. Tinha um jeito sério de decidir para onde iria, com as pernas ainda pouco firmes. Ficaram ali até que o animal se deitasse. Na volta à mesa, Lia fez uma pergunta que antes teria vergonha de fazer:
+Naquele fim de tarde, esperaram a hora tranquila de ir até o ponto combinado do lado de fora. Raul mostrou uma fêmea que tinha acabado de ter a primeira cria. Agora ela era uma vaca de primeiro parto. O bezerro avançou uma distância curta e voltou para perto da mãe. Tinha um jeito sério de decidir para onde iria, com as pernas ainda pouco firmes. Ficaram ali até que o animal se deitasse. Na volta à mesa, Lia fez uma pergunta que antes teria vergonha de fazer:
 
 — O que é que vocês chamam de desmame?
 

@@ -32,7 +32,9 @@ Quando Cida aceitou falar com Lia no descanso do almoço, alguns dias depois, el
 
 — E se ele puder autorizar? — perguntou Lia. — Aí resolve?
 
-Cida tirou as mãos da caneca. Na semana anterior, quem viera conferir uns registros com ela perguntara a quem cabia decidir a saída de um animal. Cida sabia onde achar a ficha, mas procurara Raul para confirmar a decisão. Não estava dizendo que a situação de Lia era igual. Queria saber o que ficaria resolvido com o sim do irmão, só isso.
+Cida tirou as mãos da caneca.
+
+— O que o sim dele resolve, se vier?
 
 — A entrada — disse Lia.
 
@@ -40,7 +42,7 @@ E, enquanto Cida bebia o café, corrigiu outra vez:
 
 — Talvez o uso da área. Ainda não sei nem por quanto tempo.
 
-Cida tinha de voltar. Antes de sair, Lia perguntou se ela podia lhe dizer que papel a autoridade responsável pelos animais aceitaria para aquele local. Cida disse que não sabia e que uma ficha onde constasse o endereço não responderia se ela podia usar o terreno. Seria preciso verificar cada coisa com quem pudesse confirmá-la, caso a conversa chegasse a esse ponto. Não adiantava adiantar o resto para parecer que o primeiro problema estava resolvido.
+Cida tinha de voltar. Antes de sair, Lia perguntou se ela podia lhe dizer que papel a autoridade responsável pelos animais aceitaria para aquele local. Cida disse que não sabia e que uma ficha onde constasse o endereço não responderia se ela podia usar o terreno.
 
 Ao voltar ao trabalho, Lia meteu a mão no bolso por hábito. Encontrou o rascunho da visita no lugar onde, por um instante, imaginara a chave. À noite, escreveu duas linhas novas no verso. Na primeira, escreveu que havia alguém disposto a abrir o portão. Na segunda, deixou espaço para o nome de quem pudesse lhe garantir alguma coisa além disso. Não anotou o nome do irmão por antecipação.
 
@@ -98,7 +100,7 @@ No dia de chuva, a baixada ficava sem passagem. Lia riscou a seta que levava ao 
 
 Na primeira versão de Lia, só havia uma seta. Tudo que entrava por uma ponta do papel chegava pela outra. Ela desenhou dois caminhos e marcou o que cada um permitia alcançar. Agora o subtotal físico dava seis hectares, A e B juntos. O subtotal com ponto funcionando dava só 3,6. Se a pessoa do outro lado mandasse uma foto do reservatório cheio, nada naquele segundo número mudaria. Se o ponto voltasse a funcionar, ainda não saberiam pela foto nem se a água era adequada nem se voltaria a chegar na mesma condição quando precisasse ser reposta.
 
-Lia se lembrou da chamada em que esperava saber se podia sair. Alguém dissera *mas tem outro caminho?* como se um caminho servisse para tudo. Nem chegar ao pasto era chegar ao reservatório, nem alcançar o reservatório era fazer a água aparecer no ponto. Cida dobrou a caixa por aquela linha. Era tão fácil fazer o lado de lá sumir que as duas ficaram olhando a dobra fechada um pouco mais do que precisava.
+Lia se lembrou da chamada em que esperava saber se podia sair. Alguém dissera *mas tem outro caminho?* como se um caminho servisse para tudo. Cida dobrou a caixa por aquela linha. Era tão fácil fazer o lado de lá sumir que as duas ficaram olhando a dobra fechada um pouco mais do que precisava.
 
 — E o pasto que está aí? — perguntou Lia. — A gente conta como?
 
