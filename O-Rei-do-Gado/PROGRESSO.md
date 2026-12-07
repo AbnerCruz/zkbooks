@@ -394,3 +394,7 @@ Revisão Sol confrontou o apêndice e a ata do teste com os recortes respectivos
 ## 2026-12-07 — ciclo 054, falha no canal não preenche lacunas
 
 Na [ficha de retomada](07-Manuscrito/FICHA-RETOMADA-SEM-RESPOSTA.md), acrescentada variante fictícia com formulário indisponível, caminho alternativo informado pelo caso e grupo parcialmente observado. O revisor Sol, sem gabarito, registrou quatro visíveis, um com queda observada, resto desconhecido e nenhum recebimento ou cobertura comprovados. O MAPA e a Cidasc dão a fonte dos canais públicos; não se presume formulário preenchível com dado vazio, nem classificação legal/diagnóstico. Em Jaguarão, explicitado que o primeiro depoente já criava animais próprios na fase com o pai. Ajustada a página impressa da Tabela 2 de Rosário para 63. Sem ato real, campo ou estágio concluído.
+
+## 2026-12-07 — ciclo 055, ligar os recortes ao lugar onde se aprende
+
+Revisão Sol encontrou pontes que estavam só nas notas. A matriz agora aponta o rastreio e a revisão de 2A, o exercício de contingência de comunicação, a aplicação dos casos de sucessão e a comparação entre fonte de acesso e a Janela de suporte. Checagem mecânica em `919d83d`: 45 arquivos, 213 destinos relativos de arquivo, zero faltantes; não mede âncoras, disponibilidade externa ou aprendizagem. Sem novo gate.
