@@ -2,6 +2,8 @@
 
 **Recorte fechado em `7555c6b391e60f1b07b2d766df10b01c2d4ba8cc`.** Este arquivo reúne o catálogo nomeado; não substitui os dossiês nem declara cumprimento da meta de 1.050, leitura de tudo ou saturação de qualquer domínio. São **108 identidades documentais registradas neste recorte**: **77** do núcleo formal histórico, **19** do lote D/E conferidas como identidades distintas desse núcleo, e **12** referências primárias adicionais de D007 com localizador e acesso comprovados por registro no repositório. As duas últimas parcelas ficam separadas do piso formal de 77 para que a revisão independente possa validá-las ou reclassificá-las sem alterar o histórico. São artigos, documentos, obras, registros, bases e metadados, **não 108 estudos nem 108 leituras**. O catálogo não afirma que não existam outras fontes utilizadas pelo projeto.
 
+**Atualização:** veja [os nove ingressos cotejados](#ingressos-055). O subtotal histórico abaixo não deve ser somado duas vezes.
+
 **Navegação:** [L, M e P](#nucleo-lmp) · [Registros R](#nucleo-r) · [Lote D/E](#lote-dee) · [Adições D007](#adicoes-d007) · [Não somados](#nao-somados).
 
 ### Como ler a contagem
@@ -189,3 +191,22 @@ A cada referência corresponde uma partida verificável no arquivo indicado. “
 **Lacunas preservadas:** leitura integral e edição de confronto em literatura; saída/entrada documentada do zero e confirmações independentes nas trajetórias; protocolos, dados e atualidade para cenários locais; profundidade das triagens e dos capítulos técnicos. As evidências de domínio não autorizam aconselhamento individual e não substituem os registros de revisão da primeira edição. A confirmação editorial de F entra separadamente.
 
 **Auditoria independente focal:** Sol recontou 108 IDs e 108 URLs normalizadas sem igualdade direta, verificou subtotais, quatro conflitos D/E e amostra de aliases literários. A classificação DEE é conservadora, não prova máximo de acesso das atividades já feitas. Não houve rastreio exaustivo do corpus disperso, comprovação de leituras integrais ou cumprimento da meta de 1.050.
+
+<a id="ingressos-055"></a>
+## Ingressos cotejados após o fechamento do recorte inicial
+
+**Corte e base:** ciclo 055, `f9553330be13e3fa7397e8da333655e743f5ecea`. **Total atual: 117 identidades**, das quais A = 57, R = 33, S = 9, M = 18. O quadro de 108 permanece o subtotal histórico, não mais o total corrente. O cotejo independente comparou chaves e [aliases conhecidos](AUDITORIA-DE-ALIASES-D007.md); estes campos não representam leitura integral, saturação ou replicações independentes. Domínios alterados: Histórias 12, Ciência agropecuária 18, Economia 30, Legislação e contexto 15; os demais subtotais permanecem iguais. A numeração de atos identifica cada objeto; consolidação, espelho e formatos não criam linha adicional.
+
+| ID | Chave e documento primário | Domínio | Nível | Localizador e limite |
+| --- | --- | --- | --- | --- |
+| DI01 | [Fernandes, 2012, UFRGS, dissertação, 10183/72249](https://lume.ufrgs.br/bitstream/10183/72249/1/000883119.pdf) | Histórias | A | §§6.1 e 6.3.3.3.1, pp. 92–93 e 138–139. Dois relatos, uma dissertação; não provam início sem patrimônio. |
+| DI02 | [Fonseca, 2016, UFMG, tese, bitstream 2521a20f-4cd4-43eb-8676-1a7437c05116](https://repositorio.ufmg.br//bitstreams/2521a20f-4cd4-43eb-8676-1a7437c05116/download#page=125) | Histórias | A | §4.4.3, pp. 122–123. Primeira criação descrita com apoio familiar, sem abstrair condições anteriores. |
+| DI03 | [Goulart, 2006, dissertação ESALQ/USP, tde-09102006-095507](https://teses.usp.br/teses/disponiveis/11/11139/tde-09102006-095507/publico/RicardoGoulart.pdf) | Ciência agropecuária | A | §§3.1–3.3, §3.8.1 e p. 48; T3/7/9. Subunidade por período, não número de animais; Fig. 14 não usada como evidência quantitativa. |
+| DI04 | [Neves, 2012, UFRGS, tese, 10183/60513](https://lume.ufrgs.br/bitstream/handle/10183/60513/000862560.pdf#page=113) | Ciência agropecuária | A | §§2.1–2.6, 3.2 e discussão, pp. 77–91. Ensaios de duração curta; dispositivo relacionado a Soares, sem declarar mesma amostra ou réplica independente. |
+| DI05 | [Guimarães et al., 2026, Agropampa, 10.64085/agropampa.v11i1.119022](https://doi.org/10.64085/agropampa.v11i1.119022) | Economia | A | §3, §§4.1–4.2 e T2, p. 63. Uma operação, mudança de comprador/modalidade, sem passagem de alçada comprovada. |
+| CX02-01 | [Epagri/Cepa, Síntese SC 2025, 46ª ed., 2674-9491](https://docweb.epagri.sc.gov.br/website_cepa/publicacoes/Sintese_2025.pdf#page=129) | Economia | A | Bovinos, T14/Fig. 3/T15, pp. 127–128. Produtores e cabeças não têm mesmo denominador; divergência na faixa 1–10 não resolvida. |
+| CX02-02 | [CONFAZ, Ajuste SINIEF 7/05, 30/09/2005](https://www.confaz.fazenda.gov.br/legislacao/ajustes/2005/AJ007_05) | Legislação e contexto | A | Cláus. 4ª e 15ª-A, §1º, XX/XXI/XXIV/XXVIII/XXIX; NF-e, cancelamento de registro, evento financeiro e saldo não se confundem. |
+| CX02-03 | [CONFAZ, Ajuste SINIEF 10/22, 07/04/2022](https://www.confaz.fazenda.gov.br/legislacao/ajustes/2022/AJ010_22) | Legislação e contexto | A | Cláus. 1ª, §§1–2 e redação 27/24. Cronograma e não registro de evento. Decreto SC 868 é cotejo histórico e não linha extra. |
+| CX02-04 | [MDA, Portaria 19/2025 com 73/2026](https://www.gov.br/mda/pt-br/acesso-a-informacao/acoes-e-programas/programas-projetos-acoes-obras-e-atividades/cadastro-nacional-da-agricultura-familiar/copy2_of_PortariaMDAn19de21demarode2025Consolidada.pdf) | Legislação e contexto | A | Arts. 1–2, 47–49. CAF e transição da DAP sob Portaria 523/2018; não é a pesquisa empírica de R008, nem prova de título ou benefício. |
+
+**Relações rastreáveis:** [casos de ingresso](../03-Investigacao-Pecuaria/D007-A-CASOS-INGRESSO-RASTREAVEL.md), [medição de oferta](../03-Investigacao-Pecuaria/D007-B-MEDIR-ACESSO-E-OFERTA.md), [sucessão e escala](../03-Investigacao-Pecuaria/D007-E-PASSAGEM-ESCALA-E-GESTAO.md) e [lote Contexto 02](D007-LOTE-CONTEXTO-02.md). Jaguarão permanece **R010** (mesmo DOI, nova leitura em recorte, não novo ID). CX02-05–12 permanecem triados no dossiê e não entram no total atual.
