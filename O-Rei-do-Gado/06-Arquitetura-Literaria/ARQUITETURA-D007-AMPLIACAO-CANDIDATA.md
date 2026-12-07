@@ -1,4 +1,6 @@
 # D007 | Ampliação candidata da mesma edição
+**Recorte preparatório registrado.** A decisão de Lia não adquirir vale ao fim de C10, não no fim da edição integral: [D008 em execução](ARQUITETURA-D008-EM-EXECUCAO.md).
+
 **Em avaliação**, não altera fatos do manuscrito, não aprova G8 integral, não fecha G9–G11. Preservar Lia, Raul, Cida, a guarda de Raul e a decisão de Lia ainda não adquirir. A expansão ensina conceitos/aplicações e escala sem dar ao iniciante patrimônio por elipse. A folha refeita em C2, o anúncio que não conferia acesso em C3 e a diferença entre os lotes de C8 reaparecem como registros; a sequência não vira aulas isoladas.
 
 ## Três patamares e pelo menos duas alternativas

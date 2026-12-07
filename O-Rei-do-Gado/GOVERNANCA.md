@@ -23,3 +23,6 @@ Aprovada pelo leitor após fiscalização do ciclo 006. Esta seção prevalece s
 
 ## D007 — escopo integral (2026-12-07)
 A [diretriz D007](D007-ESCOPO-INTEGRAL.md) é vinculante e prevalece sobre qualquer redução do escopo da obra. Os aceites G1–G8 do recorte inicial são preservados; o G9–G11 integral depende de sua matriz de competências e auditoria de cobertura. A primeira minuta de dez capítulos não encerra a missão. Manter D006 e produção em paralelo.
+
+## D008 — direção editorial
+A [D008](D008-ARCO-DE-FORMACAO.md) vincula a narrativa principal ao arco do zero ao patrimônio maduro. Preservar a minuta como fase inicial, demonstrar ação produtiva e continuidade causal, ampliar capítulos e manter D006/D007. G9–G11 não se encerram com a fase preparatória.

@@ -1,4 +1,6 @@
 # O Rei do Gado | Arquitetura candidata da primeira edição
+**Documento histórico do recorte preparatório.** O antigo desfecho é agora uma passagem; a [arquitetura em execução D008](ARQUITETURA-D008-EM-EXECUCAO.md) acrescenta o restante do arco, sem ampliar retroativamente o aceite.
+
 G8 aprovado, conforme [auditoria](AUDITORIA-G8.md). Sem narrativa redigida neste artefato. Público: pessoa adulta começando sem terra, capital disponível, experiência, rede, tempo garantido ou transporte. Desfecho prometido pelo livro: aprender a formular, testar e revisar decisões, não enriquecer, tornar-se proprietário até determinada data ou obter habilitação profissional.
 
 ## Forma, voz e continuidade
