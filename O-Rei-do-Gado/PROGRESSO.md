@@ -384,3 +384,7 @@ Exportados e entregues PDF A5 de 181 páginas e EPUB a partir de `1f5ec26eabaa5b
 ### Continuação do ciclo 052 — a retomada não depende de quem viu a cena
 
 [Ficha de recado](07-Manuscrito/FICHA-UM-RECADO-QUE-OUTRO-CONSEGUE-USAR.md) (`140586a`) integrada após [teste cego de mesa](05-Metodo/D007-TESTE-CEGO-RETOMADA.md). Um agente entregou um bilhete e outro retomou sem acesso ao caso original; após registrar a primeira resposta, um documento limitado alterou apenas a guarda daquela janela. Um terceiro agente recebeu um bilhete sem datas e não conseguiu retomar sem perguntar, como esperado. A rodada não mede aprendizagem humana, segurança no campo ou fechamento de gate.
+
+## 2026-12-07 — ciclo 053, medir capim não é medir acesso
+
+[Medir acesso e oferta](03-Investigacao-Pecuaria/D007-B-MEDIR-ACESSO-E-OFERTA.md) (`fb82df8`): o Sol reabriu Goulart e Soares; a coordenação reabriu o original indexado de Neves §§2.1–2.6, §3.2 e discussão. Corrigida análise por invernada/período, preservada a divergência da Fig. 14 e excluída interpretação de equivalência entre posições. Os recortes não provam continuidade de água, percurso do cuidador ou alteração por bloqueio. Soares e Neves compartilham o dispositivo institucional, não são réplicas independentes da mesma amostra. No [apêndice](07-Manuscrito/APENDICE-CASOS-DOCUMENTADOS.md), dois casos datados distinguem mudança de mercado de mudança do responsável por decidir; o teste com Joana foi explicitamente inventado. Nenhum gate ou validação humana.
