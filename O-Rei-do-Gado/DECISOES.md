@@ -6,3 +6,5 @@
 - D005 — 2026-12-07 — Decisão operacional: delegação por fases com portões, modelos, rastreabilidade e coordenação. Permitir aprofundamento e reorganização justificada sem antecipar conclusões. Não há aprovação de conteúdo ainda não pesquisado.
 
 - D006 — 2026-12-07 — Correção autorizada pelo leitor após fiscalização: distinguir descoberta de aprovação; paralelizar frentes independentes; limitar bloqueios de acesso; priorizar relevância pedagógica e pecuária; revisão proporcional ao risco e à importância; comprovar alinhamento no PR, diário e artefatos. Ver GOVERNANCA.md v2. Preservados rigor, portões e trabalho anterior.
+
+- D007 — 2026-12-07 — Correção de escopo autorizada pelo leitor. Os dez capítulos do G8 são espinha dorsal da minuta; restabelecer formação integral, ampliação do acervo e auditoria por competência. Preservar trabalho e D006; ver D007-ESCOPO-INTEGRAL.md. Aceites prévios delimitados, não equivalem à conclusão da missão.

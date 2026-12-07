@@ -56,7 +56,7 @@ Na lista antiga havia dez fêmeas que tinham entrado no grupo de reprodução. C
 
 — Essas dez entraram no grupo. As prenhezes estão na outra folha.
 
-Havia oito avaliações registradas. Em seis, a gestação tinha sido confirmada. Em duas, não. Nas outras duas linhas da lista de dez não havia resultado de avaliação que Cida pudesse conferir. Lia começou a ditar: seis confirmadas, quatro não.
+Havia oito avaliações registradas. Em seis, a gestação tinha sido confirmada. Em duas, a avaliação registrava resultado negativo naquele momento. Nas outras duas linhas da lista de dez não havia resultado de avaliação que Cida pudesse conferir. Lia começou a ditar: seis confirmadas, quatro não.
 
 Cida levantou um dedo. Foi até o armário da cozinha, pegou duas canecas e deixou uma em frente a Lia.
 

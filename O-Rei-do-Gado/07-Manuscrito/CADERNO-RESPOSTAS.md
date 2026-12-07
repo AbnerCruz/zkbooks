@@ -1,5 +1,5 @@
 # Respostas comentadas do caderno
-Estas são respostas defensáveis, não sentenças para decorar. Uma escolha alternativa pode passar se respeitar a restrição e sustentar a razão. Esta rubrica foi avaliada em mesa com respostas fictícias; não é teste de aptidão.
+Estas são respostas defensáveis, não sentenças para decorar. Uma escolha alternativa pode passar se respeitar a restrição e sustentar a razão. Esta rubrica foi adaptada de checagens de mesa anteriores. Os sete itens finais não foram aplicados a leitores; não é teste de aptidão.
 
 1. **Anúncio não é vaga.** Existe prova de que houve divulgação; falta oferta vigente, público, horário e acesso viável. Se existir canal, conferir um dado por vez. Sem canal ou material acessível, adiar é válido; não inventar curso remoto, tempo ou transporte.
 2. **O passado muda a responsabilidade.** Em A não assumir nova guarda sem continuidade verificável. Em B não abandonar a obrigação: acionar a retaguarda/responsáveis competentes e conferir o encaminhamento, sem improvisar travessia. Um nome no papel não é um substituto que aceitou e consegue chegar.

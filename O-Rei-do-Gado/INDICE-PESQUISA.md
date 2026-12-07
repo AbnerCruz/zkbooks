@@ -15,3 +15,5 @@ Mapa de navegação, não catálogo bibliográfico novo. Comece pelo [diário de
 **Ciclo 010:** [matriz F01–F04](01-Investigacao-Literaria/CICLO-010-COBERTURA-G1.md), [síntese provisória G2](02-Investigacao-Pedagogica/CICLO-010-SINTESE-PROVISORIA.md), [pré-requisitos pecuários](03-Investigacao-Pecuaria/CICLO-010-MAPA-DE-PRONTIDAO.md) e [referências rastreáveis](04-Acervo/REFERENCIAS-RASTREAVEIS.md). O estado desse checkpoint foi atualizado pelo parecer G1 do ciclo 012.
 
 **G2:** [auditoria da síntese crítica](02-Investigacao-Pedagogica/AUDITORIA-G2.md) aprovada no ciclo 012, sem eficácia comprovada, método final ou manuscrito. O estado exploratório na tabela registra o ciclo 009.
+
+**Estado corrente — D007:** esta tabela anterior é histórica. [Minuta parcial](07-Manuscrito/00-COMO-LER.md): dez capítulos. G1–G8 com aceites nos respectivos recortes; G9–G11 integrais permanecem abertos. [Nova matriz por competência](MATRIZ-D007-COBERTURA.md) e [diário](PROGRESSO.md) substituem o estado anterior.

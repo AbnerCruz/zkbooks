@@ -1,6 +1,6 @@
 # O Rei do Gado
 ### Ficção de formação e caderno de decisões
-**Minuta da primeira edição, para revisão interna**
+**Primeira minuta parcial em revisão interna**
 
 Lia, Raul, Cida e os acontecimentos dos capítulos são ficção. As histórias de pessoas e propriedades reais aparecem somente em [Casos documentados](../07-Manuscrito/APENDICE-CASOS-DOCUMENTADOS.md), separados da narrativa, com fontes e limites. Nenhuma fala ficcional atribui palavras a um entrevistado real.
 
@@ -8,4 +8,4 @@ O livro não promete terra, renda ou uma cria. Também não substitui prática s
 
 **Leia a história** na sequência: [Parte I](PARTE-I.md), [Parte II](PARTE-II.md), [Parte III](PARTE-III.md), [Parte IV](PARTE-IV.md). Não é preciso consultar fichas durante a leitura. Quando uma cena trouxer um problema parecido com o seu, use o [Guia de consulta](APENDICE-GUIA-DE-CONSULTA.md). Se quiser checar o que ficou, faça o [Caderno de decisões](CADERNO-DE-DECISOES.md) antes de abrir as [respostas comentadas](CADERNO-RESPOSTAS.md). Os exercícios usam situações fictícias, não fazem do leitor um profissional.
 
-A edição é uma minuta rastreável. Revisão interna não é teste com leitores ou validação no campo.
+Os dez capítulos são a espinha dorsal, não a edição integral. A [diretriz D007](../D007-ESCOPO-INTEGRAL.md) amplia e aprofunda esta mesma obra. Revisão interna não é teste com leitores ou validação no campo.

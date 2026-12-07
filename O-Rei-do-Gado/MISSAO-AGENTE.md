@@ -8,3 +8,6 @@ Primeira entrega verificável: auditoria de LOTE-001, diário de buscas, dossiê
 
 ## Correção operacional D006
 A coordenação deve redistribuir as trilhas de descoberta em paralelo, inclusive a pecuária exploratória independente, sem antecipar síntese formal ou redação. Adiar obstáculos de baixo rendimento conforme a governança, privilegiar evidência substantiva, e registrar no PR ativo e no diário o aceite, a redistribuição e as entregas que comprovam alinhamento.
+
+## D007 — execução integral
+Aplicar imediatamente [D007](D007-ESCOPO-INTEGRAL.md): preservar a minuta, expandir pesquisa e conteúdo até cobrir o escopo original do zero à escala, registrar matriz de competências, inventário do acervo, aceite e entregas no PR/diário. Não declarar o livro completo com cobertura apenas introdutória.

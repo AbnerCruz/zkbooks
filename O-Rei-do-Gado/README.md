@@ -40,4 +40,4 @@ Literatura 120; pedagogia 100; histórias pecuárias 200; ciência agropecuária
 Git não representa diretórios vazios; materializar cada área quando houver conteúdo útil. Preservar todo conteúdo anterior do repositório. Não publicar dados pessoais ou financeiros do leitor: repositório público. Registrar por sessão fontes, consultas, resultados, limites, pendências e próximo passo. O GitHub é a memória externa verificável, não prova automática de veracidade.
 
 ## Estado
-Fundação iniciada; pesquisa literária inicial em curso. Nenhum capítulo escrito; nenhuma conclusão definitiva. Não há execução autônoma contínua implícita.
+Primeira minuta parcial em revisão interna: [10 capítulos e materiais](07-Manuscrito/00-COMO-LER.md). [D007](D007-ESCOPO-INTEGRAL.md) restabelece o escopo integral; [matriz](MATRIZ-D007-COBERTURA.md) organiza a ampliação. G1–G8 têm aceites no recorte auditado; G9–G11 integrais não estão aprovados. Não há execução autônoma contínua implícita.

@@ -24,7 +24,7 @@ Preencha cada célula com `fato / fonte / desde quando / quem confirma / desconh
 ## 3. Cuidar não é diagnosticar
 Uma anotação útil contém **o que mudou**, **quando foi visto**, **quem observou**, **em quantos animais**, **em que contexto** e **a quem foi comunicado**. Separe a descrição da hipótese. Pergunte antes quem responde e por qual canal consegue encaminhar observações ou suspeitas. Não espere virar especialista para descrever o que viu. Em caso concreto, avaliação clínica, orientação de urgência e atribuição oficial não cabem a esta ficha. Não reproduza um sinal para observá-lo nem se exponha a risco.
    
-[Observação e encaminhamento](../03-Investigacao-Pecuaria/CICLO-014-OBSERVACAO-E-ENCAMINHAMENTO.md) distingue referência técnica internacional, serviço oficial e estudo de viabilidade feito em outros animais e contexto. Não são permutas.
+[Observação e encaminhamento](../03-Investigacao-Pecuaria/CICLO-014-OBSERVACAO-E-ENCAMINHAMENTO.md) distingue referência técnica internacional, serviço oficial e estudo de viabilidade feito em outros animais e contexto. Uma fonte não substitui a outra.
 
 ## 4. A cria em uma linha do tempo, não em uma porcentagem solta
 **Coorte** é o grupo que você consegue identificar e acompanhar no mesmo recorte. Para cada etapa, escreva data, identificação, definição usada, número de registros válidos e quantidade desconhecida. Se avaliou apenas parte do grupo, informe cobertura. Uma ficha de prenhez não é ficha de nascimento. Um parto não garante sobrevivência. Desmame é um ponto posterior de acompanhamento. Se o pesquisador pesa só os sobreviventes, a média de peso não descreve quem não chegou até lá.
@@ -44,7 +44,7 @@ Use colunas separadas para: dinheiro realmente recebido/pago; obrigações ainda
 Valor de ativo não é saldo disponível. Não conte desgaste como nova compra integral no mesmo quadro de custo recorrente; defina o que cada quadro mede. Não some pagamento e valor imputado pela mesma hora como se fossem dois trabalhos. Se precisar atribuir valores reais, verifique custos, vencimentos e condições com fonte atual e apoio qualificado, sem copiar os números históricos de [Caixa e custo](../03-Investigacao-Pecuaria/CICLO-011-CAIXA-E-CUSTO.md).
 
 ## 6. Oferta, saída, aumento de escala e continuidade
-Monte a sequência em cartões distintos: oferecido, aceito, liberado por quem de direito, movimentado quando aplicável, entregue, pagamento conciliado. São registros com evidências diferentes, não um único “sim”. Concilie inventário antes/depois com o destino realmente confirmado. Não confunda sistema de identificação com documento de trânsito, documento comercial ou pagamento.
+Use cartões distintos, sem presumir uma ordem fixa: oferecido, aceito, liberado por quem de direito, movimentado quando aplicável, entregue, pagamento conciliado. São registros com evidências diferentes, não um único “sim”. Concilie inventário antes/depois com o destino realmente confirmado. Não confunda sistema de identificação com documento de trânsito, documento comercial ou pagamento.
    
 Para crescer, pergunte o que o compromisso adicional exige **quando a condição é pior**, não só no dia em que a operação foi bem. Manter a escala é decisão; interromper uma fase pode preservar outra. Se já existe obrigação de cuidado, interromper novos compromissos não dissolve a obrigação anterior. Antes de delegar, veja se quem entra aceitou o papel, pode chegar, conhece os registros e sabe o que não está autorizado a decidir. A transferência efetiva e a sucessão patrimonial são assuntos distintos.
    

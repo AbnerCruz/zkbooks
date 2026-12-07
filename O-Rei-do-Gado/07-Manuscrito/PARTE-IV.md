@@ -1,5 +1,7 @@
 # Parte IV — O que fica
 
+*Ficção didática. As pessoas, cenas e falas desta parte são inventadas.*
+
 ## 8. O sim do comprador
 
 Naquele sábado, o primeiro a chegar à mesa foi um ruído. O telefone de Raul, largado de costas sobre a madeira, vibrou e arrastou consigo o canto de uma nota antiga. Ele o virou com dois dedos. Na tela havia a fotografia dos animais que mostrara ao comprador e, embaixo, uma resposta curta.
