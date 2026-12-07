@@ -26,3 +26,5 @@ Autor da ficha não respondeu. Um Luna médio sem histórico herdado recebeu só
 A resposta identificou P4 mas não inventou a janela; perguntou “qual é o intervalo exato que devo conferir?” e manteve a guarda dessa janela não confirmada. **O bilhete incompleto reprova a retomada autônoma; a pessoa que o recebeu acerta ao pedir o dado.** Esse controle não recebeu B2, para que o papel posterior não escondesse a falha observada.
 
 A demonstração comprova que se executou a prova de transferência e que o instrumento detectou uma omissão nesta rodada. Não prova aprendizagem, guarda ou autorização reais, habilidade de agir sob pressão, nem G9–G11.
+
+**Cotejo externo à autoria da ficha:** outro revisor comparou a ficha congelada, o arquivo integrado e este registro. O êxito de B vale para **bilhete mais regras de autoridade**, não para o bilhete isolado. A ata documenta a execução e trechos das respostas, não contém registro bruto integral nem comprovação externa da execução. O cegamento se refere a B1 não ver o caso original, o gabarito e a via posterior.
