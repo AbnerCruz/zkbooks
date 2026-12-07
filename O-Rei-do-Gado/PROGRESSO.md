@@ -330,3 +330,7 @@ O [estudo de continuidade](03-Investigacao-Pecuaria/D007-E-CONTINUIDADE-DOCUMENT
 ### Continuação do ciclo 044 — duas bases primárias de patrimônio
 
 O relato de cria em São Joaquim foi cotejado por pesquisador distinto em duas apresentações da mesma publicação: mapeamento, apoio, infraestrutura e papéis, sem caixa por datas nem efeito causal de uma prática. A coordenação conferiu no estudo de Camapuã T1–4 que o recorte é de 2009 com custos anuais e projeções agregadas, não liquidez por data. A prosa da p. 87 chama 20,47% de superior a 21,81%; números não sustentam a comparação e ficam fora de qualquer tabela didática de atividades. Sem parecer de investimento, transmissão do patrimônio ou validação aplicada.
+
+## 2026-12-07 — ciclo 045, termos do iniciante e cautela sobre uso compartilhado
+
+[B3 responsáveis](03-Investigacao-Pecuaria/D007-B-CONSERVACAO-E-RESPONSAVEIS.md) recebeu cotejo focal de trechos primários. Retirados detalhes de setores e fontes que a revisão não conseguiu reabrir; cursos, açudes e áreas úmidas não são prova de destino efetivo ou atribuição de manutenção. Uma troca de equipe não demonstra que o abastecimento ficou resolvido. Acrescentados ao [vocabulário](07-Manuscrito/APENDICE-VOCABULARIO-DE-CAMPO.md) brinco, lote e desmame, sem confundir número ou categoria com evidência de evento.

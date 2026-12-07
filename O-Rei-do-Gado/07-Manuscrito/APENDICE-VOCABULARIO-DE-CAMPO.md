@@ -16,6 +16,8 @@ Este é um mapa para voltar à história e ao caderno, não um manual de como ma
 | **Proposta, aceite, entrega e conciliação** | Quatro acontecimentos que podem ter provas e datas diferentes. | Um aceite não comprova poder para liberar, entrega nem dinheiro na conta. |
 | **GTA e identificação** | Uma guia se refere à movimentação; a identificação liga um registro ao animal. | O certificado correspondente pode resolver a pergunta de identificação sem demonstrar, sozinho, que o trânsito pode acontecer. |
 | **Escala e continuidade** | Escala é o tamanho da operação; continuidade é haver recursos, pessoas e autoridade para sustentá-la no período crítico. | Capacidade de manter um rebanho não prova capacidade para aumentar; sair de uma fase não demonstra fim de toda a operação. |
+| **Brinco de identificação e lote** | Brinco é a etiqueta numerada na orelha; lote é o grupo que foi reunido para aquela atividade ou registro. | O número do lote não demonstra a qual animal pertence uma anotação sem vínculo individual. |
+| **Desmama ou desmame** | Passagem em que a cria deixa de mamar. | Nascimento vivo não demonstra que a cria chegou a essa etapa, e ficha vazia não prova o que aconteceu. |
 
 Volte a [Parte II](PARTE-II.md) para acesso/água, [Parte III](PARTE-III.md) para observar e registrar, [Parte IV](PARTE-IV.md) para compra, venda e continuidade. A definição em uso vem antes da conta: confirme unidade, data, grupo e o que está fora da medida. Consulte o [guia](APENDICE-GUIA-DE-CONSULTA.md) e faça o [caderno](CADERNO-DE-DECISOES.md) para experimentar uma mudança de condições.
 
