@@ -24,3 +24,26 @@ Recortes analisados, não artigos integrais. P010–P018 são nove publicações
 | P016 | [Johnson & Read 1996](https://escholarship.org/uc/item/04z8r06f), Tabela 1 p.646, B010 | Caso falso tem outra solução disponível; não é recusa isolada. |
 | P017 | [Kalyuga et al. 2001](https://doi.org/10.1037/0022-0663.93.3.579), Tabelas 1–2, B011 | Mesmos aprendizes; não são duas réplicas independentes. |
 | P018 | [Atkinson et al. 2003](https://doi.org/10.1037/0022-0663.95.4.774), Exp. 1, Tabela 2, B011 | Retirada de etapas não isolada no braço combinado; alvo continua em probabilidade. |
+
+## Fontes G4/G5 por função: R011–R026
+
+IDs conferidos nos documentos existentes. [Mapa C010](../03-Investigacao-Pecuaria/CICLO-010-MAPA-DE-PRONTIDAO.md), [C010 formação](../03-Investigacao-Pecuaria/CICLO-010-APRENDIZAGEM-SUPERVISIONADA.md) e [C011 custos](../03-Investigacao-Pecuaria/CICLO-011-CAIXA-E-CUSTO.md) trazem os recortes. Catálogo, ocorrência, manual e estudo têm funções distintas. Não declarar leitura integral.
+
+| ID | Fonte e recorte | Uso limitado |
+|---|---|---|
+| R011 | [Embrapa BPA 3ª ed., recorte p.37 impressa](https://www.gov.br/agricultura/pt-br/assuntos/producao-animal/boas-praticas-de-producao-animal/Boaspraticasagropecuariasbovinos2022.pdf/view) | Técnico. Não dimensiona local; Sol verificou recorte indexado. |
+| R012 | [Epagri BT233, §6, excesso de chuva](https://publicacoes.epagri.sc.gov.br/BT/article/view/2619) | Prospecção técnica, não seca ou capacidade local observada. |
+| R013 | [OMSA Código Terrestre 2024, cap. 7.9.5](https://www.woah.org/fileadmin/Home/eng/Health_standards/tahc/2024/en_chapitre_aw_beef_cattle.htm) | Referência internacional, não regra jurídica catarinense. |
+| R014 | [Cidasc, atualização cadastral](https://www.cidasc.sc.gov.br/atualizacadastro/) | Registro de serviço, não prova acesso ou título. |
+| R015 | [SDA GTA bovinos e bubalinos 4.2, pp.2–3 e 5–6](https://www.cidasc.sc.gov.br/defesasanitariaanimal/files/2026/10/Manual-para-emissao-de-GTA-Bovinos-e-bubalinos.pdf#page=5) | Mesmo manual em diferentes meios, confirmar versão/finalidade na data. |
+| R016 | [Três casos de cria, 2017, métodos e tabelas](https://doi.org/10.1590/1678-4162-9194) | Histórico, não projeção de retorno para iniciante. |
+| R017 | [Modelo da Campanha gaúcha, 2017, Tabelas 5–6](https://doi.org/10.1590/1089-6891v18e-46329) | Cifras e taxas bloqueadas por contradições de cálculo e rótulo. |
+| R018 | [Embrapa CUSTObov, Doc 241, pp.9–11](https://old.cnpgc.embrapa.br/publicacoes/doc/DOC241.pdf#page=11) | Método, não preços ou orçamento atual. |
+| R019 | [Senar/SC catálogo de corte e capatazia](https://sistemafaesc.com.br/senar/treinamentos-e-eventos) | Ficha distinta de vaga ou prática concluída. |
+| R020 | [Senar/SC, agenda de abril de 2026](https://sistemafaesc.com.br/senar/noticias/sistema-faesc-senar-sc-programa-mais-de-500-treinamentos-para-abril-em-todas-as-regioes-do-estado) | Agenda histórica, não certifica execução. |
+| R021 | [Senar e-Tec Zootecnia 2027/1](https://www.etec.senar.org.br/processo-seletivo/tecnico-em-zootecnia-ead) | Edital, errata e regulação do mesmo processo, não inscrição aberta. |
+| R022 | [Lages, turma concluída](https://sistemafaesc.com.br/senar/noticias/sistema-faesc-senar-e-sindicato-rural-de-lages-formam-nova-turma-de-tecnicos-em-zootecnia) | Turma diferente, não elegibilidade de iniciante. |
+| R023 | [IFC Camboriú, registro do setor de ensino](https://camboriu.ifc.edu.br/noticia_campus/ifc-camboriu-realiza-oferta-publica-para-venda-de-tres-lotes-de-vacas/) | Sinal material de estrutura, não oferta de observação. |
+| R024 | [IFC Camboriú, curso técnico integrado](https://portal.datacenter.ifc.edu.br/cursos/tecnico-agropecuaria-integrado-camboriu/) | Correlato ao setor, não acesso avulso. |
+| R025 | [Senar/SC, chamada de empresas](https://sistemafaesc.com.br/senar/noticias/senar-sc-abre-vagas-para-empresas-rurais-no-programa-jovem-aprendiz-cotista) | Não confirma vaga de corte. |
+| R026 | [MTE CONAP, CBO 623110 p.332](https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/aprendizagem-profissional/arquivos-aprendizagem-profissional/conap-janeiro-2021-v-1-1.pdf#page=332) | Catálogo ocupacional, não contratação. |
