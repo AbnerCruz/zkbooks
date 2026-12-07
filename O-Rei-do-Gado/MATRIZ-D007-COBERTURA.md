@@ -108,3 +108,5 @@ As linhas iniciais abaixo registram as lacunas na abertura de D007. Os avanços 
 - [Opções reprodutivas](07-Manuscrito/FICHA-OPCOES-REPRODUTIVAS.md) (6), revisada focalmente: informação suficiente pode levar uma opção para avaliação, não para execução. Adiar preserva deveres já existentes.
 
 - Três [laboratórios do leitor](07-Manuscrito/00-COMO-LER.md) conectam domínios que estavam em fichas separadas: zero (1–3, 11), pequeno rebanho (3–7, 11), operação madura (8–12). Todos receberam revisão independente focal; não provam a execução no mundo ou a cobertura integral por si só.
+
+- [C4/C5, adaptação e escolha assistida](03-Investigacao-Pecuaria/D007-C-ADAPTACAO-E-ESCOLHA-ASSISTIDA.md) em pesquisa: objetivo, categoria e contexto antes de comparar grupos; vínculo e janela antes de atribuir medida ao indivíduo. A revisão não recomenda compra/raça nem afirma aptidão.
