@@ -24,7 +24,7 @@ Didática da Matemática (fonte primária distinta)
 |---|---|---|
 | Identificação autoral/edições | Boa para existência de 1938, edição comercial 2021 e catálogo 1949; incompleta para história editorial | Em andamento |
 | Acesso à obra | Amostra OverDrive acessada; exemplar integral indisponível nesta sessão | Lacuna crítica |
-| Leitura literária primária | I integral, II e III parciais | Lacuna crítica |
+| Leitura literária primária | I e II integrais, III parcial | Lacuna crítica |
 | Mecanismos narrativos e resolução matemática | Três unidades examinadas em parte ou por inteiro, outras com localizadores secundários | Lacuna crítica |
 | Estudos de aplicação educacional | L003, L008 e T030 com recortes de PDF consultados, além de registros e resumos | Acesso a textos e métodos pendente |
 | Gênero | T001 lido integralmente; T002 resumo e dissertação disponível via link | Cobertura temático-teórica estreita, necessita leitura integral e outras perspectivas |
@@ -45,7 +45,7 @@ Didática da Matemática (fonte primária distinta)
 
 ## Retomada exata
 
-Retomada: verificar, com acesso institucional autorizado, se o título associado ao antigo item BibliON 01099006 (T025) está no acervo novo (T031) e procurar consulta física por Record 2021, impresso ISBN 9786555873399, EPUB ISBN 9786555873856. O ISBN 9788501023148 está no registro Open Library de Record 2000, 52ª ed., e não identifica a impressão de 2009 citada por T001. A amostra OverDrive alcança o cap. III e tem páginas de tela próprias. Completar nesse capítulo a fala final e as notas, depois continuar pelo cap. IV. Em paralelo, ampliar leitura de Held/T020 (T005 é alias) e recuperar PDF institucional T002.
+Retomada: verificar, com acesso institucional autorizado, se o título associado ao antigo item BibliON 01099006 (T025) está no acervo novo (T031) e procurar consulta física por Record 2021, impresso ISBN 9786555873399, EPUB ISBN 9786555873856. O ISBN 9788501023148 está no registro Open Library de Record 2000, 52ª ed., e não identifica a impressão de 2009 citada por T001. A amostra OverDrive alcança o cap. III e tem páginas de tela próprias. O capítulo II foi completado nas posições 20–23 da Record. Completar no III a fala final e as notas, depois continuar pelo cap. IV. Em paralelo, ampliar leitura de Held/T020 (T005 é alias) e recuperar PDF institucional T002.
 
 ## Crítica adicional e discrepância a resolver
 
