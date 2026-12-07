@@ -73,3 +73,20 @@ Caso novo e independente, resolvido no papel. A conta abre com 120 fichas, já d
 Com o serviço, ficam 36 no dia 5. Se os 75 entrarem, são 111 no dia 6 e 61 após o vencimento do dia 7; se não entrarem, faltam 14 para pagar os 50. Com a compra, ficam 2; com entrada, são 77 e depois 27; sem entrada, faltam 48 no dia 7. O sinal já saiu antes do saldo inicial; não descontar duas vezes. O equipamento sem operador não comprova cobertura. Dois nomes não são duas retaguardas quando a mesma equipe falha. O terceiro cobre só o dia aceito; a responsabilidade recém-atribuída não determina cobertura do dia 8, mudança de titularidade ou sucessão.
 
 [Custos e patrimônio](../03-Investigacao-Pecuaria/D007-D-REINVESTIMENTO-E-PATRIMONIO.md) e [continuidade documentada](../03-Investigacao-Pecuaria/D007-E-CONTINUIDADE-DOCUMENTADA.md) embasam as distinções, não as fichas ou os valores fictícios. Sem aconselhamento de compra, investimento ou gestão concreta.
+
+## Duas unidades, a mesma porcentagem
+
+**Outro quadro inventado, sem relação com as compras do exercício acima.** Em duas janelas de mesma duração, Alto e Baixada registraram vinte turnos previstos por local. Só entra no numerador o turno cujo aceite de cobertura foi documentado antes de começar. A regra é igual nas duas janelas.
+
+| Local | Janela A | Janela B |
+|---|---:|---:|
+| Alto | 18 de 20 | 20 de 20 |
+| Baixada | 18 de 20 | 16 de 20 |
+
+“Não mudou nada, a porcentagem da operação ficou igual.” Confira a conta. O que mudou? Escreva duas explicações possíveis para a Baixada e diga qual registro pediria primeiro. Pode contar com cobertura confirmada nos quatro turnos?
+
+### Gabarito | Confira por local
+
+O total é 36 de 40 (90%) nas duas janelas. Alto vai de 90% a 100%; Baixada, de 90% a 80%. Na segunda janela, os quatro turnos sem comprovação pelo critério estão na Baixada.
+
+Pode não haver aceite documentado a tempo, ou pode haver um registro feito antes do início que ficou fora do resumo. Peça a origem de cada registro, com o turno e a hora em que o aceite foi documentado. Até conferir, não conte com cobertura confirmada nesses quatro. O quadro não prova que faltou cuidado, quem estava autorizado ou que seria possível deslocar alguém do Alto.
