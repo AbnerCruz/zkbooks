@@ -1,0 +1,5 @@
+# Rastreio — passagem escrita dentro do capítulo 10
+
+[Parte IV, capítulo 10](PARTE-IV.md#10-quem-chega-amanhã). Base autoral `868b71f`, integrada no próprio capítulo em vez de virar uma segunda saída. Depois de Raul devolver a folha antiga, Lia usa outro papel para deixar um bilhete. Cida não precisa ouvir a explicação para localizar a falha: “amanhã” muda quando o bilhete espera. Lia aponta a página e a data daquela manhã, não agenda uma nova visita sua nem muda a guarda. O lugar de quem poderia cobrir Raul continua em branco; Raul continua responsável. O parágrafo final e o trinco existentes foram preservados.
+
+**Fontes de elaboração:** [continuidade documentada](../03-Investigacao-Pecuaria/D007-E-CONTINUIDADE-DOCUMENTADA.md), [ficha de recado](FICHA-UM-RECADO-QUE-OUTRO-CONSEGUE-USAR.md) e [prova de mesa](../05-Metodo/D007-TESTE-CEGO-RETOMADA.md). Os acontecimentos são inventados; a falha de data na prova inspira a decisão literária, não é teste com as personagens. Revisão Sol comparou a posição dos dois papéis e a cronologia. Sem teste humano, transferência legal ou mudança de responsabilidade.

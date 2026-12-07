@@ -162,4 +162,17 @@ Raul retornou do terreiro. Não tinha prometido a saída; deixara seu compromiss
 
 — Se quiser trazer as perguntas na próxima, traga.
 
+
+Lia puxou uma folha limpa para deixar um recado com Cida. Escreveu que Raul adiara a saída, que a manhã de amanhã continuava com ele e que Cida anotaria se alguém respondesse ao pedido. Fechou o caderno da fazenda e passou o bilhete adiante, sem ler em voz alta.
+
+Cida aproximou o papel da janela, correu o dedo pela primeira linha e parou na segunda.
+
+— Amanhã de quando?
+
+Lia ia dizer que era amanhã mesmo. Viu o papel nas mãos de Cida, já longe um palmo do lugar em que o tinha escrito. Se ficasse debaixo de outros até o dia seguinte, a palavra mudaria sem que ninguém lhe tocasse.
+
+Abriu o caderno da fazenda. Riscou “amanhã” no recado e copiou da margem a data da manhã que tinham discutido. Na linha de baixo, anotou a página em que Cida deixara a resposta de Raul. Não pôs nome no lugar de quem poderia cobri-lo.
+
+Cida leu de novo e abriu o caderno na página indicada. Prendeu o recado ali, com a fita que já marcava o lugar. Lia esperou que ela erguesse os olhos. Cida fez que sim, ainda com o dedo em cima do dia.
+
 Lia pôs a folha no caderno. Foi isso que levou quando saiu: não uma chave, um horário garantido ou um animal que alguém cuidaria por ela. Levou o que sabia perguntar e o que ainda não estava resolvido, no mesmo papel que antes queria manter tão limpo. Dali a pouco teria de cuidar do próprio amanhã. Ao ouvir o trinco atrás de si, não sentiu que a porteira tivesse fechado para sempre. Sentiu que já sabia a diferença entre ouvi-la abrir e ter para onde ir.
