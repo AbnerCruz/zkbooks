@@ -142,3 +142,7 @@ R011–R026 foram atribuídos e linkados no [acervo](04-Acervo/REFERENCIAS-RASTR
 ### Ciclo 016 — decisão formal G5
 
 G5 aprovado em decisão posterior a G4: cinco rotas e quatro testes de mesa, sem atribuir recursos iniciais ou alegar experiência real. [Critério, evidências e limites](03-Investigacao-Pecuaria/AUDITORIA-DE-COBERTURA-G4-G5.md#decisão-de-g5--ciclo-016-2026-12-07) fixados. Candidatos G6/G7 em preparação independente; nenhum capítulo ou integração à main.
+
+## 2026-12-07 — ciclo 017, síntese e cenários adversos em revisão
+
+[Mapa de decisões G6](05-Metodo/G6-MAPA-DE-DECISOES-E-DEPENDENCIAS.md): seis famílias de decisão com alternativas, dependências verificáveis e pontos de recusa ou retorno. [Cenários G7](05-Metodo/G7-CENARIOS-ADVERSOS-E-CHECAGEM.md): seis verificações de mesa, incluindo contraste entre ainda não assumir guarda e já ter responsabilidade. A unidade de análise é o caso estipulado e a rubrica, não desempenho de leitor. Parecer independente ainda pendente. Nenhum manuscrito ou novo portão aprovado neste checkpoint.
