@@ -42,3 +42,7 @@ Estado inicial após a auditoria do escopo: nenhum domínio está aprovado integ
 - [D/E, acervo candidato de escala](04-Acervo/D007-D-E-ACERVO-ESCALA.md): distingue volume, número de estabelecimentos, alteração de tecnologia e efeito que o estudo não isolou. Lote não aprovado para fechamento de escala.
 
 - [E12, trajetórias contrastantes](03-Investigacao-Pecuaria/D007-E-TRAJETORIAS-CONTRASTANTES.md) e [casos no apêndice](07-Manuscrito/APENDICE-CASOS-DOCUMENTADOS.md): narram cessação local e transição de atividade, sem fabricar saída integral. [Vocabulário](07-Manuscrito/APENDICE-VOCABULARIO-DE-CAMPO.md) dá ao leitor do zero doze distinções úteis para recuperar antes de responder.
+
+- [B5, matéria seca e fase](03-Investigacao-Pecuaria/D007-B-QUALIDADE-E-FASE.md): composição numa base coerente, limites de estimativa, fase vs dieta. Revisão focal concluída, sem validação de adequação.
+- [C7, prevenção e cuidado](03-Investigacao-Pecuaria/D007-C-PREVENCAO-OBSERVACAO.md): relata sem diagnosticar e distingue responsabilidade e canal oficial. Não validado em campo.
+- [D10, governança e caixa](03-Investigacao-Pecuaria/D007-D-GOVERNANCA-CONTINUIDADE.md): comparação em mesa de concentração percentual e exposição absoluta, responsabilidade operacional e aceites; em revisão, não prova sucessão.
