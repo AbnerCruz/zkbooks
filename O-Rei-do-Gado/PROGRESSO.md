@@ -247,3 +247,5 @@ A cena 7A (`e88eccc`) foi incorporada à Parte III após revisão Sol de continu
 ## 2026-12-07 — ciclo 031, croqui do leitor e contraponto de comercialização
 
 A [ficha do croqui](07-Manuscrito/FICHA-CROQUI-E-ACESSO.md) (`c2c72e1`) passa pela revisão focal: o animal pode alcançar o ponto sem o cuidador conseguir chegar; uma visita não concede guarda ou autoridade de obra. [Canais e unidades](03-Investigacao-Pecuaria/D007-D-CANAIS-E-UNIDADES.md) (`aba645a`) passou crivo de três fontes e contas sintéticas: proposta direta, remate com ou sem aceite e carcaça sem apuração comparável; não contam como dinheiro até a entrada. O retorno sem venda é parte do mundo hipotético, não autorização de trânsito. Pesquisa de ciclo/primeiras fases e teste de leitura em mesa seguem separados. G9–G11 integrais em aberto.
+
+Uma segunda leitura em mesa, a cego antes do gabarito, reproduziu a decisão e achou imprecisões no acesso à sombra e no encaminhamento. Corrigidas sem transformar aparência do solo em medida ou ambiguidades em autorização. A ficha da primeira oportunidade também foi conferida na mesma rodada; não houve participante humano.
