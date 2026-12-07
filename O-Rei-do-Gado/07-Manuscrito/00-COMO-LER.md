@@ -14,6 +14,8 @@ Também há fichas sobre [como ler anatomia e registros](FICHA-ANATOMIA-E-REGIST
 
 Para fazer contas com calma, use [o orçamento antes da primeira compra](FICHA-ORCAMENTO-PRIMEIRA-DECISAO.md) e [quanto custa uma cria](FICHA-QUANTO-CUSTA-UMA-CRIA.md). A [janela de suporte](FICHA-JANELA-DE-SUPORTE.md) compara pasto, água e cuidado no mesmo intervalo. Para preparar perguntas ao responsável, consulte [antes da chegada](FICHA-ANTES-DA-CHEGADA.md).
 
+Na [ficha de escala e continuidade](FICHA-ESCALA-E-CONTINUIDADE.md), compare quanto cabe em um turno quando o trabalho cresce e o que continua pendente quando alguém falta.
+
 Se a pergunta é como comparar o que a operação já assume com o que uma ampliação custaria, abra [crescer ou manter](FICHA-CRESCER-OU-MANTER.md).
 
 Para comparar perguntas antes de escolher como reproduzir, há uma [ficha de opções](FICHA-OPCOES-REPRODUTIVAS.md). Antes de comparar animais e sistemas, use a [escolha acompanhada](FICHA-ESCOLHA-ACOMPANHADA.md).
