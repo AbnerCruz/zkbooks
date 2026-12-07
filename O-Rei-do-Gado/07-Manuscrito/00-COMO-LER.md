@@ -18,6 +18,8 @@ Se a pergunta é como comparar o que a operação já assume com o que uma ampli
 
 Para comparar perguntas antes de escolher como reproduzir, há uma [ficha de opções](FICHA-OPCOES-REPRODUTIVAS.md). Antes de comparar animais e sistemas, use a [escolha acompanhada](FICHA-ESCOLHA-ACOMPANHADA.md).
 
+Na [ficha do ensaio à tarefa](FICHA-DA-PRATICA-A-RESPONSABILIDADE.md), pratique decidir o que aceitar, quando parar e como devolver o trabalho sem confundir entrega com recebimento.
+
 Na [ficha de retomada](FICHA-RETOMADA-SEM-RESPOSTA.md), o responsável não responde. Pratique como registrar o que foi comunicado e o que ainda precisa de cobertura.
 
 Na [ficha de decisões reversíveis](FICHA-LEITOR-DECISAO-REVERSIVEL.md), compare o que ainda é ensaio com o que já fez outra pessoa agir.
