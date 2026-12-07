@@ -45,7 +45,7 @@ A coordenação apontou edição independente OCLC 2209256 e alertou que o arqui
 
 ## Balanço atualizado
 
-C001–C016: 16 referências únicas incluindo as 3 histórias da mesma edição como unidades de análise, não contadas como edições adicionais. Leitura integral efetiva: três histórias da edição 1930; restante (prefácio e materiais editoriais ou outras edições) não lido. Nenhum estudo acadêmico localizado. Seis críticas/resenhas são recepção editorial, com perspectivas divergentes. Sem saturação; continuidade requer auditoria de catálogo independente e pesquisa histórica de edição/folhetos.
+C001–C018: 18 registros de referência; os três textos (C014–C016) são unidades da mesma edição, não edições distintas. Leitura integral efetiva: três histórias da edição 1930; restante (prefácio e materiais editoriais ou outras edições) não lido. Nenhum estudo empírico sobre aprendizagem localizado. Há um preprint interpretativo ainda sem revisão por pares confirmada (C017). Seis resenhas/recomendações são recepção editorial, com perspectivas divergentes. Sem saturação; continuidade requer auditoria de catálogo independente e pesquisa histórica de edição/folhetos.
 
 ## Tentativa de validar o número OCLC em catálogo externo
 
