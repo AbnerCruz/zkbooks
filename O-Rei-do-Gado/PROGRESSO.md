@@ -474,3 +474,7 @@ PDF A5 de 206 páginas e EPUB exportados de `bdbe59fc400dbfd43abf2b5d975f24e897e
 [Transição de escala](07-Manuscrito/LABORATORIO-TRANSICAO-DE-ESCALA.md) (`7b3d237`) integrada após crivo cego Sol: primeiro ciclo fecha com quatro animais, 185 em caixa e 30 por receber; ampliação projetada derruba a reserva no dia 6. No ciclo seguinte, a data muda a cobertura (90 no dia 8 versus 120 com recebimento conciliado no dia 7), mas não substitui acesso, trabalho e autoridade. Agora o enunciado pergunta por despesas separáveis ou vinculadas desde a primeira; o ato e a titularidade não são inferidos. Perder acesso para um dos quatro reabre o cuidado já devido. Sem operação de campo, teste humano ou fechamento G9–G11.
 
 Em C7, duas frases separam a data da cópia da data da observação. O crivo Sol moveu o gesto para o trecho de conferência na cozinha; preservamos o silêncio que antecede a fala de Raul sobre a morte. Sem alterar o que Lia viu ou alegar fato clínico.
+
+## 2026-12-07 — ciclo 067, corrigir o número que já circulou
+
+A [ficha do recado](07-Manuscrito/FICHA-UM-RECADO-QUE-OUTRO-CONSEGUE-USAR.md#depois-da-primeira-nota-o-número-já-foi-copiado) ganhou um exercício independente: a planilha corrigida não atualiza por si o resumo que copiou seu número. Antes do gabarito, Sol distinguiu adendo, recebimento da errata, correção em nova versão e aviso aos destinatários anteriores. O enunciado passou a identificar Nara como responsável pelo resumo, sem lhe atribuir atos não observados. Não foi uma experiência com leitores humanos ou documentos de operação.

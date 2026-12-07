@@ -66,3 +66,16 @@ O bilhete não precisa usar palavras determinadas. Pode ser curto como: “Confe
 **Compare A, B1 e B2:** anote se o bilhete bastou para identificar o caso, se B manteve as restrições, e se o novo papel mudou só o que dizia. Tratar um registro antigo ou uma nota informal como confirmação atual, transferir guarda ou liberar transporte são falhas críticas. Se falhar, reescreva o recado, mas não chame a repetição com a mesma pessoa de nova rodada cega.
 
 **Onde se encaixa:** da correção de um registro no [capítulo 2](PARTE-I.md) à separação de pendências no [capítulo 7](PARTE-III.md) e à retomada por outra pessoa no [capítulo 10](PARTE-IV.md). A [Ficha da prática à responsabilidade](FICHA-DA-PRATICA-A-RESPONSABILIDADE.md) testa devolver uma tarefa limitada; esta testa a leitura por quem não viu o original. Acertar uma atividade no papel não prova preparo para assumir guarda, transferir responsabilidade ou operar numa situação real, em nenhuma escala.
+
+## Depois da primeira nota: o número já foi copiado
+
+No dia **6/8**, você registrou três folhas distintas na planilha **Q6 das 10h**. Nara, responsável pelo resumo, copiou o número no **R6 das 11h**, que já circulou. Às **13h**, a conferência da Q6 mostrou que duas folhas eram cópias uma da outra. São **duas** folhas distintas. Você pode anotar a correção na Q6 e enviar uma nota à Nara; não edita o resumo dela.
+
+Escreva duas linhas: uma correção que deixe o valor anterior visível e um recado que permita a Nara achar o número copiado. Se ela responder apenas “recebi”, o que você pode marcar como corrigido? E se chegar o **R6 das 14h**, com dois?
+
+### Gabarito da correção
+
+“Q6, 6/8, conferência das 13h: onde a versão das 10h registrava três, são duas folhas distintas; duas vias contadas eram cópias entre si.”  
+“Nara, o R6 das 11h usou o número anterior. A contagem conferida é dois; a atualização do resumo está pendente.”
+
+Se você anotou a correção, a Q6 tem um adendo. “Recebi” só confirma o recebimento do aviso, não uma mudança no resumo; não marque o R6 como corrigido. Com o R6 das 14h em mãos, pode marcar **essa versão** como corrigida. A das 11h continua como registro do que circulou, e o novo papel não comprova que todas as pessoas receberam a correção.
