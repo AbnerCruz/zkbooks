@@ -10,7 +10,7 @@ No mesmo mural, alguém oferece uma área cercada. O anúncio traz a foto de uma
 
 No dia 3 entram R$ 780 de um trabalho que ela já fez. No dia 4 ela paga R$ 620 de despesas essenciais. Decide preservar pelo menos R$ 80 enquanto pensa em assumir uma nova despesa. Essa reserva faz parte do saldo, não é dinheiro a mais.
 
-**Escreva antes de avançar.** Marque na folha o que existe, o que foi recusado, o que é só proposta e que conhecimento ainda falta. O que você pode fazer hoje com o folheto? Escreva uma pergunta sobre quem pode ceder a área e outra sobre quem faria a guarda. Na foto do comprovante, o que falta para ligar a água ao uso anunciado? Não suponha vaga, carona, pessoa disposta a cuidar ou dinheiro que ainda não entrou. Quanto sobraria se pagasse o sinal sem nenhum imprevisto? Por que a conta sozinha não resolve a decisão?
+**Escreva antes de avançar.** Marque na folha o que existe, o que foi recusado, o que é só proposta e que conhecimento ainda falta. O que você pode fazer hoje com a ficha de amostra? Escreva uma pergunta sobre quem pode ceder a área e outra sobre quem faria a guarda. Na foto do comprovante, o que falta para ligar a água ao uso anunciado? Não suponha vaga, carona, pessoa disposta a cuidar ou dinheiro que ainda não entrou. Quanto sobraria se pagasse o sinal sem nenhum imprevisto? Por que a conta sozinha não resolve a decisão?
 
 ## 2 | O choque e uma resposta nova
 

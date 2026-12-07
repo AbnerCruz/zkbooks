@@ -16,7 +16,7 @@ Para fazer contas com calma, use [o orçamento antes da primeira compra](FICHA-O
 
 Se a pergunta é como comparar o que a operação já assume com o que uma ampliação custaria, abra [crescer ou manter](FICHA-CRESCER-OU-MANTER.md).
 
-Para comparar perguntas antes de escolher como reproduzir, há uma [ficha de opções](FICHA-OPCOES-REPRODUTIVAS.md).
+Para comparar perguntas antes de escolher como reproduzir, há uma [ficha de opções](FICHA-OPCOES-REPRODUTIVAS.md). Antes de comparar animais e sistemas, use a [escolha acompanhada](FICHA-ESCOLHA-ACOMPANHADA.md).
 
 Se quiser juntar as decisões, os **laboratórios** mudam mais de uma condição: [começar do zero](LABORATORIO-ZERO.md), [responder por um pequeno rebanho](LABORATORIO-PEQUENO-REBANHO.md) e [equilibrar uma operação madura](LABORATORIO-OPERACAO-MADURA.md). Você não precisa seguir as três situações como se fossem uma única trajetória. Em cada uma, responda antes de ler o gabarito.
 
