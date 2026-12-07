@@ -35,6 +35,11 @@ Em Jaguarão, um entrevistado contou que já criava animais próprios enquanto t
 
 *Confira os relatos e os registros, sem fundi-los: [Jaguarão, resultados e Quadro 1](https://www.revistasober.org/article/10.1590/1806-9479.2021.253400/pdf/resr-61-2-e253400.pdf#page=7) e [Rosário do Sul, Tabela 2, p. 63 impressa](https://periodicos.unipampa.edu.br/index.php/Agropampa/article/download/119022/38618). [Rastreio do contraste](../03-Investigacao-Pecuaria/D007-E-PASSAGEM-ESCALA-E-GESTAO.md).*
 
+
+### Quando ocupar o cargo não significou decidir sozinho
+
+O estudo da Empresa C, uma operação familiar de gado de corte, descreve três passagens que não aconteceram na mesma hora: a distribuição de participações no negócio, a nomeação à presidência e o exercício da gestão sem o diretor intermediário. O diretor também decidia questões do dia a dia enquanto a sucessora já presidia. Segundo as entrevistadas, depois da saída dele na virada de 1999 para 2000, a sucessora contratou assessoria externa; em 2009, abriu um fórum anual com sócias e herdeiros. O estudo relata atos específicos, mas não mostra a aprovação de cada investimento ou venda. A distribuição das participações também não é um mapa da terra. [Tese USP, pp. 67–72 e 77](https://doi.org/10.11606/D.12.2010.tde-08112010-175857) · [Rastreio e limites](../03-Investigacao-Pecuaria/D007-E-PASSAGEM-DE-DECISAO-EMPRESA-C.md).
+
 ## Crescer, pagar a conta do ano e remunerar o investimento são coisas diferentes
 
 **Na cria familiar de Minas Gerais, o estoque cresceu antes de o resultado virar.** A operação passou do leite à cria de corte já com terra e rebanho. Também vendia animais para reprodução. De 2012 a 2018, o estoque cresceu no quadro de unidades animais. Essa é uma unidade de equivalência, não contagem de cabeças; o quadro soma inclusive os equinos. Sem a mudança de valor do rebanho na conta, a margem bruta tornou-se positiva em 2015, mas o resultado só virou em 2016. Na conta que incorpora o patrimônio, já havia margem bruta positiva em 2012, sem que a valorização se convertesse por si em dinheiro recebido. A família citou o trabalho como motivo para a mudança; o estudo não mediu as horas antes e depois. [Ferreira, Tabelas 4, 7–8 e 10](https://rima.ufrrj.br/jspui/handle/20.500.14407/14926).
