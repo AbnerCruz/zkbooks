@@ -1,0 +1,21 @@
+# D007 A | Entrada, relações e caixa pessoal
+Estado: pesquisa e instrumentos de mesa, não capítulo nem recomendação individual.
+
+## Extrações em confronto
+- [Mozambani, Souza Filho & Miranda 2019](https://doi.org/10.1590/S0034-759020190305), métodos, Tabelas 7–10 e quadro 1: 262 estabelecimentos hortícolas fluminenses, transações relatadas em 2014–15. Confiança foi motivo frequente declarado, mas o indicador não discriminou significativamente os arranjos no modelo reportado. Termos verbais e preço por vezes definido depois da entrega são descrições, não avaliação causal ou prática atual da pecuária. Reputação ajuda a decidir com quem investigar; não prova aceite, competência ou pagamento.
+- [Vinholis et al. 2014](https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1001324/1/PROCI2014.00093.pdf#page=7), §§5–6 e Tabela 3: pesquisa em fazendas paulistas de engorda; o indicador conjunto de confinamento/certificação teve associação com arranjo relacional ou contrato futuro. Duração da relação com frigorífico não teve associação detectada naquele modelo. Não é efeito causal, não mede confiança diretamente nem oferece probabilidade ou prêmio de preço; não orientar certificação a partir dele.
+- [Zani & Costa, §§4, 5.2–5.3](https://doi.org/10.1590/0034-76121555): entrevistas/grupos focais em 2009–10 mostram relatos de recebimento tardio de recursos e explicações divergentes entre beneficiários e executores. Aprovação não é liberação a tempo; não estimar prazo hoje. [BCB MCR 10-2, §§4–6](https://www3.bcb.gov.br/mcr/completo#page=167) é fonte compilada para confrontar versão, enquadramento, propostas e capacidade examinada pela instituição, não previsão de elegibilidade.
+
+## Instrumento 1 | Abordar, ouvir e repetir o combinado
+Se existir aviso institucional e canal disponível, especifique a dúvida e abra espaço para recusa: pessoa iniciante, quer observar uma atividade delimitada, pergunta quem autoriza, que horário é factível e onde começa/termina. Se houver convite, confirme tarefa, supervisor, custo ou remuneração se houver, possibilidade de não aceitar e cancelamento. Não aceite cobrir sozinho um turno só porque prometem uma vaga futura. Diante de um não, não insista; distinga ausência de agenda de recusa e siga com via verificável ou adie. Esses sinais orientam esclarecimento, não diagnóstico jurídico de exploração. [Epagri, canais oficiais](https://www.epagri.sc.gov.br/contato/) não garante vaga nem acesso.
+
+**Prova de mesa:** contraste convite a observar com supervisão e convite condicionado a assumir a guarda sozinho. Nomeie quem pode autorizar, o que decidiu, o que falta e como recusar sem deixar obrigação que já assumiu. Se não houver telefone ou meio acessível, registrar a pergunta ou adiar é resposta legítima.
+
+## Instrumento 2 | Caixa de cinco meses, em valores inventados
+Saldo inicial 0. Em cada mês: entradas realizadas 1.600 e essenciais 1.500 unidades monetárias; despesa adicional de 180 no M2. Fechamentos de M1 a M5:
+- Sem novo gasto: 100, 20, 120, 220, 320.
+- Aula fictícia sem taxa no M3, viagem de 40: 100, 20, 80, 180, 280.
+- Em vez da aula, trabalho extra em M3 que de fato existe e deixa 60 líquidos: 100, 20, 180, 280, 380. Se optar pela aula, os 60 de oportunidade perdida não entram como dinheiro que saiu; a viagem entra. Descanso ou estudo têm valor sem precisar inventar pagamento.
+- Financiamento hipotético: 360 liberados e gastos em M1, quatro parcelas de 100 em M2–M5. Sem venda: 100, −80, −80, −80, −80. Com recebimento de 500 só em M5: 100, −80, −80, −80, 420. Saldo negativo é insuficiência, não limite cadastrado, e o fechamento posterior não paga a parcela no vencimento. Sem choque e sem venda, o ramo alternativo fecha em 100 todo mês; não inferir que toda dívida tenha o mesmo efeito.
+
+Solicitar calendário de entradas, encargos e vencimentos e total a pagar antes de comparar, sem enviar dado sensível a canal não verificado. Neste exemplo, diferença 400−360 = 40 sob premissas inventadas; não taxa anual ou preço contratado. Reserve separadamente o que serve às despesas pessoais e o que serviria à operação. Verificar mínimo em cada data, não só saldo final. A1–A4 aprofundam domínios 1–2 de [D007](../MATRIZ-D007-COBERTURA.md); ainda falta testar acessibilidade às alternativas e ampliar exemplos de negociação e elegibilidade documentada.
