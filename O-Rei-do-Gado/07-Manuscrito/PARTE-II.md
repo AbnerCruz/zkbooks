@@ -100,6 +100,14 @@ No dia de chuva, a baixada ficava sem passagem. Lia riscou a seta que levava ao 
 
 Na primeira versão de Lia, só havia uma seta. Tudo que entrava por uma ponta do papel chegava pela outra. Ela desenhou dois caminhos e marcou o que cada um permitia alcançar. Agora o subtotal físico dava seis hectares, A e B juntos. O subtotal com ponto funcionando dava só 3,6. Se a pessoa do outro lado mandasse uma foto do reservatório cheio, nada naquele segundo número mudaria. Se o ponto voltasse a funcionar, ainda não saberiam pela foto nem se a água era adequada nem se voltaria a chegar na mesma condição quando precisasse ser reposta.
 
+Lia escreveu *beberam* ao lado do A. Cida virou a caixa para si.
+
+— Você viu?
+
+Lia passou um risco no verbo. O ponto do A funcionava. Era só o que tinham posto no desenho.
+
+Cida inventou mais um bilhete para aquela manhã chuvosa: duas vezes alguém vira um animal beber no A antes do meio-dia. Lia anotou as duas ocorrências. O bilhete não dizia se era o mesmo animal, quanto tinha bebido ou o que acontecera no resto do pasto. Coube no canto do A, sem tapar a seta nem o risco sobre a travessia de serviço.
+
 Lia se lembrou da chamada em que esperava saber se podia sair. Alguém dissera *mas tem outro caminho?* como se um caminho servisse para tudo. Cida dobrou a caixa por aquela linha. Era tão fácil fazer o lado de lá sumir que as duas ficaram olhando a dobra fechada um pouco mais do que precisava.
 
 — E o pasto que está aí? — perguntou Lia. — A gente conta como?

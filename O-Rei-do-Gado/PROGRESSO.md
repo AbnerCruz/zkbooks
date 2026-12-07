@@ -430,3 +430,7 @@ Revisão Sol indicou dois percursos na abertura: seguir a ficção, ou ir ao Gui
 ## 2026-12-07 — ciclo 060, acesso e formação em recortes catarinenses
 
 [Pesquisa focal em SC](03-Investigacao-Pecuaria/D007-B-O-QUE-A-MEDIDA-MOSTRA-SC.md): Peron distingue contagem/diversidade e época; Coimbra verificou eventos de bebida por estrato em janela definida com corredor aberto, não uso humano. Lemos relata perdas menores no campo nativo mantido; a figura não foi aberta para cotejo visual independente, por isso não adotamos ordenação por janela ou médias e razões. IFC Videira e Faesc/Senar Araquari ilustram organização e observação, não percurso de aluno desde o zero ou autonomia. Apenas pesquisa, sem acrescentar números ao censo, sem leitores humanos ou gate.
+
+### Continuação do ciclo 060 — a água chegou; alguém viu beber?
+
+[4A](07-Manuscrito/PARTE-II.md#4a-o-pasto-que-dá-para-contar) agora mostra Lia corrigir o que registrou. Depois de verificar o ponto e a rota, um bilhete inventado naquela manhã indica duas ocorrências, sem provar dois animais distintos nem todo o lote. A inserção preserva os números, a foto do reservatório, o corte da passagem humana, a dúvida de reposição e a cadência da cena. Revisão Sol antes da publicação; sem nova prática ou gate.
