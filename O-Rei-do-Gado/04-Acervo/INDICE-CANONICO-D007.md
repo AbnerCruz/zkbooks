@@ -2,7 +2,7 @@
 
 **Recorte fechado em `7555c6b391e60f1b07b2d766df10b01c2d4ba8cc`.** Este arquivo reúne o catálogo nomeado; não substitui os dossiês nem declara cumprimento da meta de 1.050, leitura de tudo ou saturação de qualquer domínio. São **108 identidades documentais registradas neste recorte**: **77** do núcleo formal histórico, **19** do lote D/E conferidas como identidades distintas desse núcleo, e **12** referências primárias adicionais de D007 com localizador e acesso comprovados por registro no repositório. As duas últimas parcelas ficam separadas do piso formal de 77 para que a revisão independente possa validá-las ou reclassificá-las sem alterar o histórico. São artigos, documentos, obras, registros, bases e metadados, **não 108 estudos nem 108 leituras**. O catálogo não afirma que não existam outras fontes utilizadas pelo projeto.
 
-**Atualização:** veja [os nove ingressos cotejados](#ingressos-055). O subtotal histórico abaixo não deve ser somado duas vezes.
+**Atualização:** o total corrente é 120; ver [nove ingressos primários](#ingressos-055) e [três recortes literários](#ingressos-056). Os subtotais históricos abaixo não devem ser somados duas vezes.
 
 **Navegação:** [L, M e P](#nucleo-lmp) · [Registros R](#nucleo-r) · [Lote D/E](#lote-dee) · [Adições D007](#adicoes-d007) · [Não somados](#nao-somados).
 
@@ -195,7 +195,7 @@ A cada referência corresponde uma partida verificável no arquivo indicado. “
 <a id="ingressos-055"></a>
 ## Ingressos cotejados após o fechamento do recorte inicial
 
-**Corte e base:** ciclo 055, `f9553330be13e3fa7397e8da333655e743f5ecea`. **Total atual: 117 identidades**, das quais A = 57, R = 33, S = 9, M = 18. O quadro de 108 permanece o subtotal histórico, não mais o total corrente. O cotejo independente comparou chaves e [aliases conhecidos](AUDITORIA-DE-ALIASES-D007.md); estes campos não representam leitura integral, saturação ou replicações independentes. Domínios alterados: Histórias 12, Ciência agropecuária 18, Economia 30, Legislação e contexto 15; os demais subtotais permanecem iguais. A numeração de atos identifica cada objeto; consolidação, espelho e formatos não criam linha adicional.
+**Corte e base:** ciclo 055, `f9553330be13e3fa7397e8da333655e743f5ecea`. **Subtotal após este lote: 117 identidades**, das quais A = 57, R = 33, S = 9, M = 18. O quadro de 108 permanece o subtotal histórico, não mais o total corrente. O cotejo independente comparou chaves e [aliases conhecidos](AUDITORIA-DE-ALIASES-D007.md); estes campos não representam leitura integral, saturação ou replicações independentes. Domínios alterados: Histórias 12, Ciência agropecuária 18, Economia 30, Legislação e contexto 15; os demais subtotais permanecem iguais. A numeração de atos identifica cada objeto; consolidação, espelho e formatos não criam linha adicional.
 
 | ID | Chave e documento primário | Domínio | Nível | Localizador e limite |
 | --- | --- | --- | --- | --- |
@@ -210,3 +210,16 @@ A cada referência corresponde uma partida verificável no arquivo indicado. “
 | CX02-04 | [MDA, Portaria 19/2025 com 73/2026](https://www.gov.br/mda/pt-br/acesso-a-informacao/acoes-e-programas/programas-projetos-acoes-obras-e-atividades/cadastro-nacional-da-agricultura-familiar/copy2_of_PortariaMDAn19de21demarode2025Consolidada.pdf) | Legislação e contexto | A | Arts. 1–2, 47–49. CAF e transição da DAP sob Portaria 523/2018; não é a pesquisa empírica de R008, nem prova de título ou benefício. |
 
 **Relações rastreáveis:** [casos de ingresso](../03-Investigacao-Pecuaria/D007-A-CASOS-INGRESSO-RASTREAVEL.md), [medição de oferta](../03-Investigacao-Pecuaria/D007-B-MEDIR-ACESSO-E-OFERTA.md), [sucessão e escala](../03-Investigacao-Pecuaria/D007-E-PASSAGEM-ESCALA-E-GESTAO.md) e [lote Contexto 02](D007-LOTE-CONTEXTO-02.md). Jaguarão permanece **R010** (mesmo DOI, nova leitura em recorte, não novo ID). CX02-05–12 permanecem triados no dossiê e não entram no total atual.
+
+<a id="ingressos-056"></a>
+## Três obras analisadas em recortes narrativos
+
+Cotejo no checkpoint `42e5e86c4e83d78099f666c18d49fc10078d9a84`, sem colisão com o catálogo/aliases. **Total corrente: 120 identidades: 60 A (em recortes), 33 R, 9 S, 18 M.** O subtotal 117 do ciclo 055 é histórico. Literatura passa de 8 a 11; demais domínios inalterados. As quatro entradas NT04–07 permanecem triadas e não foram somadas. Nenhum recorte é leitura de obra inteira ou evidência de aprendizado de leitor.
+
+| ID | Obra e chave | Domínio / nível | Localizador e limite |
+| --- | --- | --- | --- |
+| NT01 | [Benjamin Franklin, The Way to Wealth / Father Abraham's Speech](https://teachingamericanhistory.org/library/document/the-way-to-wealth/), prefácio do almanaque para 1758, transcrição de Papers v. 7 | Literatura / A | Fecho do conselho à assinatura de Richard Saunders. Saunders e Father Abraham são figuras narrativas, não outros autores ou obras. O Smithsonian é testemunho de circulação. |
+| NT02 | [Maria Edgeworth, The Purple Jar](https://etc.usf.edu/lit2go/68/fairy-tales-and-other-traditional-stories/5098/the-purple-jar/), transcrição Lit2Go, passagem 5098 | Literatura / A | Da escolha de jarra ou sapatos à última fala. Early Lessons é a indicação da transcrição; impressão de base não identificada. Catálogo, HTML, áudio ou formatos não somam identidades. |
+| NT03 | [Daniel Defoe, Robinson Crusoe](https://www.gutenberg.org/files/70841/70841-h/70841-h.htm), exemplar Cosmopolitan Book Corporation, Nova York, 1920, Gutenberg 70841 | Literatura / A | Caps. XIV–XV, pp. 164–169 e 180–189, edição ilustrada por N.C. Wyeth; 1719 não é a edição lida. A travessia continental não foi demonstrada. |
+
+[Rastreio das três passagens e dos quatro candidatos não promovidos](../01-Investigacao-Literaria/D007-LABORATORIO-NARRATIVA-TRANSFERENCIA.md).
