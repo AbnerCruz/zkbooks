@@ -14,3 +14,18 @@ Aplicar imediatamente [D007](D007-ESCOPO-INTEGRAL.md): preservar a minuta, expan
 
 ## D008 — formação por ação
 Aplicar [D008](D008-ARCO-DE-FORMACAO.md) imediatamente: expandir a trajetória de Lia além da preparação, com primeira matriz, cria, rebanho, terra e operação madura; integrar pesquisa D007, decisões realizadas, consequências e registro de continuidade. Preservar a minuta e produzir capítulos novos, não outro planejamento isolado.
+
+## D009 — revisão da prosa
+Aplicar [D009](D009-QUALIDADE-LITERARIA.md) na redação e revisão contínuas. Ler comparativamente literatura brasileira, revisar todos os capítulos e registrar cobertura, alterações e parecer independente. Preservar D007/D008, sem substituir produção por triagem mecânica.
+
+## D010 — concluir o volume
+Executar [D010](D010-EDICAO-UNITARIA.md) imediatamente: mapa único começo–meio–fim, reorganização do texto anterior, arcos restantes em paralelo sob coordenação editorial única, integração e leitura de conjunto, exportação em volume único hoje. Não acumular peças soltas, não esconder lacunas ou declarar aprovação inexistente.
+
+## D011 — executar a missão da Editora
+Aplicar imediatamente [D011](D011-REVISAO-EDITORIAL-INDEPENDENTE.md) e [protocolo](../Editora/PROTOCOLO-EDITORIAL.md). Coordenação designa funções Sol alto quando disponíveis; original separado de contexto autoral, leitura ingênua, edição do corpo completo, revalidação independente e exportação única após aceite. Priorizar reparar compreensão em vez de anexar novos conteúdos.
+
+## D012 — escrever o livro real
+Executar [D012](D012-PRODUCAO-DA-OBRA.md) agora: estudo aplicado, arquitetura dramática única, reescrita integral orientada a interesse, personagem e conhecimento; revisão editorial independente; PDF/EPUB de publicação sem protótipos enviados nem anotações de rodapé. Preservar pesquisa, continuidade e escopo, não a redação anterior por obrigação.
+
+## D013 — missão editorial vigente (síntese cumulativa)
+Executar [D013](D013-EDICAO-CAUSAL-E-SEM-REGRESSOES.md) e [auditoria](D013-AUDITORIA-CAUSALIDADE-E-REGRESSOES.md): cotejo de todo diretório, causalidade e agência, controle de regressões entre D011/D012, crivo independente do original final. D007–D012 são critérios simultâneos; prazos históricos não governam esta revisão. WeBook/Eco é destino futuro de publicação, não dependência nem autorização de publicar. Priorizar correção no corpo e preservar ganhos.

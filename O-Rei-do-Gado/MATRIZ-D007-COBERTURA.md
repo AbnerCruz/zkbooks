@@ -1,4 +1,6 @@
 # D007 | Matriz de competências da mesma obra
+
+> **Vigência editorial.** Mapeamento corrente: [D013 — matriz e razão](08-Validacao/D013/MATRIZ-E-RAZAO.md), com referência à narrativa de 18 capítulos e aos seis arquivos do volume em revisão. As linhas abaixo documentam estados históricos; mantidas para rastrear o que se perdeu ou se recuperou, não como aceite atual.
 Estado após D010: a candidata entregue tem 28 capítulos e cinco passagens interpostas. Nenhum domínio está declarado aprovado integralmente. Os dez capítulos citados no primeiro quadro pertencem ao recorte preparatório histórico; para a leitura atual, consulte a atualização D010 ao fim deste arquivo. O registro abaixo orienta execução em paralelo; “parcial” significa que os recortes citados existem, não que cada competência foi ensinada. Fichas novas só entram no livro após fonte e revisão proporcionais. Abreviações: C = capítulo da minuta; R/P = IDs do acervo; A–F = frentes de trabalho, não papéis na narrativa.
 
 ## Auditoria independente de cobertura da leitura

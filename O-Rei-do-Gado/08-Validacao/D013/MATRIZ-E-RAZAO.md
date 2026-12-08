@@ -32,3 +32,6 @@ Esta matriz não é prova de eficácia nem substitui leitura. Base comparada D01
 
 ## Crivo seguinte
 E5 linear sem feedback prévio, primeiro reação espontânea, depois reconstrução neutra de evidência de motivo/acesso; E8 comparar efeitos no trecho e vizinhança, contas e cânone. O que é inferível não precisa virar exposição e o que permanece em aberto deve ser intencional. Nenhum leitor real, efeito estatístico, campo ou aprovação nesta tabela.
+
+### Partidas recuperadas no intervalo de expansão
+Fonte: D011, Parte VI, C27, nota interna L129, conferida na escrita atual C15–18. Valores ficcionais, já incluem pagamentos agregados; não são preços unitários ou lotação. Controle desde a compra: 6.200 +5.600 vendas +7.800 de fora −8.700 operação (inclui 480 da dobradiça) −2.300 compra = 8.600. Ampliação: 8.600 +18.600 vendas +13.000 de fora −20.000 operação −5.600 compras = 14.600. Saída da fábrica: 14.600 +51.000 vendas +1.600 de fora −39.000 operação −6.400 compras −8.400 remuneração já retirada = 13.400. A nova faixa é paga dentro dos gastos do intervalo, não renda nova. Área de Nadir/primeiro e segundo trechos da outra titular não devem ser contados como domínio próprio. Na estação adversa, 2.600 do complemento já inclui frete; parte não entregue originalmente não foi paga. Provisão de 900 não é saída de caixa nem depreciação apurada.

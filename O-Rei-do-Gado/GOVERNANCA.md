@@ -26,3 +26,18 @@ A [diretriz D007](D007-ESCOPO-INTEGRAL.md) é vinculante e prevalece sobre qualq
 
 ## D008 — direção editorial
 A [D008](D008-ARCO-DE-FORMACAO.md) vincula a narrativa principal ao arco do zero ao patrimônio maduro. Preservar a minuta como fase inicial, demonstrar ação produtiva e continuidade causal, ampliar capítulos e manter D006/D007. G9–G11 não se encerram com a fase preparatória.
+
+## D009 — qualidade literária
+A [D009](D009-QUALIDADE-LITERARIA.md) é vinculante: revisão integral da voz, dos capítulos e das transições, crivo independente e preservação de evidências e continuidade. G10/G11 exigem comprovação de qualidade literária, não detecção de IA.
+
+## D010 — edição unitária
+A [D010](D010-EDICAO-UNITARIA.md) rege a integração global e a entrega da primeira edição em volume único em 07/12/2026. Um editor responsável pelo todo; revisar, fundir e reordenar quando necessário; leitura linear e auditoria de conjunto antes do aceite. Preservar histórico e critérios D007–D009.
+
+## D011 — Editora independente
+A [Editora ZK Books](../Editora/README.md) é etapa final obrigatória; [D011](D011-REVISAO-EDITORIAL-INDEPENDENTE.md) reabre a edição de R8 por falhas de inteligibilidade relatadas na leitura. Leitura ingênua isolada, edição estrutural e de texto, cânone, regressão e revisão de prova independentes. Sem G9–G11 aprovados antes de parecer editorial e critérios prévios.
+
+## D012 — produção e envolvimento literário
+A [D012](D012-PRODUCAO-DA-OBRA.md) autoriza reconstrução literária integral e produção da edição real em volume único. A Editora avalia compreensão e envolvimento, mantendo D007–D011. Bastidores e notas de trabalho ficam fora da leitura; nenhum rodapé de anotação. Aceite somente com prova de qualidade, não por rótulo.
+
+## D013 — aceite cumulativo e destino WeBook
+[D013](D013-EDICAO-CAUSAL-E-SEM-REGRESSOES.md) governa a revisão atual: manter clareza, interesse, voz, causalidade, ensino e continuidade simultaneamente; cotejo entre versões, edição integrada e leitura independente do texto congelado. Feedback D012 reabre aceite. O Rei do Gado destina-se ao WeBook do Eco, apenas edição completa e autorizada; zkbooks permanece oficina e repositório editorial. G9–G11 não aprovados.

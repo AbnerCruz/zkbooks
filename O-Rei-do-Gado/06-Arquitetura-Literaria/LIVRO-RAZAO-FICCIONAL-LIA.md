@@ -1,5 +1,7 @@
 # D008 | Livro-razão ficcional de Lia
 
+> **Vigência editorial.** Razão histórico de D011; as redações e prazos antigos não são os termos vigentes da D013. Para valores rastreados na edição atual, distinção de caixa e calendário de arrendamento, ver [Matriz e razão D013](../08-Validacao/D013/MATRIZ-E-RAZAO.md). Abaixo ficam preservadas as partidas, hipóteses e limitações anteriores.
+
 **Controle interno da narrativa, não orçamento pessoal nem caderno de uma propriedade real.** Todo valor é ficção com escala didática. Esta planilha textual guarda a origem dos recursos e a diferença entre aparecer no papel, estar em posse, ter uso autorizado ou assumir responsabilidade. Confirmado vale **dentro da história**; “aberto” não vira zero. Não somar um número de exercício ao saldo de Lia.
 
 ## Saldo testemunhado no fim da fase preparatória

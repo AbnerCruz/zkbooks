@@ -1,4 +1,6 @@
 # Índice vivo da pesquisa
+
+> **Vigência editorial.** O acervo e os ciclos abaixo são histórico, não parecer da edição em trabalho. Para o estado atual: [D013](D013-EDICAO-CAUSAL-E-SEM-REGRESSOES.md), [diário](08-Validacao/D013/DIARIO.md) e [matriz D013](08-Validacao/D013/MATRIZ-E-RAZAO.md). Candidatos novos não mudam automaticamente a contagem do acervo consolidado.
 Mapa de navegação, não catálogo bibliográfico novo. Comece pelo [diário de execução](PROGRESSO.md), o [mandato](MISSAO-AGENTE.md), a [governança](GOVERNANCA.md) e o [protocolo](PROTOCOLO-CIENTIFICO.md). Para cadastrar evidência, use os [modelos](MODELOS-PESQUISA.md); para orientações vigentes, confira as [decisões](DECISOES.md).
 
 | Trilha | Onde verificar | Estado no ciclo 009 |

@@ -1,5 +1,10 @@
 # O Rei do Gado — fundação aprovada
 
+## Estado editorial vigente — D013
+
+D012 foi entregue para leitura e preservada. A aceitação foi reaberta. A [diretriz D013](D013-EDICAO-CAUSAL-E-SEM-REGRESSOES.md) e o [protocolo editorial](../Editora/PROTOCOLO-EDITORIAL.md) governam a revisão. Consulte o [diário](08-Validacao/D013/DIARIO.md) e a [matriz atual](08-Validacao/D013/MATRIZ-E-RAZAO.md) antes de usar qualquer registro anterior. O restante deste arquivo preserva o contexto histórico. O destino previsto é WeBook, sem publicação autorizada.
+
+
 Aprovado pelo leitor em 2026-12-07. Título provisório. Obra humanista de formação pecuária, econômica, social e intelectual, do zero absoluto à capacidade de administrar e perpetuar um grande patrimônio. Não promete enriquecimento nem substitui experiência prática ou profissionais habilitados.
 
 ## Princípio soberano: a cozinha, não o livro de receitas
