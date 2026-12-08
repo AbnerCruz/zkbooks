@@ -18,3 +18,12 @@ Paridade PDF/EPUB 46 títulos, volume único, formatos e ordenação verificados
 1eb0eb3951f211be8e845285a8e17fefb735966d061fd98027a3e0c214120c60  O-Rei-do-Gado-volume-unico.pdf
 55e3c0ab6c1b1a588446d691c9a530dcc1c748f01ef9d6a1741b318da0ec8fcb  O-Rei-do-Gado-volume-unico.epub
 ```
+
+## Revisão de consulta, segunda entrega
+
+07/12/2026, Brasília. Fonte `2d13821ad6ec47bf4e6d9504c4e8dfb10487a71c`; o corpo dos capítulos permaneceu igual à candidata inicial. Alteradas doze fichas/seções da consulta, conforme [matriz D007](../../MATRIZ-D007-COBERTURA.md). Exportados PDF A5 de 294 páginas e EPUB. Navegação paritária com 46 títulos; 350 links no PDF, 133 destinos internos verificados; 205 destinos locais EPUB sem erros nos 20 documentos XML. Também abrimos o EPUB com extrator textual e recuperamos três variantes novas, e conferimos amostra visual das páginas de crédito, balanço e conciliação. O aparelho do leitor não foi testado. Os nomes de arquivos acrescentam `-revisado`; o método é o mesmo, e o SHA da fonte é o deste parágrafo. Ambos enviados no chat, sem substituir os arquivos anteriores.
+
+```text
+7776b42f32cde21afe2196b12b880021908baff82b245f5fa742d3c8ecd4f682  O-Rei-do-Gado-volume-unico-revisado.pdf
+643dcc999e1bc409d9ccb0f18f93bbc89e5c9ae51f5efc2d517705418a6efcb0  O-Rei-do-Gado-volume-unico-revisado.epub
+```
