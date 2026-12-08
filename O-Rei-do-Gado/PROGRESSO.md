@@ -668,3 +668,7 @@ A narrativa de 28 capítulos não foi estendida. Atualizamos os doze domínios n
 ## 2026-12-08, Brasília — D011, primeira leitura inteira sem pistas
 
 [Leitura sequencial e retorno ao corpo](08-Validacao/D011/LEITURA-LINEAR-E-EMENDAS.md), com escopo de 28 capítulos, cinco interpostos, guia e exercício de papel resolvido sem respostas. Emendas de clareza aplicadas à continuação; preservados cálculos, marcos principais e final. O novo texto precisa de novo leitor e última conferência técnica. [Caminho das provas](08-Validacao/D011/PREPARACAO-DAS-PROVAS.md) verificado até a montagem do Markdown: sem PDF/EPUB ou aceite editorial ainda.
+
+## 2026-12-08, Brasília — D011, segunda leitura linear e provas
+
+[PDF A5 de 315 páginas e EPUB, mesma fonte estável](08-Edicao/D011/README.md). E5 em contexto novo leu a narrativa integral, registrou alguns pontos de releitura, sem bloqueio de continuidade; E8/E6 reexaminaram as emendas. Foliate nas quatro larguras e verificação estrutural/visual PDF concluídos. Prova em revisão, não aceite final; R8 preservada. Futuras alterações somente conforme nova evidência editorial relevante e feedback do proprietário no PR.
