@@ -50,3 +50,20 @@ Fonte do manuscrito: `c24e91fae6620e8caea10e244af8899778a00cd9`. Os 48 Markdown 
 e437f16d6960e81d53d78bb7a4406ca9f5df58b987889d7ac8bc9c3cdcec2696  O-Rei-do-Gado-volume-unico.pdf
 1fb6764b8cf6759ceacb7cef783b75ae659e3cf1091988d18df14c54427ea3d1  O-Rei-do-Gado-volume-unico.epub
 ```
+
+## R8 | Primeira edição completa em revisão, consolidada
+
+Fonte congelada `9563aa9557661dc31b0a5a13a8e07d261254456f`, cotejada por SHA de todos os 48 blobs usados e oito scripts de exportação/leitura. A narrativa C1–C28 e as cinco interposições são idênticas às da R5; sete arquivos de consulta mudaram (seis enxertos R6/R7 e uma correção de redação). Não há segundo volume. O acervo conta 153 identidades registradas, **não 153 leituras integrais** nem saturação.
+
+O crivo pós-integração releu as seis fichas e confirmou 18 destinos Markdown, recomputou 500 desembolsados/720 de custo do recorte e 240/360 por cria desmamada. Localizou a precisão de que terra ficou fora da conta, não teve custo zero; corrigimos o título Embrapa pela própria publicação. Outro Sol alto, não autor das transições, refez o razão amostral C20–22 e C25–28: 12.800 antes da mudança, 6.200 após adquirir/preparar imóvel, 12.650 no fim, 3.750 livres. Os 6 ha cedidos não são os 2 ha registrados e usados para depósito; Sueli decide dentro da alçada de entrega. O comentário técnico oculto no fim de C27 pode ser mais explícito no futuro (pagamento foi de Lia); a cena lida não transfere poder de compra.
+
+- PDF A5 de **314 páginas**, 387 links e 133 destinos internos verificados. Conferidos visualmente os seis trechos novos (pp. 153, 175, 200, 215, 244 e 253); sem mudança no arquivo narrativo.
+- EPUB com os mesmos **46 títulos** em ordem, 205 destinos locais verificados e 29 quadros/124 linhas/426 valores cotejados com o pacote bruto; oito tabelas de duas colunas conservadas. [Navegação no aplicativo de leitura Foliate JS](leitor-r8-resultado.json) em quatro geometrias (320 ampliada, 390, 770 paisagem e 1100 px); [seis novos títulos visíveis a 390 px](enxertos-r8-resultado.json), com amostra visual de croqui, custo e alçada.
+- Método: mesma exportação da R5 com `bash build.sh 9563aa9557661dc31b0a5a13a8e07d261254456f` e `python qa.py`. Além de `leitor-reflow.py` com o hash abaixo, a prova dos novos títulos é `python qa-enxertos.py PDF EPUB DIRETORIO_FOLIATE CHROMIUM SAIDA`. As capturas foram inspecionadas em bancada e não estão versionadas. Aplicativo demonstrativo em Chromium, não Moto G32, não leitura humana ou teste de campo.
+
+**Portões:** G9 tem manuscrito consolidado, não declaração de competências validadas em toda a extensão. G10 é amostra, com auditoria focal, fontes e contraprovas; falta saturação demonstrada nos eixos literário e prático e confrontar critérios de alto impacto com evidências independentes de fora do texto. G11 passa nos testes da edição descritos acima, mas **não foi aprovado como edição definitiva**. Os exames com especialistas/leitores são possibilidades de verificação, não requisito inventado para descartar os testes de mesa já executados. Não houve merge na main.
+
+```text
+03929dff24881d20aad1876806f4942a6f3f37674987da09bd1bed84916054c9  O-Rei-do-Gado-volume-unico.pdf
+7cdef74460af9b2d35de65100ab24d5931e5de7c05e7c58b4c83ce4dca5d79a5  O-Rei-do-Gado-volume-unico.epub
+```

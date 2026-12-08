@@ -640,3 +640,7 @@ A narrativa de 28 capítulos não foi estendida. Atualizamos os doze domínios n
 ## 2026-12-07, Brasília — R7, cruzar janelas de uso e atos de gestão
 
 [Rastreio e crivo](03-Investigacao-Pecuaria/D010-R7-JANELA-E-AUTORIDADE.md). Duas frentes Sol alto consultaram resultados primários sobre trajetos/horários e decisões/sucessão, e um revisor resolveu os contrastes sem gabarito. Incorporadas duas variantes, sem criar ficha nova nem repetir o prazo sexta–segunda de R6. Público do rascunho mantém os dois arquivos R5 já entregues até nova prova consolidada. Acervo conciliado em 153 identidades, sem saturação. Próximo passo: cotejar o texto congelado R6/R7 com a edição anterior, refazer provas de mesa de alto risco e só então gerar o observável final de revisão, sem autoaprovar os portões.
+
+## 2026-12-07, Brasília — R8, primeira edição integral em revisão consolidada
+
+[Prova PDF/EPUB e o que segue aberto](08-Edicao/D010/README.md#r8--primeira-edição-completa-em-revisão-consolidada), fonte `9563aa9557661dc31b0a5a13a8e07d261254456f`. Os seis reparos R6/R7 passam a integrar a leitura: consulta contínua, mesma história. O crivo pós-integração checou 18 links e as contas relevantes; outro Sol alto sem autoria nas transições revisou C20–22/C25–28 e conciliou caixa, alçada, animais e terra. PDF 314 páginas, EPUB navegado em quatro geometrias, seis títulos novos capturados a 390 px. A amostra não encerrou a validade externa, saturação do acervo ou G9–G11. Nenhum novo PDF antes de efeito material confirmado.

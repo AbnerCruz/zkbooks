@@ -189,3 +189,7 @@ Os 12 domínios receberam nova conferência e correções focais de consulta, se
 ### R7: condições que precisam valer juntas
 
 [Pesquisa e crivo de D3 e D10](03-Investigacao-Pecuaria/D010-R7-JANELA-E-AUTORIDADE.md). Na ficha de croqui, a falta ou a presença de água é alterada só no recorte comprovado; a tarefa de manutenção não prova passagem ou água no horário anterior. Na ficha de alçada, decisões em ciclos diferentes só sustentam a continuidade dentro da atribuição, enquanto acesso atualizado aos compromissos é uma condição de exercício, não de titularidade. Dois investigadores e um revisor Sol alto, sem reescrever Lia, realizar campo ou tratar os ajustes como parte da R5 já exportada. A amplitude da auditoria D007 e o aceite G9–G11 permanecem em aberto.
+
+### R8: congelamento da candidata com seis reparos
+
+Os estados “não exportados” das R6/R7 são históricos e foram superados pela [edição R8](08-Edicao/D010/README.md#r8--primeira-edição-completa-em-revisão-consolidada). As duas provas de formato superaram controle de estrutura, renderização e localização das seis fichas, sem substituir o parecer de competências. Acervo R7 de 153 identidades continua válido; não afirmar a meta ou saturação. G9–G11 não aprovados.
