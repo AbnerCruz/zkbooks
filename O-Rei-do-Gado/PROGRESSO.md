@@ -564,3 +564,7 @@ Acolhido o [apontamento de voz do proprietário](https://github.com/AbnerCruz/zk
 Releitura Sol alto independente compara os 13 parágrafos alterados das Partes II–V (`f90cf72`→`753296c`): autorização, retorno, duas folhas de C10, caixas e relógio biológico preservados; a expectativa de Lia no C15 fica implícita na pergunta e não perde função causal. Parecer amostral incorporado à [nota editorial](01-Investigacao-Literaria/D008-REVISAO-DA-VOZ-E-DOS-CONTRASTES.md). Sem aprovação automática dos demais trechos ou gate.
 
 No C3, a releitura após os cortes recuperou a ordem do recado que só chegou depois daquela semana; a linha continua em branco, sem voltar a explicar a recusa.
+
+## 2026-12-07 — prova de leitura 4
+
+Minuta em PDF A5 (271 páginas, 45 unidades de leitura) e EPUB, produzida a partir de `fffbf4ccf393514f3aa2536040cd5e4d364da79e` e entregue no chat, sem substituir a prova anterior. Inclui a Parte V contínua até o capítulo 17, nascimento da primeira cria, e cortes de voz no corpo narrativo. Conferidos por amostra visual o início, o cabeçalho da Parte V, a chegada da matriz e o nascimento; 201 marcadores, 326 links no PDF (157 destinos internos verificados); 52 arquivos XML e 544 referências locais do EPUB, nenhuma inválida. Sem teste em leitor físico e sem aceite de G9–G11. A continuidade após o nascimento, a terra própria e a operação madura permanecem em redação e crivo.
