@@ -40,7 +40,7 @@ A perda possível não era imaginária. Raul queria a venda. Na véspera, tinha 
 
 Ele foi ver o que ainda precisava ser feito naquela tarde. A guarda continuava com ele. Cida ficou na mesa, procurando na pasta o registro da venda anterior. Lia não sabia ajudar naquela procura: não tinha acesso às contas nem entendia os papéis o suficiente para concluir que eram todos do mesmo negócio. Cida pediu que deixasse a pasta onde estava. Lia deixou.
 
-O comprador respondeu antes que Raul voltasse. A pessoa que faria a retirada também dependia de uma confirmação e não tinha como dar a informação naquele dia. Não era um golpe desmascarado, nem uma desculpa para castigar o homem da mensagem. Era uma negociação que podia ou não prosseguir. Raul voltou enxugando as mãos na própria camisa. Leu, ficou irritado um instante e saiu para avisar que não haveria retirada pela manhã. Foi ele quem precisou explicar por que desfazia, tão depressa, uma previsão que já dera por certa.
+O comprador respondeu antes que Raul voltasse. A pessoa que faria a retirada também dependia de uma confirmação e não tinha como dar a informação naquele dia. Raul voltou enxugando as mãos na própria camisa. Leu, ficou irritado um instante e saiu para avisar que não haveria retirada pela manhã. Foi ele quem precisou explicar por que desfazia, tão depressa, uma previsão que já dera por certa.
 
 Na mesa, Lia escreveu “interesse confirmado; saída não marcada”. Fez isso no seu papel, não no registro de Cida. Quando ergueu os olhos, viu Raul alcançar a entrada do pátio sem tirar o telefone do bolso. Esperava o retorno, ela sabia. Mesmo assim ele não parou junto ao portão, como se já tivesse alguém do outro lado. Continuou pelo caminho que teria de fazer com venda ou sem venda.
 
@@ -70,7 +70,7 @@ Raul disse o nome de uma pessoa e, num segundo, recordou por que essa pessoa tin
 
 Lia voltou ao seu próprio caderno. Nele tinha desenhado, meses antes, um calendário em que certas horas apareciam livres só porque ela ainda não sabia quem pediria por elas. Naquele dia, a cadeira onde estava sentada e o trajeto de volta tinham sido combinados separadamente. A mesma folga não poderia ser usada para cuidar de um animal em outro lugar. E, se alguém precisasse dela fora de hora, a distância daquela casa não encolheria porque ela agora entendia melhor o assunto.
 
-Raul virou a folha de desenho ao contrário. Não foi para escondê-la. De um lado ficara o que poderia acrescentar. No verso começou a anotar o que, antes de acrescentar, queria deixar de depender de sua presença: em que anotações Cida conseguia conferir um acontecimento sem perguntar a ele; quais combinações só existiam na memória dele; para que dia não havia ninguém com quem contar. Não apontou para Lia quando escreveu sobre essas ausências. Em nenhuma das visitas ela se oferecera para cobri-las.
+Raul virou a folha de desenho ao contrário. De um lado ficara o que poderia acrescentar. No verso começou a anotar o que, antes de acrescentar, queria deixar de depender de sua presença: em que anotações Cida conseguia conferir um acontecimento sem perguntar a ele; quais combinações só existiam na memória dele; para que dia não havia ninguém com quem contar. Não apontou para Lia quando escreveu sobre essas ausências. Em nenhuma das visitas ela se oferecera para cobri-las.
 
 O telefone tocou na hora em que iam guardar os cadernos. Raul saiu para atender. Enquanto ele falava no terreiro, Lia e Cida olharam a mesma folha pelo lado do avesso. Cida contou que também achara bonita a ideia do aumento. Tinha imaginado parar de rearrumar certos papéis, organizar de vez um espaço que parecia sempre pequeno. Quando pensara nisso, por um momento se vira descansando no resultado e não fazendo o trabalho de chegar lá.
 
@@ -152,7 +152,7 @@ Lia abriu a boca para dizer que sim ao próximo sábado. Lembrou que ainda não 
 
 — Quando eu souber se dá pra chegar e voltar, pergunto se o dia serve.
 
-Cida sorriu para a folha, não para Lia.
+Cida sorriu sem levantar os olhos.
 
 — Combinado. Depois me pergunta.
 
@@ -175,4 +175,4 @@ Abriu o caderno da fazenda. Riscou “amanhã” no recado e copiou da margem a 
 
 Cida leu de novo e abriu o caderno na página indicada. Prendeu o recado ali, com a fita que já marcava o lugar. Lia esperou que ela erguesse os olhos. Cida fez que sim, ainda com o dedo em cima do dia.
 
-Lia guardou no próprio caderno a folha antiga do primeiro animal. Foi isso que levou quando saiu: não uma chave, um horário garantido ou um animal que alguém cuidaria por ela. Levou o que sabia perguntar e o que ainda não estava resolvido, no mesmo papel que antes queria manter tão limpo. Dali a pouco teria de cuidar do próprio amanhã. Ao ouvir o trinco atrás de si, não sentiu que a porteira tivesse fechado para sempre. Sentiu que já sabia a diferença entre ouvi-la abrir e ter para onde ir.
+Lia guardou no próprio caderno a folha antiga do primeiro animal. Já estava do lado de fora quando ouviu o trinco pegar.

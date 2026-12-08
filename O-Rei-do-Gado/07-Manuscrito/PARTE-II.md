@@ -46,7 +46,7 @@ Cida tinha de voltar. Antes de sair, Lia perguntou se ela podia lhe dizer que pa
 
 Ao voltar ao trabalho, Lia meteu a mão no bolso por hábito. Encontrou o rascunho da visita no lugar onde, por um instante, imaginara a chave. À noite, escreveu duas linhas novas no verso. Na primeira, escreveu que havia alguém disposto a abrir o portão. Na segunda, deixou espaço para o nome de quem pudesse lhe garantir alguma coisa além disso. Não anotou o nome do irmão por antecipação.
 
-A conversa prometida não aconteceu naquela semana. Depois, veio o recado de que ele ainda não sabia o que faria da área. Não foi exatamente uma recusa. Também não era o tipo de espera para a qual se comprava um animal.
+A conversa prometida não aconteceu naquela semana. O recado dizia que ele ainda não sabia o que faria da área. O nome ficou em branco.
 
 ## 4. Quando a estrada fecha
 

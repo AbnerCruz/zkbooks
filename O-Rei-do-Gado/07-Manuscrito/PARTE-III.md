@@ -42,7 +42,7 @@ Cida confirmou e acrescentou o horário aproximado. Na linha seguinte, anotou o 
 
 Lia quis. Não quis que prometesse mandar na mesma hora nem que comunicasse a ela algo que ainda não pudesse dizer. Combinaram falar na visita seguinte, se conseguissem acertar outra data. Cida ficou com o registro da operação. Lia levou o seu rascunho. Quando Raul a deixou no ponto combinado, ela ainda tinha algum tempo antes do trabalho. Sentou-se num banco e abriu a folha de novo. Desta vez, ao lado de *casco*, escreveu o que tinha deixado o caso em aberto: *vi uma mudança; não vi a causa*.
 
-Aquele pedaço de papel não resolvia a conta de Lia. Também não era a mesma coisa que voltar de mãos vazias. Quando guardou tudo na bolsa, pôs o papel com as datas possíveis para a próxima conversa por cima do orçamento. Precisaria combinar a próxima folga antes de contar com ela.
+Na bolsa, Lia pôs o papel com as datas possíveis para a próxima conversa por cima do orçamento. Precisaria combinar a próxima folga antes de contar com ela.
 
 ## 6A. Antes de dizer que serve
 
