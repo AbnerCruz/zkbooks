@@ -27,3 +27,11 @@ Paridade PDF/EPUB 46 títulos, volume único, formatos e ordenação verificados
 7776b42f32cde21afe2196b12b880021908baff82b245f5fa742d3c8ecd4f682  O-Rei-do-Gado-volume-unico-revisado.pdf
 643dcc999e1bc409d9ccb0f18f93bbc89e5c9ae51f5efc2d517705418a6efcb0  O-Rei-do-Gado-volume-unico-revisado.epub
 ```
+
+## R4 | Leitura real da candidata R2, e um defeito em tela estreita
+
+Abrimos exatamente o EPUB deste registro, com hash conferido, no leitor demonstrativo [Foliate JS, revisão 78914ae](https://github.com/johnfactotum/foliate-js/tree/78914aef4466eb960965702401634c2cb348e9b1) servido localmente, sem tráfego externo de leitura. Chromium Headless Shell 158.0.8127.0, pacote Sparticuz 158.0.1. Duas janelas de leitura: 390 × 770 e 1100 × 820. Em ambas, o leitor carregou 46 títulos, navegou pelo sumário ao cap. 28, avançou uma página, abriu Consulta e seguiu o link do próprio livro a “Quanto custa uma cria?”, com o título visível. Não houve erro JavaScript no fluxo amostrado. Inspeção visual de cap. 28 e ficha tocada em 390.
+
+**Falha reproduzida:** na Consulta, a tabela de seis colunas de “Escala e continuidade”, em “Primeira rodada | Dois volumes e três caminhos”, tem aproximadamente 790 px e perde colunas à direita em 390 px; a captura confirma o corte. Em 1100, coube na amostra. Navegação passou; legibilidade da tabela estreita, não. Este leitor roda no navegador, não no app nem no celular do proprietário. Não houve teste com leitores nem correção no EPUB já entregue. Próxima verificação: testar uma apresentação estreita que preserve todos os rótulos, dados e agrupamentos e auditar as tabelas largas, não só este exemplo.
+
+[Prova automatizada](leitor-foliate.py) e [saída observada](leitor-r2-resultado.json). Com Python/Playwright, clone o Foliate JS no SHA acima e rode `python leitor-foliate.py ARQUIVO.epub FOLIATE_JS CHROMIUM DIRETORIO_DE_CAPTURAS` (hash R2 por padrão; quinto argumento opcional para uma cópia de bancada). As capturas ficam fora do Git. A medida de largura e a captura, não um código de retorno, discriminam a regressão; não tratar fechamento de G11 como consequência deste teste.

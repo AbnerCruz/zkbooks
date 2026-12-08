@@ -1,0 +1,56 @@
+{
+  "390": {
+    "toc": 46,
+    "consulta_link": {
+      "tag": "section",
+      "heading": "Ficha do leitor | Quanto custa uma cria?\nCaso inteiramente inventado. As contas usam fichas de papel. Não são estimativa de custo rural, indicação de ",
+      "visible": true,
+      "from": {
+        "label": "Consulta",
+        "loc": 0.3498759104858262
+      },
+      "to": {
+        "label": "Consulta",
+        "loc": 0.6501830164868544
+      }
+    },
+    "progress_events": 11,
+    "tabela": {
+      "frameWidth": 76533.65625,
+      "cols": 6,
+      "tableWidth": 789.640625,
+      "x": 29.21875,
+      "right": 818.859375,
+      "y": 48,
+      "windowWidth": 390,
+      "excede_viewport": true
+    }
+  },
+  "1100": {
+    "toc": 46,
+    "consulta_link": {
+      "tag": "section",
+      "heading": "Ficha do leitor | Quanto custa uma cria?\nCaso inteiramente inventado. As contas usam fichas de papel. Não são estimativa de custo rural, indicação de ",
+      "visible": true,
+      "from": {
+        "label": "Consulta",
+        "loc": 0.35448908270783325
+      },
+      "to": {
+        "label": "Consulta",
+        "loc": 0.654553390170861
+      }
+    },
+    "progress_events": 11,
+    "tabela": {
+      "frameWidth": 79794,
+      "cols": 6,
+      "tableWidth": 946,
+      "x": 77,
+      "right": 1023,
+      "y": 48,
+      "windowWidth": 1100,
+      "excede_viewport": false
+    }
+  }
+}

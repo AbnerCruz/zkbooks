@@ -175,3 +175,7 @@ Os 12 domínios receberam nova conferência e correções focais de consulta, se
 ### R3: denominadores, conciliação e custo de oportunidade
 
 [Achados, localizadores, crivo e perguntas filhas](03-Investigacao-Pecuaria/D010-R3-TRES-DECISOES-COM-REGISTROS.md). D6 compara coortes e janelas; D7/D11 faz confronto de duas origens após a chegada sem inferir regularidade ou situação sanitária; D3/D8 compara duas áreas equivalentes e distingue resultado nominal e caixa no vencimento. Respostas verificadas por Sol alto antes do gabarito. São exercícios inseridos nas três fichas existentes, não texto da candidata R2 distribuída, ensaio clínico, teste em campo ou novo gate. Permanecem abertas a adaptação/manejo observado, continuidade e patrimônio, lacunas de fontes e transferência com leitores.
+
+### R4: comparação pareada, continuidade e leitura da candidata
+
+[Dois crivos de competência e seus estudos](03-Investigacao-Pecuaria/D010-R4-O-QUE-UM-REGISTRO-ACOMPANHA.md). D4: totais antes/depois não equivalem a pares de mesmos animais. D10/D12: casos reais separam rotina, decisão e patrimônio, sem mesma trajetória integral comprovada; ficha prova a distinção em mesa. Três frentes Sol alto, incluindo revisor independente. EPUB R2 [aberto em leitor Foliate JS](08-Edicao/D010/README.md#r4--leitura-real-da-candidata-r2-e-um-defeito-em-tela-estreita): sumário e link testados em duas larguras; tabela de seis colunas truncada no leitor a 390 px. Ainda não é validação com leitores ou em aparelho físico. Nenhum aceite de gate.

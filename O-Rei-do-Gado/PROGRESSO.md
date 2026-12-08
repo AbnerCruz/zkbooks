@@ -624,3 +624,7 @@ A narrativa de 28 capítulos não foi estendida. Atualizamos os doze domínios n
 ## 2026-12-07, Brasília — R3 aprofunda três decisões da consulta
 
 [Pesquisa, aplicação e validação de mesa](03-Investigacao-Pecuaria/D010-R3-TRES-DECISOES-COM-REGISTROS.md). Duas frentes Sol alto investigaram denominadores reprodutivos e conciliação documental no destino. Coordenação cotejou duas fontes sobre exploração e investimento em terra; terceiro Sol alto resolveu os três casos sem gabarito e revisou fontes. Três deltas em fichas existentes, nenhuma mudança em Lia e nenhuma exportação nova. Acervo sem total inflado, gates abertos. Próxima ação: verificar adaptação observada e cotejar continuidade de controle/patrimônio em estudo com cronologia, sem orientação individual.
+
+## 2026-12-07, Brasília — R4: dois contrastes examinados e primeira leitura EPUB renderizada
+
+[Estudos, exercício de adaptação e exercício de continuidade](03-Investigacao-Pecuaria/D010-R4-O-QUE-UM-REGISTRO-ACOMPANHA.md). Dois pesquisadores Sol alto e um crivo independente; fichas incluídas após teste de mesa. Coordenação abriu o EPUB R2 já entregue no [leitor Foliate JS](08-Edicao/D010/README.md#r4--leitura-real-da-candidata-r2-e-um-defeito-em-tela-estreita), navegou capítulo/consulta em 390 e 1100 px e reproduziu o corte da tabela larga em 390. Sem substituir o EPUB ou o PDF entregues. Próximo: corrigir apresentações largas em EPUB sem perder enunciados e gabaritos e rodar o mesmo teste reproduzível; sem declarar gate fechado.
