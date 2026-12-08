@@ -185,3 +185,7 @@ Os 12 domínios receberam nova conferência e correções focais de consulta, se
 ### R6: parecer da versão entregue e deltas de consulta
 
 [Parecer focal R6, lado a lado por competência](08-Validacao/R6-PARECER-FOCAL-DA-CANDIDATA.md). Leitura de destinos dos 12 domínios no texto da R5, sem reapresentar autoverificação ou revalidação como crivo cego novo. Quatro ajustes de consulta foram incorporados no Git: ciclo/observação (D6), registro preventivo por lote (D7), perdas/capital e base de custo (D8), direito de uso que vence/decisão/guarda (D10). Revisão de mesa dos quatro casos e premissas corrigidas. **Ainda não estão no PDF e EPUB R5.** Acervo conciliado em 149 identidades, sem saturação. Próximo: tornar rastreáveis alternativas de acesso/estrutura e continuidade duradoura (D3/D10), antes de avançar o portão.
+
+### R7: condições que precisam valer juntas
+
+[Pesquisa e crivo de D3 e D10](03-Investigacao-Pecuaria/D010-R7-JANELA-E-AUTORIDADE.md). Na ficha de croqui, a falta ou a presença de água é alterada só no recorte comprovado; a tarefa de manutenção não prova passagem ou água no horário anterior. Na ficha de alçada, decisões em ciclos diferentes só sustentam a continuidade dentro da atribuição, enquanto acesso atualizado aos compromissos é uma condição de exercício, não de titularidade. Dois investigadores e um revisor Sol alto, sem reescrever Lia, realizar campo ou tratar os ajustes como parte da R5 já exportada. A amplitude da auditoria D007 e o aceite G9–G11 permanecem em aberto.

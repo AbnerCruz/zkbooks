@@ -25,3 +25,7 @@ Para promover uma ficha futuramente, registrar chave, edição, acesso legal, lo
 ## R6 — reconciliação dos lotes pós-entrega
 
 Entraram nove identidades no [índice](INDICE-CANONICO-D007.md#ingressos-r6). Aplicados DOI para Góis, Jardim e Langbecker et al.; handle/bitstream da mesma monografia para Quadros; artigo 155/PDF da mesma edição para Desconsi e Pacífico; números de ato ou documento e URLs institucionais para o restante. Não somados: Manual BPA 3ª ed. = R011; GTA v4.2 = R015; CUSTObov = R018; casos de cria = R016; BP13 = R052; BP18 = RC03. A IN MAPA 9/2021 não é o manual, mas não é evidência independente dele sobre a mesma regra. Reclassificação ou relação de amostra entre publicações filhas exige outra consulta. Sem saturação declarada.
+
+## R7 — trajetos e passagem da gestão
+
+Quatro ingressos por chave de DOI ou item verificável no [índice](INDICE-CANONICO-D007.md#ingressos-r7). PDF dos anais para Páscoa e o título referem um único objeto. Springer e DOI equivalem no rancho texano. Caso 3 de Pelizaro e Plano Sucessório de Nogueira são estudos distintos, sem tratar agricultura como caso pecuário. EP01 já é Alcântara, e a publicação relacionada não replica a mesma família. Não contar número de entrevistas, rodadas ou recortes como documentos novos.

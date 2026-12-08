@@ -22,3 +22,15 @@ Antes de se ausentar, Rosa e Davi registram juntos a seguinte **alçada**, isto 
 **Na contraprova.** A janela agora cobre o dia 8 e a nova proposta continua dentro do limite e do lote. Davi **pode decidir** naquela data, mas não há registro de que **decidiu**. A aprovação anterior permanece confirmada. Rosa segue titular; nenhuma das versões prova transferência de patrimônio, sucessão na gestão, entrega ou recebimento da segunda proposta.
 
 *Exercício fictício de interpretação de papéis. As autorizações são dadas pela história, não modelos de documento, recomendação comercial, orientação sobre poderes legais ou avaliação de operação real. Base: [Passagem de escala e gestão](../03-Investigacao-Pecuaria/D007-E-PASSAGEM-ESCALA-E-GESTAO.md) e [Reinvestimento e patrimônio](../03-Investigacao-Pecuaria/D007-D-REINVESTIMENTO-E-PATRIMONIO.md). Sem teste com leitores.*
+
+## A próxima estação | Decidir não é só poder entrar
+
+Uma folha de atribuições, neste caso inventado, dá a Inês o direito de autorizar a compra de insumos por três ciclos, com um limite para a soma das compras em cada ciclo. O primeiro ciclo já terminou: ela conferiu a encomenda e registrou a aprovação. No segundo, ela ainda está autorizada, mas perdeu acesso à lista de despesas já assumidas. Com a lista, poderia comparar as novas compras com o que ainda cabe no limite; sem ela, não consegue saber. A equipe pede que assine logo. Um familiar diz que tem parte no patrimônio e oferece a própria assinatura para destravar.
+
+**Sua vez.** O que o primeiro ciclo prova? O que está faltando agora? Qual é o passo reversível? Se Inês recuperar a lista atualizada até a decisão, confirmar que a compra cabe e registrar que a aprovou no segundo ciclo, que prova aparece, e que direito não muda?
+
+### Para conferir
+
+O primeiro ciclo mostra **uma decisão que Inês de fato exerceu**. A autorização continua no segundo, mas sem os registros ela não consegue aplicá-la com segurança àquela compra. Adie essa compra nova, preserve as obrigações que já existem e solicite acesso à versão atual da lista. Ter parte no patrimônio não demonstra que o familiar possa autorizar em seu lugar. Recuperar o acesso também não é autorizar a compra automaticamente: Inês ainda precisa conferir o limite e decidir. Com a aprovação documentada, passam a existir dois atos em ciclos diferentes, prova mais forte de continuidade daquela alçada. Aprovação não é entrega nem pagamento. Nada disso comprova título, garantia, autoridade sobre outros bens ou continuidade além do terceiro ciclo.
+
+*Rastreio: [Pelizaro, Caleman e Silva, Caso 3, pp. 709–710](https://www.rbgdr.net/revista/index.php/rbgdr/article/download/6398/1320/16653#page=15) e [Nogueira, Plano Sucessório e Tabela 7](https://periodicos.ufms.br/index.php/EIGEDIN/article/download/16869/11870/67140#page=13). São estudos de caso que separam participação, autoridade e o que ficou planejado; a lista inacessível é uma contraprova inventada. Não é modelo de autoridade jurídica nem diagnóstico de empresa real.*
