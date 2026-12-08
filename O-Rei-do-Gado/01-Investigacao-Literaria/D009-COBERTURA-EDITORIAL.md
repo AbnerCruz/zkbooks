@@ -4,7 +4,7 @@ Diretriz vinculante: [texto na main](https://github.com/AbnerCruz/zkbooks/blob/6
 
 | Corpo | Leitura contextual D009 | Exemplos e decisão | Crivo independente |
 |---|---|---|---|
-| C1–C5, C2A e C4A | Leitura contextual integral, desde C1 até a entrada de C6 | Primeira intervenção integrada; ver rodada 1 abaixo | Pendente em versão pós-cortes |
+| C1–C5, C2A e C4A | Leitura contextual integral, desde C1 até a entrada de C6 | Primeira intervenção integrada; ver rodada 1 | Sol alto independente confirmou em `f77f281`; observações abaixo |
 | C6–C10 | Em curso | Pendente | Pendente |
 | C11–C14 | Em curso | Pendente | Pendente |
 | C15–C18 | Leitura contextual integral, do fecho de C14 ao final de C18 | Primeira intervenção integrada; ver rodada 2 | Feito na base pré-cortes; pendente em versão pós-cortes |
@@ -28,3 +28,7 @@ Itamar Vieira Junior, [*Torto arado*, excerto da editora](https://todavialivros.
 ## C19 — crivo em paralelo à redação
 
 Leitura integral de `01351e2` por Sol alto não autor, transição de C18 e parcelas rastreadas. A orelha reaparece sem exposição de retrospecto; a primeira tentativa não funciona e o turno de Adélia muda o que é possível. Após o parecer, “arranjo da tarde naquele recorte” virou a conversa de Adélia com Ivo, o dinheiro entrou como diferença da fábrica, o saldo livre ficou claro. Fontes pecuárias sustentam a pergunta sobre acesso em contexto, não que dois cochos ou outro horário garantam ingestão, ganho ou aptidão reprodutiva. Alterações pontuais integradas; nenhuma leitura de conjunto ou gate final presumidos.
+
+### Conferências pós-cortes
+
+C1–C5, C2A e C4A: Sol alto independente leu integralmente `f77f281` e comparou com o pai e entrada de C6. Conferiu contagem por extenso, quadro das duas estações e 70/98 contra 80/80, o limite de tempo em C5, quem tem chave e quem pode autorizar. Não identificou quebra pelo corte. Duas precisões anteriores ao corte: C5 passa a dizer “nome riscado do homem da chave”, sem sugerir que foi consultado; em C1, verificar a ordem dos sábados sem mexer na abertura aprovada. C15–C18: diff `f77f281`→`d6ee42c` e razão conferidos por Sol alto. O leitor escreveu versões-base de C15/C17; confirma os cortes de outro autor, não substitui parecer integral independente sobre a prosa-base (feito por outro leitor antes dos cortes). C16/C18 não são de sua autoria. C19: transição separa explicitamente o retorno de Lia, sem misturar as duas visitas; mantém o relato de Adélia e a observação de Lia como origens diferentes.
