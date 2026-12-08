@@ -400,7 +400,7 @@ Ela foi com a veterinária até a cerca. Se as duas já passavam parte do dia se
 
 — A Adélia tem.
 
-Já tinha repetido aquilo para si tantas vezes na fábrica que ouviu como se Adélia tivesse falado. Mas no baixo havia uma vaga que talvez abrisse. Era onde ainda ficava o animal de Doralice. A retirada estava marcada e desmarcada desde antes de a pequena andar sozinha até a sombra. A veterinária quis voltar a olhar as duas quando o lugar tivesse se tornado uma coisa que pudesse ver. Lia pôs o dinheiro da avaliação de lado e não reservou o transporte.
+Já tinha repetido aquilo para si tantas vezes na fábrica que ouviu como se Adélia tivesse falado. Mas no baixo havia uma vaga que talvez abrisse. Era onde ainda ficava o animal de outra cliente. A retirada estava marcada e desmarcada desde antes de a pequena andar sozinha até a sombra. A veterinária quis voltar a olhar as duas quando o lugar tivesse se tornado uma coisa que pudesse ver. Lia pôs o dinheiro da avaliação de lado e não reservou o transporte.
 
 Quando a cliente do baixo enfim levou o animal, a bezerra tinha seis meses. Naquela semana a chuva fechou de novo a entrada baixa pela estrada. Lia viu uma entrega chegar pelo alto e ajudou Ivo a levar parte da carga pelo corredor de dentro, atrás do galpão. Foi até onde ele fazia a parada do turno dele. A água corria naquele bebedouro mesmo com a estrada fechada. Ivo conhecia o lado por que dava para descer sem entrar no grupo, e Adélia se encarregava da volta mais tarde. Estrela voltaria a uma área no alto. A pequena teria a vaga no baixo. Com as duas separadas, iam passar de cento e setenta e cinco para duzentos e trinta e cinco por mês. Adélia tinha cobertura acertada pelas próximas três mensalidades. Do quarto mês, nenhuma delas fez promessa.
 
@@ -548,7 +548,7 @@ Na quinta, Cida chamou Lia à associação antes de começarem a música. Quando
 
 — Queria ouvir de você — disse. — Você acha que eu dou conta de cantar três?
 
-Lia tinha vindo com os papéis do terreno dobrados na bolsa. Ia abrir os papéis em cima do balcão, procurar qualquer coisa que permitisse voltar atrás com o homem da placa. Olhou o nome que Cida tampava. Era o dela.
+Lia tinha vindo com os papéis do terreno dobrados na bolsa. Ia abrir os papéis em cima do balcão, procurar qualquer coisa que permitisse voltar atrás com o homem da placa. Olhou o nome que Cida tampava. Era o de Cida.
 
 — Três músicas?
 
@@ -622,7 +622,7 @@ No segundo ano do depósito, Estrela morreu. Lia soube ainda na fábrica. Quando
 
 — Eu sei — disse Sueli. — Quando chegava por esse lado, ela sempre virava a cabeça para ver quem vinha.
 
-Lia tinha passado os últimos minutos procurando na lembrança uma coisa que só ela soubesse. Olhou para Sueli. A outra tinha os braços cruzados e a ponta da camisa presa no fecho da bota. Não perguntou se Lia ia querer falar a respeito. Abriu a folha da porteira para as duas saírem de uma vez.
+Lia tinha passado os últimos minutos procurando na lembrança uma coisa que só ela soubesse. Olhou para Sueli. A outra tinha os braços cruzados e a ponta da camisa presa no fecho da bota. Não perguntou se Lia ia querer falar a respeito. Abriu a folha da porteira, passou para o lado de Lia e as duas seguiram para a estrada.
 
 Dias depois, ao abrir a ficha para anotar a baixa, Lia reconheceu a folha em que a letra de Adélia encontrava a sua. Adélia escrevia o nome inteiro da vaca. Lia só precisava reconhecer o E.
 
