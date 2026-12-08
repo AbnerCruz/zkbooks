@@ -1,0 +1,484 @@
+{
+  "arquivo_sha256": "abbb5ef828c778854dda1d17b252d04774ea785572b444eb9bf732e6c4a212f6",
+  "foliate": "78914aef4466eb960965702401634c2cb348e9b1",
+  "chromium": "158.0.8127.0",
+  "navegacoes": {
+    "320": {
+      "altura": 680,
+      "texto_pct": 125,
+      "navegacao": {
+        "1. O sábado de Lia": [
+          275.25,
+          32.875,
+          22,
+          155.390625
+        ],
+        "8. Para duas": [
+          275.25,
+          32.875,
+          22.296875,
+          492.125
+        ],
+        "16. O último uniforme": [
+          275.25,
+          32.875,
+          22.546875,
+          233.125
+        ],
+        "18. Antes de fechar": [
+          275.25,
+          32.875,
+          22.40625,
+          461.125
+        ],
+        "Começar, ter acesso, manter": [
+          275.25,
+          80.625,
+          22,
+          84.953125
+        ],
+        "Decisões no papel": [
+          275.25,
+          40.3125,
+          22,
+          84.953125
+        ],
+        "Para conferir suas respostas": [
+          275.25,
+          65.75,
+          22.125,
+          295.125
+        ],
+        "Referências": [
+          275.25,
+          40.3125,
+          22,
+          84.953125
+        ],
+        "O lugar pode existir sem estar disponível": [
+          275.25,
+          65.75,
+          21.921875,
+          295.125
+        ],
+        "primeiro_valor_do_quadro_visivel": "Pagar pela guarda em lugar operado por outra pessoa"
+      },
+      "tabelas": [
+        {
+          "kind": "dl",
+          "width": 572.890625,
+          "view": 18453,
+          "scroll": 275,
+          "client": 275,
+          "labels": [
+            "Alternativa",
+            "O que põe à disposição",
+            "O que pode continuar faltando"
+          ],
+          "data": [
+            "Pagar pela guarda em lugar operado por outra pessoa",
+            "Área, cuidado e tarefas definidos no acordo, caso caibam na rotina real de quem recebe",
+            "Direito de usar outras divisões, compra ou transferência de terra, cobertura fora do horário acertado"
+          ]
+        },
+        {
+          "kind": "dl",
+          "width": 572.890625,
+          "view": 18453,
+          "scroll": 275,
+          "client": 275,
+          "labels": [
+            "Alternativa",
+            "O que põe à disposição",
+            "O que pode continuar faltando"
+          ],
+          "data": [
+            "Remunerar o uso de uma área de terceiro ou combinar parceria",
+            "Um uso delimitado ou uma operação compartilhada, conforme o acordo e sua natureza jurídica",
+            "Água disponível sob seca, equipe, via de saída, divisão de custos e quem pode decidir cada ação"
+          ]
+        },
+        {
+          "kind": "dl",
+          "width": 572.890625,
+          "view": 18453,
+          "scroll": 275,
+          "client": 275,
+          "labels": [
+            "Alternativa",
+            "O que põe à disposição",
+            "O que pode continuar faltando"
+          ],
+          "data": [
+            "Comprar um imóvel inteiro",
+            "O domínio, quando a transferência se efetiva no registro, e as possibilidades reais daquele imóvel",
+            "Área apta para bovinos, água para o uso pretendido, autorização para intervir, equipamento, continuidade de caixa e gente"
+          ]
+        }
+      ],
+      "fim_para_consulta": {
+        "viradas": 10,
+        "chegou_consulta": true,
+        "ultima_frase_vista": true
+      }
+    },
+    "390": {
+      "altura": 770,
+      "texto_pct": 100,
+      "navegacao": {
+        "1. O sábado de Lia": [
+          335.4375,
+          26.296875,
+          27,
+          133.921875
+        ],
+        "8. Para duas": [
+          335.4375,
+          26.296875,
+          27.078125,
+          508.6875
+        ],
+        "16. O último uniforme": [
+          335.4375,
+          26.296875,
+          27.21875,
+          251.234375
+        ],
+        "18. Antes de fechar": [
+          335.4375,
+          26.296875,
+          26.9375,
+          486.296875
+        ],
+        "Começar, ter acesso, manter": [
+          335.4375,
+          32.25,
+          27,
+          77.5625
+        ],
+        "Decisões no papel": [
+          335.4375,
+          32.25,
+          27,
+          77.5625
+        ],
+        "Para conferir suas respostas": [
+          335.4375,
+          26.296875,
+          27.203125,
+          473.265625
+        ],
+        "Referências": [
+          335.4375,
+          32.25,
+          27,
+          77.5625
+        ],
+        "O lugar pode existir sem estar disponível": [
+          335.4375,
+          52.59375,
+          27.734375,
+          318.40625
+        ],
+        "primeiro_valor_do_quadro_visivel": "Pagar pela guarda em lugar operado por outra pessoa"
+      },
+      "tabelas": [
+        {
+          "kind": "dl",
+          "width": 335.4375,
+          "view": 9431,
+          "scroll": 335,
+          "client": 335,
+          "labels": [
+            "Alternativa",
+            "O que põe à disposição",
+            "O que pode continuar faltando"
+          ],
+          "data": [
+            "Pagar pela guarda em lugar operado por outra pessoa",
+            "Área, cuidado e tarefas definidos no acordo, caso caibam na rotina real de quem recebe",
+            "Direito de usar outras divisões, compra ou transferência de terra, cobertura fora do horário acertado"
+          ]
+        },
+        {
+          "kind": "dl",
+          "width": 698.171875,
+          "view": 9431,
+          "scroll": 335,
+          "client": 335,
+          "labels": [
+            "Alternativa",
+            "O que põe à disposição",
+            "O que pode continuar faltando"
+          ],
+          "data": [
+            "Remunerar o uso de uma área de terceiro ou combinar parceria",
+            "Um uso delimitado ou uma operação compartilhada, conforme o acordo e sua natureza jurídica",
+            "Água disponível sob seca, equipe, via de saída, divisão de custos e quem pode decidir cada ação"
+          ]
+        },
+        {
+          "kind": "dl",
+          "width": 335.4375,
+          "view": 9431,
+          "scroll": 335,
+          "client": 335,
+          "labels": [
+            "Alternativa",
+            "O que põe à disposição",
+            "O que pode continuar faltando"
+          ],
+          "data": [
+            "Comprar um imóvel inteiro",
+            "O domínio, quando a transferência se efetiva no registro, e as possibilidades reais daquele imóvel",
+            "Área apta para bovinos, água para o uso pretendido, autorização para intervir, equipamento, continuidade de caixa e gente"
+          ]
+        }
+      ],
+      "fim_para_consulta": {
+        "viradas": 5,
+        "chegou_consulta": true,
+        "ultima_frase_vista": true
+      }
+    },
+    "770": {
+      "altura": 390,
+      "texto_pct": 100,
+      "navegacao": {
+        "1. O sábado de Lia": [
+          662.25,
+          26.296875,
+          54,
+          133.921875
+        ],
+        "8. Para duas": [
+          662.25,
+          26.296875,
+          54.25,
+          184.046875
+        ],
+        "16. O último uniforme": [
+          662.25,
+          26.296875,
+          54.515625,
+          116.890625
+        ],
+        "18. Antes de fechar": [
+          662.25,
+          26.296875,
+          53.984375,
+          48
+        ],
+        "Começar, ter acesso, manter": [
+          662.25,
+          32.25,
+          54,
+          77.5625
+        ],
+        "Decisões no papel": [
+          662.25,
+          32.25,
+          54,
+          77.5625
+        ],
+        "Para conferir suas respostas": [
+          662.25,
+          26.296875,
+          53.703125,
+          161.671875
+        ],
+        "Referências": [
+          662.25,
+          32.25,
+          54,
+          77.5625
+        ],
+        "O lugar pode existir sem estar disponível": [
+          662.25,
+          26.296875,
+          54.28125,
+          48
+        ],
+        "primeiro_valor_do_quadro_visivel": "Pagar pela guarda em lugar operado por outra pessoa"
+      },
+      "tabelas": [
+        {
+          "kind": "dl",
+          "width": 662.25,
+          "view": 25064,
+          "scroll": 662,
+          "client": 662,
+          "labels": [
+            "Alternativa",
+            "O que põe à disposição",
+            "O que pode continuar faltando"
+          ],
+          "data": [
+            "Pagar pela guarda em lugar operado por outra pessoa",
+            "Área, cuidado e tarefas definidos no acordo, caso caibam na rotina real de quem recebe",
+            "Direito de usar outras divisões, compra ou transferência de terra, cobertura fora do horário acertado"
+          ]
+        },
+        {
+          "kind": "dl",
+          "width": 662.25,
+          "view": 25064,
+          "scroll": 662,
+          "client": 662,
+          "labels": [
+            "Alternativa",
+            "O que põe à disposição",
+            "O que pode continuar faltando"
+          ],
+          "data": [
+            "Remunerar o uso de uma área de terceiro ou combinar parceria",
+            "Um uso delimitado ou uma operação compartilhada, conforme o acordo e sua natureza jurídica",
+            "Água disponível sob seca, equipe, via de saída, divisão de custos e quem pode decidir cada ação"
+          ]
+        },
+        {
+          "kind": "dl",
+          "width": 1378.390625,
+          "view": 25064,
+          "scroll": 662,
+          "client": 662,
+          "labels": [
+            "Alternativa",
+            "O que põe à disposição",
+            "O que pode continuar faltando"
+          ],
+          "data": [
+            "Comprar um imóvel inteiro",
+            "O domínio, quando a transferência se efetiva no registro, e as possibilidades reais daquele imóvel",
+            "Área apta para bovinos, água para o uso pretendido, autorização para intervir, equipamento, continuidade de caixa e gente"
+          ]
+        }
+      ],
+      "fim_para_consulta": {
+        "viradas": 6,
+        "chegou_consulta": true,
+        "ultima_frase_vista": true
+      }
+    },
+    "1100": {
+      "altura": 820,
+      "texto_pct": 100,
+      "navegacao": {
+        "1. O sábado de Lia": [
+          434.5,
+          26.296875,
+          77,
+          133.921875
+        ],
+        "8. Para duas": [
+          434.5,
+          26.296875,
+          588.5,
+          48
+        ],
+        "16. O último uniforme": [
+          434.5,
+          26.296875,
+          588.5,
+          631.859375
+        ],
+        "18. Antes de fechar": [
+          434.5,
+          26.296875,
+          588.5,
+          519.875
+        ],
+        "Começar, ter acesso, manter": [
+          434.5,
+          32.25,
+          77,
+          77.5625
+        ],
+        "Decisões no papel": [
+          434.5,
+          32.25,
+          77,
+          77.5625
+        ],
+        "Para conferir suas respostas": [
+          434.5,
+          26.296875,
+          77,
+          581.625
+        ],
+        "Referências": [
+          434.5,
+          32.25,
+          77,
+          77.5625
+        ],
+        "O lugar pode existir sem estar disponível": [
+          434.5,
+          26.296875,
+          588.5,
+          116.890625
+        ],
+        "primeiro_valor_do_quadro_visivel": "Pagar pela guarda em lugar operado por outra pessoa"
+      },
+      "tabelas": [
+        {
+          "kind": "dl",
+          "width": 946,
+          "view": 10230,
+          "scroll": 435,
+          "client": 435,
+          "labels": [
+            "Alternativa",
+            "O que põe à disposição",
+            "O que pode continuar faltando"
+          ],
+          "data": [
+            "Pagar pela guarda em lugar operado por outra pessoa",
+            "Área, cuidado e tarefas definidos no acordo, caso caibam na rotina real de quem recebe",
+            "Direito de usar outras divisões, compra ou transferência de terra, cobertura fora do horário acertado"
+          ]
+        },
+        {
+          "kind": "dl",
+          "width": 434.5,
+          "view": 10230,
+          "scroll": 435,
+          "client": 435,
+          "labels": [
+            "Alternativa",
+            "O que põe à disposição",
+            "O que pode continuar faltando"
+          ],
+          "data": [
+            "Remunerar o uso de uma área de terceiro ou combinar parceria",
+            "Um uso delimitado ou uma operação compartilhada, conforme o acordo e sua natureza jurídica",
+            "Água disponível sob seca, equipe, via de saída, divisão de custos e quem pode decidir cada ação"
+          ]
+        },
+        {
+          "kind": "dl",
+          "width": 434.5,
+          "view": 10230,
+          "scroll": 435,
+          "client": 435,
+          "labels": [
+            "Alternativa",
+            "O que põe à disposição",
+            "O que pode continuar faltando"
+          ],
+          "data": [
+            "Comprar um imóvel inteiro",
+            "O domínio, quando a transferência se efetiva no registro, e as possibilidades reais daquele imóvel",
+            "Área apta para bovinos, água para o uso pretendido, autorização para intervir, equipamento, continuidade de caixa e gente"
+          ]
+        }
+      ],
+      "fim_para_consulta": {
+        "viradas": 3,
+        "chegou_consulta": true,
+        "ultima_frase_vista": true
+      }
+    }
+  },
+  "erros_js": []
+}

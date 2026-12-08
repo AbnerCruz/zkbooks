@@ -1,0 +1,255 @@
+{
+  "sha_git": "dd4944c4eb13663c95208c2d32db7603820a9b6e",
+  "sha_original": "403e30b650fe3d28b2c5dd7ec0541ffed0728d39f87fea5f7c7843f51426a8b0",
+  "artefatos": {
+    "O-Rei-do-Gado.pdf": {
+      "bytes": 331662,
+      "sha256": "65af7a1a3b8abd42ff01fdea629e2fac4e1f376407da04a16acd511798e7542b"
+    },
+    "O-Rei-do-Gado.epub": {
+      "bytes": 109460,
+      "sha256": "abbb5ef828c778854dda1d17b252d04774ea785572b444eb9bf732e6c4a212f6"
+    }
+  },
+  "epub": {
+    "xml": 14,
+    "spine": 10,
+    "links_internos": 120,
+    "destinos": {
+      "Colofão": [
+        "EPUB/text/ch001.xhtml",
+        ""
+      ],
+      "I. A parte de fora": [
+        "EPUB/text/ch002.xhtml",
+        ""
+      ],
+      "1. O sábado de Lia": [
+        "EPUB/text/ch002.xhtml",
+        "o-sábado-de-lia"
+      ],
+      "2. O avesso do brinco": [
+        "EPUB/text/ch002.xhtml",
+        "o-avesso-do-brinco"
+      ],
+      "3. A chave verde": [
+        "EPUB/text/ch002.xhtml",
+        "a-chave-verde"
+      ],
+      "4. O lado dos rótulos": [
+        "EPUB/text/ch002.xhtml",
+        "o-lado-dos-rótulos"
+      ],
+      "5. A água entre as cercas": [
+        "EPUB/text/ch002.xhtml",
+        "a-água-entre-as-cercas"
+      ],
+      "II. A parte de dentro": [
+        "EPUB/text/ch003.xhtml",
+        ""
+      ],
+      "6. O pão com manteiga": [
+        "EPUB/text/ch003.xhtml",
+        "o-pão-com-manteiga"
+      ],
+      "7. O que cabia na quinta": [
+        "EPUB/text/ch003.xhtml",
+        "o-que-cabia-na-quinta"
+      ],
+      "8. Para duas": [
+        "EPUB/text/ch003.xhtml",
+        "para-duas"
+      ],
+      "9. Onde ela fica": [
+        "EPUB/text/ch003.xhtml",
+        "onde-ela-fica"
+      ],
+      "10. Qualquer ponta": [
+        "EPUB/text/ch003.xhtml",
+        "qualquer-ponta"
+      ],
+      "11. O lugar do macho": [
+        "EPUB/text/ch003.xhtml",
+        "o-lugar-do-macho"
+      ],
+      "III. O chão de cada um": [
+        "EPUB/text/ch004.xhtml",
+        ""
+      ],
+      "12. A curva de Nadir": [
+        "EPUB/text/ch004.xhtml",
+        "a-curva-de-nadir"
+      ],
+      "13. Um lugar para o caminhão": [
+        "EPUB/text/ch004.xhtml",
+        "um-lugar-para-o-caminhão"
+      ],
+      "14. A hora em que Sueli ia embora": [
+        "EPUB/text/ch004.xhtml",
+        "a-hora-em-que-sueli-ia-embora"
+      ],
+      "15. A água do vizinho": [
+        "EPUB/text/ch004.xhtml",
+        "a-água-do-vizinho"
+      ],
+      "16. O último uniforme": [
+        "EPUB/text/ch004.xhtml",
+        "o-último-uniforme"
+      ],
+      "IV. A manhã inteira": [
+        "EPUB/text/ch005.xhtml",
+        ""
+      ],
+      "17. Os bilhetes da volta": [
+        "EPUB/text/ch005.xhtml",
+        "os-bilhetes-da-volta"
+      ],
+      "18. Antes de fechar": [
+        "EPUB/text/ch005.xhtml",
+        "antes-de-fechar"
+      ],
+      "Começar, ter acesso, manter": [
+        "EPUB/text/ch006.xhtml",
+        ""
+      ],
+      "Antes do primeiro compromisso": [
+        "EPUB/text/ch006.xhtml",
+        "antes-do-primeiro-compromisso"
+      ],
+      "O lugar pode existir sem estar disponível": [
+        "EPUB/text/ch006.xhtml",
+        "o-lugar-pode-existir-sem-estar-disponível"
+      ],
+      "Primeiro descubra qual parte falha": [
+        "EPUB/text/ch006.xhtml",
+        "primeiro-descubra-qual-parte-falha"
+      ],
+      "Conhecer o animal antes de decidir": [
+        "EPUB/text/ch006.xhtml",
+        "conhecer-o-animal-antes-de-decidir"
+      ],
+      "O que o dinheiro compra, e quando": [
+        "EPUB/text/ch006.xhtml",
+        "o-que-o-dinheiro-compra-e-quando"
+      ],
+      "Da primeira matriz ao resultado do rebanho": [
+        "EPUB/text/ch006.xhtml",
+        "da-primeira-matriz-ao-resultado-do-rebanho"
+      ],
+      "Uma oferta não é dinheiro no caixa": [
+        "EPUB/text/ch006.xhtml",
+        "uma-oferta-não-é-dinheiro-no-caixa"
+      ],
+      "Crescer sem virar o único que sabe": [
+        "EPUB/text/ch006.xhtml",
+        "crescer-sem-virar-o-único-que-sabe"
+      ],
+      "A qual balcão pertence a pergunta?": [
+        "EPUB/text/ch006.xhtml",
+        "a-qual-balcão-pertence-a-pergunta"
+      ],
+      "O que uma história real permite dizer": [
+        "EPUB/text/ch006.xhtml",
+        "o-que-uma-história-real-permite-dizer"
+      ],
+      "Decisões no papel": [
+        "EPUB/text/ch007.xhtml",
+        ""
+      ],
+      "1. A tarde que só cabe uma vez": [
+        "EPUB/text/ch007.xhtml",
+        "a-tarde-que-só-cabe-uma-vez"
+      ],
+      "2. Saco no galpão, água na outra ponta": [
+        "EPUB/text/ch007.xhtml",
+        "saco-no-galpão-água-na-outra-ponta"
+      ],
+      "3. O que o número não contou": [
+        "EPUB/text/ch007.xhtml",
+        "o-que-o-número-não-contou"
+      ],
+      "4. O estoque que andou, a sobra que não veio": [
+        "EPUB/text/ch007.xhtml",
+        "o-estoque-que-andou-a-sobra-que-não-veio"
+      ],
+      "5. Dois nomes, uma substituição": [
+        "EPUB/text/ch007.xhtml",
+        "dois-nomes-uma-substituição"
+      ],
+      "6. Duas operações, duas histórias": [
+        "EPUB/text/ch007.xhtml",
+        "duas-operações-duas-histórias"
+      ],
+      "Para conferir suas respostas": [
+        "EPUB/text/ch007.xhtml",
+        "para-conferir-suas-respostas"
+      ],
+      "Referências": [
+        "EPUB/text/ch008.xhtml",
+        ""
+      ],
+      "Rebanho, cuidado e ambiente": [
+        "EPUB/text/ch008.xhtml",
+        "rebanho-cuidado-e-ambiente"
+      ],
+      "Operação, patrimônio e casos": [
+        "EPUB/text/ch008.xhtml",
+        "operação-patrimônio-e-casos"
+      ],
+      "Fontes institucionais": [
+        "EPUB/text/ch008.xhtml",
+        "fontes-institucionais"
+      ]
+    },
+    "quadros_reflow": 1,
+    "paridade_visivel_integral": true
+  },
+  "pdf": {
+    "paginas": 98,
+    "tamanho": "A5",
+    "marcadores": 46,
+    "sumario_paginas": [
+      3,
+      4
+    ],
+    "links_internos": 90,
+    "urls": 59,
+    "paginas_menos_45_palavras": [],
+    "renderizadas": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      13,
+      21,
+      34,
+      45,
+      58,
+      64,
+      67,
+      70,
+      71,
+      72,
+      74,
+      75,
+      81,
+      83,
+      85,
+      86,
+      88,
+      89,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98
+    ],
+    "paridade_narrativa_integral": true,
+    "blocos_consulta_conferidos": 134,
+    "urls_distintas_conferidas": 34
+  }
+}

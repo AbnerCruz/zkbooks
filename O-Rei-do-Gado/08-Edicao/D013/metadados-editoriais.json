@@ -1,0 +1,38 @@
+{
+  "titulo": "O Rei do Gado",
+  "idioma": "pt-BR",
+  "formato": "romance em volume único",
+  "credito_editorial": "ZK Books",
+  "estado": "edição revisada para aceite privado, não publicada",
+  "destino_previsto": "WeBook",
+  "importacao_real_validada": false,
+  "publicacao_autorizada": false,
+  "direitos": "atribuição pessoal, licenciamento e publicação dependem de confirmação do proprietário; não se concede licença neste pacote",
+  "sha_fonte": "dd4944c4eb13663c95208c2d32db7603820a9b6e",
+  "sha256_markdown": "403e30b650fe3d28b2c5dd7ec0541ffed0728d39f87fea5f7c7843f51426a8b0",
+  "capitulos": 18,
+  "data_da_construcao": "2026-12-08",
+  "ordem_fontes": [
+    "NARRATIVA.md",
+    "CONSULTA-ACESSO.md",
+    "CONSULTA-ANIMAIS.md",
+    "CONSULTA-OPERACAO.md",
+    "CONSULTA-EXERCICIOS.md",
+    "REFERENCIAS.md"
+  ],
+  "formatos": {
+    "O-Rei-do-Gado.md": {
+      "repositorio_origem": true,
+      "bytes": 151108,
+      "sha256": "403e30b650fe3d28b2c5dd7ec0541ffed0728d39f87fea5f7c7843f51426a8b0"
+    },
+    "O-Rei-do-Gado.pdf": {
+      "bytes": 331662,
+      "sha256": "65af7a1a3b8abd42ff01fdea629e2fac4e1f376407da04a16acd511798e7542b"
+    },
+    "O-Rei-do-Gado.epub": {
+      "bytes": 109460,
+      "sha256": "abbb5ef828c778854dda1d17b252d04774ea785572b444eb9bf732e6c4a212f6"
+    }
+  }
+}
