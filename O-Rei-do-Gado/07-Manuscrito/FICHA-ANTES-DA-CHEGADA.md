@@ -29,3 +29,15 @@ Se a unidade confirmar a documentação para aquele movimento, marque **a dúvid
 *Rastreio: [D007 C, “O que se registra e a quem a informação se destina”](../03-Investigacao-Pecuaria/D007-C-PREVENCAO-OBSERVACAO.md), para relato, aceite e comunicação oficial; [D007 E11, “Fontes confrontadas” e “Bancada E11”](../03-Investigacao-Pecuaria/D007-E-TRANSITO-E-PROVA-DOCUMENTAL.md), para origem, destino, finalidade, vigência e alcance documental. Cenário fictício; não é lista completa de requisitos nem validação de uma entrada real.*
 
 Revisão independente focal de clareza e limites. Sem operação real, habilitação, teste com leitores ou decisão sanitária.
+
+## Outra decisão | A soma fecha. As entradas, não.
+
+Duas origens, mesmo destino. Uma guia fictícia menciona três animais e a outra, dois. O registro de chegada, feito por quem recebeu, associa dois à primeira origem e três à segunda. Uma nota posterior diz apenas “cinco recebidos”.
+
+O que dá para registrar como confirmado sem mexer nos animais? Que informação deve ficar separada? Quem pode esclarecer a divergência? Chega uma devolutiva da unidade local dizendo apenas que recebeu a comunicação de chegada. Qual dúvida isso resolve?
+
+### Resposta | Separe o que chegou do que foi conciliado
+
+O total anotado no destino bate com a soma das guias: cinco. Por origem, os números ainda divergem. Mantenha as duas linhas no registro, com data, origem e destino, quantidade de cada fonte e a diferença. Anote o que falta conferir, sem redistribuir números no papel para fazê-los bater. O destinatário leva os registros à unidade local do Serviço Veterinário Oficial no destino. Para a avaliação do cuidado, o veterinário responsável precisa saber que parte do histórico se refere a qual grupo; uma nota agregada não responde a isso. Quem já está responsável continua cuidando dos animais. A devolutiva confirma o recebimento da comunicação, não prova conciliação, baixa ou regularidade do trânsito, nem autoriza convivência dos grupos.
+
+**Rastreio.** A [IN MAPA 9/2021, art. 6º e parágrafo único](https://www.gov.br/agricultura/pt-br/assuntos/sanidade-animal-e-vegetal/saude-animal/transito-animal/cgtqa-legis/in-mapa-no-9-16-06-2021.pdf#page=2) distingue comunicação de chegada e baixa. O [Manual de GTA, versão 4.2, pp. 3–4](https://www.cidasc.sc.gov.br/defesasanitariaanimal/files/2026/10/Manual-para-emissao-de-GTA-Bovinos-e-bubalinos.pdf#page=3) mostra o papel do cotejo pela unidade de destino; a norma e o manual não são evidências independentes. Em um [relato de fiscalização da Cidasc, em Ouro, SC](https://www.cidasc.sc.gov.br/blog/2024/01/16/propriedade-e-interditada-por-irregularidades-sanitarias-no-municipio-de-ouro/), houve divergências em mais de um registro. Isso não implica doença ou consequência automática de toda inconsistência. O caso acima é inventado. Não substitui confirmação oficial aplicável à data e ao movimento, nem avaliação veterinária.

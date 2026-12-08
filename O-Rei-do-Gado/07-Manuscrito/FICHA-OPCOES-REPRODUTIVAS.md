@@ -50,3 +50,22 @@ Na mesma base, **A tem 3 kg a mais de DEP ao sobreano e 2 kg a mais de DEP ao na
 Leve os dois resultados e a meta de reposição à avaliação profissional. Pergunte quais registros de desempenho, adaptação e cuidado sustentam a comparação para esse grupo. Sem alimento e cobertura confirmados, a opção de adiar continua de pé; uma DEP não supre o cuidado até a futura matriz estar apta. Nada foi reservado ou executado neste exercício.
 
 *Referências: [Embrapa, Avaliação de Touros Jovens, definição de DEP](https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/325622/1/Avaliacaodetourosjovens.pdf#page=20) e [Lopes et al. (2008), Métodos e Resultados](https://doi.org/10.1590/S1516-35982008000100007), que analisam características de peso e relatam mudanças de classificação entre ambientes em recortes de Nelore. Os números deste exercício não vieram das fontes. Sem recomendação de cruzamento, intervenção ou validação com leitores.*
+
+## Outra decisão | Dois 75% que não empatam
+
+Dois cadernos fictícios trazem o mesmo rótulo: “75% de desmama”.
+
+| Caderno | O que foi contado | Quando |
+| --- | --- | --- |
+| A | 9 desmamadas entre as crias das 12 matrizes expostas ao começo | Ciclo encerrado |
+| B | 6 desmamadas entre 8 nascidas vivas registradas; havia 12 matrizes expostas ao começo | Corte parcial; há registros pendentes |
+
+Compararia os dois para escolher uma estratégia no próximo ciclo? O que pediria à pessoa que mantém os registros antes de comparar? Antes de fechar B, entram dois registros adicionais de nascimentos já ocorridos e quatro registros de desmama. Conferidos os vínculos pelos identificadores, são quatro desmamas adicionais do mesmo grupo: duas crias que já estavam na lista de nascimentos e duas que entraram na complementação. Nenhuma duplicata. Quanto dá comparar, agora, as desmamas por matriz exposta nos dois grupos? Isso por si só decide qual estratégia adotar?
+
+### Resposta | Compare a mesma pergunta
+
+Não há empate demonstrado. O numerador conta o mesmo evento, mas os 12 de A são matrizes expostas e os 8 de B são nascimentos vivos já registrados; B também não chegou ao fechamento. Dividir as seis desmamas já registradas em B pelas 12 expostas mostra **o registro acumulado**, 50%, não a taxa ao fim nem seis fracassos. Peça a relação inicial de matrizes, os registros datados das crias, o vínculo entre as duas listas e a definição de encerramento. Até conferir, deixe a comparação final em aberto.
+
+Depois de fechar e conciliar os vínculos, B tem 10 ÷ 12 = **83,3%**, enquanto A tem 9 ÷ 12 = **75%** no mesmo indicador. A diferença é uma cria, cerca de 8,3 pontos percentuais. Antes de atribuí-la à estratégia, confira se grupos, categorias, ambientes e períodos são comparáveis. O caderno, sozinho, não explica a diferença.
+
+**Rastreio.** O [FAQ da Embrapa Gado de Corte, itens 1–3](https://cloud.cnpgc.embrapa.br/sac/2012/09/11/solicito-receber-informacoes-de-como-calcular-alguns-indices-zootecnicos-do-rebanho-de-corte-como-por-exemplo-taxa-de-prenhez-taxa-de-natalidade-taxa-de-desmame-e-taxa-de-desfrute-obrigado-tarcis/) usa desmamados sobre nascidos; a [Embrapa, Sistema PPS, Tabela 4, p. 27](https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1163659/1/2024-cpamt-lbl-criacao-bovino-corte-regime-ilpf-sistema-producao-pps-sp-1.pdf#page=27) usa o número de matrizes cobertas ou inseminadas. As categorias do exercício foram definidas no próprio enunciado. O [estudo de um sistema de cria em Terenos, MS, Tabelas 3–4](https://old.cnpgc.embrapa.br/publicacoes/bp/bp18/resultados.htm) mostra por que também vale pedir a composição dos grupos: a mesma publicação distingue recortes e categorias. Recortes consultados, não metas para outro rebanho. O exercício avalia registros; não oferece intervenção ou escolha reprodutiva individual.

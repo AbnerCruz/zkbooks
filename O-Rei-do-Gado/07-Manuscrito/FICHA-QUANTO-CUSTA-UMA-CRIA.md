@@ -47,3 +47,19 @@ Um caixa positivo no dia 7 não prova que a venda cobriu os custos da fase. No o
 **Para conferir a base:** [Cria, recria e terminação: bancada em três escalas](../03-Investigacao-Pecuaria/D007-D-FASES-E-ESCALA.md) e [Custos por unidade, atraso e escala incremental](../03-Investigacao-Pecuaria/D007-D-ECONOMIA-MERCADO-ESCALA.md). A separação entre compra da ferramenta e parcela de uso é retomada ali a partir do CUSTObov. Os números e a história desta folha são novos e fictícios; exercício de mesa, sem teste com leitores.
 
 Revisão focal dos cálculos e das hipóteses de prazo; não foi aplicada a leitores.
+
+## Outra decisão | O terreno próprio também tem uma alternativa
+
+As duas áreas já foram examinadas e, **para os fins deste caso fictício**, oferecem a mesma água, acesso, janela de uso e condições de cuidado. Uma área já é própria. Há uma proposta firme de um vizinho para usá-la pelo mesmo período, com pagamento líquido de 240 fichas no dia 6; aceitá-la exclui o uso pela família. A outra área só pode ser usada mediante um pagamento de 180 fichas no dia 7. No início do dia 6, o caixa é de 120 fichas. Fora os dois pagamentos descritos, não há outras entradas ou saídas até o fim do dia 7. Para a comparação econômica, as demais despesas, receitas e o estoque final são idênticos. Não use o preço antigo da terra nem suponha obter crédito.
+
+1. Compare usar a área própria com ceder o uso dela e pagar para usar a outra. Quanto vale a alternativa sacrificada ao ocupar a área própria? Quanto cada caminho acrescenta ao caixa até o fim do dia 7 se o vizinho pagar quando prometeu?
+2. Se, no segundo caminho, ele já tiver recebido o direito de uso mas o pagamento só cair no dia 10, qual compromisso ainda não cabe no dia 7? Que dado muda a conclusão de caixa sem, por si só, mudar o valor nominal das duas propostas?
+3. Antes de tratar uma área real como substituta, o que você verificaria além do valor? Anote um dado que mudaria a decisão e como conferi-lo.
+
+### Resposta | Leia depois de tentar
+
+Usar a própria deixa o caixa em 120 e sacrifica 240 de recebimento líquido disponível nesta hipótese. A outra área custa 180, e ceder a própria gera 240 se for liquidado. Com recebimento a tempo, o segundo caixa fecha em 180 (120 + 240 − 180), **60 a mais** que no primeiro. Compare os dois caminhos inteiros. Se usar a comparação incremental de 240 contra 180, não some outros 240 ao segundo caminho.
+
+Se o crédito vier só no dia 10, os 120 não cobrem as 180 fichas do dia 7: **faltam 60 na data**. Na hipótese de não pagar nada, o realizado fica em 120, com obrigação de 180 e recebível de 240 anotados separadamente. A proposta economicamente melhor nos valores nominais do caso pode não ser exequível no calendário. Verifique, por exemplo, se o acesso permanece utilizável após chuva e se a infraestrutura pode ser usada no mesmo período, com a mesma autorização. Se não for equivalente, os 60 não resolvem a comparação.
+
+**Por que tornar a escolha explícita?** O [CUSTObov da Embrapa, “Dados dos recursos”, pp. 14–15 impressas](https://old.cnpgc.embrapa.br/publicacoes/doc/DOC241.pdf#page=16) distingue o custo de oportunidade, mas adota uma convenção específica: não imputa juros à terra nua; considera juros sobre a formação ou recuperação das pastagens. Já no [estudo de três sistemas de cria, análise de sensibilidade, Tab. 4, pp. 1034–1035](https://www.scielo.br/j/abmvz/a/XW3ZFXBH5z7RThcPWntW5gd/?format=pdf#page=6), o investimento em terra foi sensível nos três casos modelados. São perguntas diferentes: controle do custo da operação e avaliação de um investimento. O exercício compara duas alternativas disponíveis, sem taxa imputada nem decisão de investimento real. Se a proposta de 240 não existe ou é incerta, não é um dado firme.

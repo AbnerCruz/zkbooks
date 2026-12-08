@@ -620,3 +620,7 @@ C27–C28 integrados do recrivo em `ca0aa90`. O crivo exigiu origem das entradas
 ### Auditoria D007 pós-entrega
 
 A narrativa de 28 capítulos não foi estendida. Atualizamos os doze domínios na [matriz](MATRIZ-D007-COBERTURA.md), corrigimos fontes e inserimos variantes nas fichas existentes. Três revisores conferiram os deltas, a aritmética, o papel dos órgãos, documentos, autorização/caixa, e os limites probatórios; sem validar o uso real de nada disso. A [fonte primária sobre entrada sem pasto](03-Investigacao-Pecuaria/D007-ENTRADA-SEM-PASTO-E-LIMITES-DO-ZERO.md) confirma uma rota por trabalho e rede anterior, não ingresso do zero absoluto. Artefatos da rodada anterior são preservados. Nenhum fechamento de gate nesta rodada.
+
+## 2026-12-07, Brasília — R3 aprofunda três decisões da consulta
+
+[Pesquisa, aplicação e validação de mesa](03-Investigacao-Pecuaria/D010-R3-TRES-DECISOES-COM-REGISTROS.md). Duas frentes Sol alto investigaram denominadores reprodutivos e conciliação documental no destino. Coordenação cotejou duas fontes sobre exploração e investimento em terra; terceiro Sol alto resolveu os três casos sem gabarito e revisou fontes. Três deltas em fichas existentes, nenhuma mudança em Lia e nenhuma exportação nova. Acervo sem total inflado, gates abertos. Próxima ação: verificar adaptação observada e cotejar continuidade de controle/patrimônio em estudo com cronologia, sem orientação individual.
