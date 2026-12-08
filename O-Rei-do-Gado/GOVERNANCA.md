@@ -26,3 +26,6 @@ A [diretriz D007](D007-ESCOPO-INTEGRAL.md) é vinculante e prevalece sobre qualq
 
 ## D008 — direção editorial
 A [D008](D008-ARCO-DE-FORMACAO.md) vincula a narrativa principal ao arco do zero ao patrimônio maduro. Preservar a minuta como fase inicial, demonstrar ação produtiva e continuidade causal, ampliar capítulos e manter D006/D007. G9–G11 não se encerram com a fase preparatória.
+
+## D009 — qualidade literária
+A [D009](D009-QUALIDADE-LITERARIA.md) é vinculante: revisão integral da voz, dos capítulos e das transições, crivo independente e preservação de evidências e continuidade. G10/G11 exigem comprovação de qualidade literária, não detecção de IA.
