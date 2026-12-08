@@ -1,4 +1,4 @@
-# Guia de consulta | Da primeira pergunta à continuidade
+# Consulta
 Não execute uma operação de risco para testar o que aprendeu. Não há aqui dieta, dose, calendário reprodutivo, previsão financeira, minuta, permissão de trânsito ou autorização para atuar. As fichas servem para entender o que precisa ser comprovado e quem pode avaliar.
 
 ## Encontre a ficha pela sua pergunta
@@ -11,11 +11,11 @@ Os exercícios são de papel. Escolha o problema que quer entender, não uma ord
 - **Quanto custa, o que foi vendido e o que entrou?** [Orçamento antes da primeira compra](FICHA-ORCAMENTO-PRIMEIRA-DECISAO.md), [quanto custa uma cria](FICHA-QUANTO-CUSTA-UMA-CRIA.md), [o animal mudou de lugar. Foi vendido?](FICHA-CADEIA-SEM-LUCRO-FANTASMA.md), [da oferta ao recebimento](FICHA-OFERTA-ATE-RECEBIMENTO.md), [pagamento em três papéis](FICHA-RECEBIMENTO-NAO-CONCILIADO.md).
 - **Como o trabalho continua?** [Recado para quem retoma](FICHA-UM-RECADO-QUE-OUTRO-CONSEGUE-USAR.md), [retomada sem resposta](FICHA-RETOMADA-SEM-RESPOSTA.md), [escala e continuidade](FICHA-ESCALA-E-CONTINUIDADE.md), [crescer ou manter](FICHA-CRESCER-OU-MANTER.md), [quem pode aprovar a segunda proposta](FICHA-QUEM-DECIDE-NA-SEGUNDA-VENDA.md).
 
-**Laboratórios:** [primeira oportunidade](LABORATORIO-ZERO.md), [uma janela de cuidado](LABORATORIO-PEQUENO-REBANHO.md), [um ciclo de pequeno rebanho](LABORATORIO-PEQUENO-REBANHO-CICLO.md) [caixa e cobertura numa operação madura](LABORATORIO-OPERACAO-MADURA.md) [a segunda volta do caderno](LABORATORIO-TRANSICAO-DE-ESCALA.md) e [a primeira linha que alguém usa](LABORATORIO-PRIMEIRA-RESPONSABILIDADE.md). São situações independentes, não etapas de uma mesma trajetória. Responda antes de consultar os gabaritos.
+**Laboratórios:** [primeira oportunidade](LABORATORIO-ZERO.md), [uma janela de cuidado](LABORATORIO-PEQUENO-REBANHO.md), [um ciclo de pequeno rebanho](LABORATORIO-PEQUENO-REBANHO-CICLO.md), [caixa e cobertura numa operação madura](LABORATORIO-OPERACAO-MADURA.md), [a segunda volta do caderno](LABORATORIO-TRANSICAO-DE-ESCALA.md) e [a primeira linha que alguém usa](LABORATORIO-PRIMEIRA-RESPONSABILIDADE.md). São situações independentes, não etapas de uma mesma trajetória. Responda antes de consultar os gabaritos.
 
 [A dobra do horário](ENSAIO-NARRATIVO-A-PRIMEIRA-RESPONSABILIDADE.md) é uma história curta à parte: Silvano procura uma primeira oportunidade sem indicação e termina com uma tarefa de prática, não com um rebanho.
 
-A história tem dez capítulos e cinco cenas intercaladas: 2A no mural, 4A no terreno, 6A nos registros do animal, 7A na decisão sobre reposição e 9A no caixa por datas. Em C10, o recado que fica na fazenda não é a folha que Lia leva.
+Volte à história quando quiser rever a situação que deu origem à pergunta. A cena do recado tem dois papéis: o que fica na fazenda e o que Lia leva. Na dúvida sobre água, procure as diferenças entre fonte, acesso e o uso que foi de fato observado. Na dúvida sobre dinheiro, veja juntos o valor e a data de recebimento.
 
 ## 1. Antes de ter um animal
 Para começar, não é preciso fingir que se tem algo. Numa folha, escreva uma vontade, uma condição que falta e um próximo passo que pode ser desfeito. Uma ementa pode provar que um tema é ensinado. Não prova que alguém sem experiência consegue se inscrever, comparecer ou sair apto. Uma visita autorizada pode provar o que você viu; não o que já consegue fazer sozinho. 
