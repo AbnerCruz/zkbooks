@@ -197,3 +197,7 @@ Os estados “não exportados” das R6/R7 são históricos e foram superados pe
 ### R9: separar consulta e seleção; não promover oferta a trabalho
 
 [Auditoria de sinais oferecidos ao leitor](02-Investigacao-Pedagogica/D010-R9-SELECAO-CONSULTA-E-RETENCAO.md): caderno 9 usa consulta explícita; 10 indica operações; 3 é candidato a seleção em outro domínio escrito; bancada biblioteca A/B valida a diferença de resposta sem testar aprendizagem. [Trajetórias e ponte institucional em SC](03-Investigacao-Pecuaria/D010-R9-FORMACAO-OFERTA-E-TRABALHO.md) registram um trabalho assumido e outro que não seguiu em uma mesma turma, sem fusão de biografias ou zero absoluto. 160 objetos catalogados. Não altera o volume R8, aprovação de gates ou estado de campo.
+
+### R10: ação ficcional e reversão documentada não são provas intercambiáveis
+
+[C8/C16/C24 confrontados com três recortes literários](01-Investigacao-Literaria/D010-R10-DECISOES-QUE-MUDAM-A-CENA.md): onde o valor, a recusa e a decisão já têm efeito em cena, não inserir nova explicação. [D8/D10: duas séries da mesma operação em cada estudo](03-Investigacao-Pecuaria/D010-R10-CAIXA-MARGEM-E-REBANHO.md): no caso brasileiro, margem, caixa acumulado e cabeça não são um mesmo indicador; no Colorado, há atos registrados e lotação em série, sem conciliação patrimonial. Nenhum caso observa todas essas colunas e uma trajetória desde o zero. Não muda a edição R8 ou a aprovação de portão.
