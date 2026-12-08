@@ -14,3 +14,5 @@
 - D009 — 2026-12-07 — Qualidade literária como critério permanente de aceite: revisão integral, contrastes funcionais, voz e causalidade, pesquisa comparativa brasileira, preservação do conhecimento e crivo independente. Ver D009-QUALIDADE-LITERARIA.md.
 
 - D010 — 2026-12-07 — Proprietário exige primeira edição em volume único hoje e fiscalização da coerência global. Corrigir arquitetura incremental mediante mapa narrativo integral, editor único, reescrita/integração e leitura linear; preservar trabalho no histórico e critérios científicos. Ver D010-EDICAO-UNITARIA.md.
+
+- D011 — 08/12/2026 — O proprietário relata falhas graves de orientação e identidade ao ler R8. Fundação da Editora ZK Books como etapa final independente. Devolver original para edição estrutural e textual completa com leitores de contexto fresco; preservar provas e pesquisa, não aprovar por auditoria técnica isolada. Ver D011-REVISAO-EDITORIAL-INDEPENDENTE.md.
