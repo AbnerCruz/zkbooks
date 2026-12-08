@@ -612,3 +612,7 @@ O arco de `e256981` passa a ser C23–C26. O crivo independente exigiu renovaç�
 ### Desfecho em cena, primeira candidata de ponta a ponta
 
 C27–C28 integrados do recrivo em `ca0aa90`. O crivo exigiu origem das entradas no rebanho em cena, limite operacional de Sueli, documentos de cada partida, permanência dos retidos e distinção caixa/resultado. A compra de terra não é paga imaginariamente pelas vendas; a empresa começa alterando os fretes e desenvolve trabalho, capacidade e alçada ao longo dos ciclos. Estrela e Tuca encerram arcos; o “Minhas” fica depois de Sueli ter decidido e a entrega ter acontecido. Pela primeira vez há desfecho no mesmo corpo narrativo. Falta leitura linear independente da candidata, fechamento de transições, conferência da consulta e exportação. Não é aceite G10–G11.
+
+## 2026-12-07 — entregue candidata integral D010
+
+[Registro da edição](08-Edicao/D010/README.md), fonte `7c3f8342b486fe842d981cb2e8a52da1b27f4cb4`. PDF A5 de 281 páginas e EPUB do mesmo corpo, enviados no chat. Leitura linear independente feita e deltas incorporados; paridade de 46 títulos, inspeção visual amostral e destinos internos aprovados. Auditoria integral de competências e confirmação final de edição seguem pendentes; nenhum G9–G11 marcado por prazo.
