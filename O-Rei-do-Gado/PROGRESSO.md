@@ -572,3 +572,7 @@ Minuta em PDF A5 (271 páginas, 45 unidades de leitura) e EPUB, produzida a part
 ## 2026-12-07 — ciclo 082, a primeira jovem desmamada fica com Lia
 
 [Capítulo 18, O caminho de baixo](07-Manuscrito/PARTE-V-PRIMEIRA-OPORTUNIDADE.md#18-o-caminho-de-baixo), produzido por Sol alto e incorporado de `d8894b1`. O crivo independente apontou que a terceira mensalidade ainda dependia do recebimento e que entregar pelo baixo seco não provava continuidade na chuva. Emenda conferida: trabalho de provisão usa de fato o alto e o corredor interno; 525 livres antes do crédito após compromissos, 670 de caixa depois de quitar M23, avaliação e antecipar M24, com 200 reservados. A história preserva escolha real entre venda e retenção, duas responsabilidades de cuidado e apenas dois bovinos próprios, sem nova compra ou terra. Emissão anterior é imutável; não há aceite de G9–G11.
+
+## 2026-12-07 — D009 vinculante confirmada
+
+Leitura integral da [D009 na main](https://github.com/AbnerCruz/zkbooks/blob/660b4782bbefdbdff43decf07c0dbaf3517b3297/O-Rei-do-Gado/D009-QUALIDADE-LITERARIA.md). [Cobertura editorial](01-Investigacao-Literaria/D009-COBERTURA-EDITORIAL.md) aberta para acompanhar C1–C18, capítulos futuros e leitura de conjunto. Crivos Sol alto paralelos; nenhum grupo tratado como concluído. C19 segue em redação separada. Amostra anterior e prova 4 preservadas; nenhum aceite integral G10–G11.
