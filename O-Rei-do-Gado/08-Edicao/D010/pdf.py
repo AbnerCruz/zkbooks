@@ -1,4 +1,5 @@
-import re
+import os,re
+from datetime import date
 from pathlib import Path
 from lxml import html
 from xml.sax.saxutils import escape, quoteattr
@@ -106,10 +107,16 @@ def cover(c,d):
     c.setFillColor(colors.HexColor('#f3f2e9'));c.rect(0,0,page_w,page_h,fill=1,stroke=0)
     c.setStrokeColor(ochre);c.setLineWidth(1);c.rect(10*mm,11*mm,page_w-20*mm,page_h-22*mm,stroke=1,fill=0)
     c.line(19*mm,150*mm,44*mm,150*mm)
+edition_stamp="CANDIDATA INTEGRAL EM REVISÃO<br/>7 de dezembro de 2026"
+if os.environ.get("BOOK_EDITION") == "D011":
+    edition_date=date.fromisoformat(os.environ["BOOK_DATE"])
+    month_pt=("janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro")
+    edition_stamp=f"D011 | PROVA EDITORIAL EM REVISÃO<br/>{edition_date.day} de {month_pt[edition_date.month-1]} de {edition_date.year}"
+
 flow=[Spacer(1,34*mm),Paragraph("FICÇÃO DE FORMAÇÃO",st('k','Lab',10,16,textColor=soft,leftIndent=4*mm)),Spacer(1,8*mm),
     Paragraph("O Rei<br/>do Gado",st('title','BookB',42,44,textColor=green,leftIndent=4*mm)),Spacer(1,8*mm),
     Paragraph("Do primeiro trabalho à terra e à empresa.<br/>Uma formação em ficção.",st('subtitle','Book',12.7,19,leftIndent=4*mm)),
-    Spacer(1,17*mm),Paragraph("CANDIDATA INTEGRAL EM REVISÃO<br/>7 de dezembro de 2026",st('stamp','Lab',8.5,14,textColor=soft,leftIndent=4*mm)),PageBreak()]
+    Spacer(1,17*mm),Paragraph(edition_stamp,st('stamp','Lab',8.5,14,textColor=soft,leftIndent=4*mm)),PageBreak()]
 h=Paragraph('Sumário',head[1]);h.key='sumario';h.title='Sumário';h.level=0;flow.append(h)
 ss=R.xpath('//body/h1|//body/h2')
 in_part=False

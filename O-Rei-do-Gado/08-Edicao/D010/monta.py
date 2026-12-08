@@ -2,6 +2,8 @@ from pathlib import Path
 import re,os,posixpath,json,unicodedata
 root=Path("src")
 sha=os.environ["BOOK_SHA"]
+edition=os.environ.get("BOOK_EDITION", "R8")
+assert edition in {"R8", "D011"}, edition
 base="https://github.com/AbnerCruz/zkbooks/blob/"+sha+"/"
 guide="APENDICE-GUIA-DE-CONSULTA.md"
 cases="APENDICE-CASOS-DOCUMENTADOS.md"
@@ -15,7 +17,7 @@ baseparts=["00-COMO-LER.md"]+[f"PARTE-{x}.md" for x in ('I','II','III','IV')]+["
 ent=list(dict.fromkeys(re.findall(r'\]\(((?:FICHA|LABORATORIO)-[A-Z0-9-]+\.md)\)',(root/guide).read_text())))
 assert len(ent)==33,ent
 main=set(baseparts+[guide,cases,exercise,answers,gloss,references])
-sections=baseparts+[guide,extras]+ent+[cases,exercise,short,answers,gloss,references]
+sections=baseparts+[guide,extras]+ent+([short] if edition=='D011' else [])+[cases,exercise]+([] if edition=='D011' else [short])+[answers,gloss,references]
 prefix="O-Rei-do-Gado/07-Manuscrito/"
 anchor={n:Path(n).stem.lower() for n in sections}
 def slug(s):
@@ -25,6 +27,7 @@ def slug(s):
 frag={}; manuscript=[]; toc=[]
 for n in sections:
     t=re.sub(r'<!--.*?-->','',(root/n).read_text(),flags=re.S).strip()
+    assert '<!--' not in t and '-->' not in t, n
     h0=0; heads={}; ml=[]
     for line in t.splitlines():
         m=re.match(r'^(#{1,6})\s+(.*)$',line)
