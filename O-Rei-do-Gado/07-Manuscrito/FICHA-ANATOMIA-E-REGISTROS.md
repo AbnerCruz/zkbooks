@@ -15,6 +15,14 @@ Você não precisa decorar nomes para começar. Use estes dois mapas para entend
 
 Os mapas são textuais e não estão em escala. Eles descrevem partes e funções, não autorizam olhar de perto, tocar ou manejar. Todos os exercícios abaixo podem ser feitos no papel.
 
+### Antes de comparar os registros: ciclo, estro e ovulação
+
+O **ciclo estral** é uma sequência de mudanças no organismo. Um folículo se desenvolve no ovário; o **estro**, ou cio, é a fase de receptividade; a **ovulação** é quando o ovário libera o ovócito (o que se costuma chamar de óvulo). Se a gestação não se estabelece, pode começar outro ciclo. São acontecimentos relacionados, mas não são quatro nomes para a mesma coisa.
+
+No caderno, alguém anotou um comportamento, o animal e a hora. A linha de ovulação ficou vazia. Copie o que a pessoa viu para a linha de **observação**; não marque que a ovulação ocorreu. Se a pessoa não observou naquele período, anote **não observado**, não **não aconteceu**. Prenhez é uma pergunta separada, não a conclusão de nenhuma dessas duas anotações. A interpretação de um caso individual cabe ao profissional habilitado.
+
+*Base: [Embrapa, capítulo “Fisiologia reprodutiva da fêmea bovina”, pp. 25–26, Ciclo estral](https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1140664/1/ultrassonografica-cap1.pdf#page=11), confrontado com a [seção “Ciclo estral”, Documento 48](https://old.cnpgc.embrapa.br/publicacoes/doc/doc48/03cicloestral.html). A distinção também aparece no desenho de [Burnett et al. (2018), resumo](https://pubmed.ncbi.nlm.nih.gov/30268619/), em que alertas de atividade não eram a medida usada para verificar ovulação. O estudo não valida um sinal para gado de corte nem determina um calendário para esta ficha.*
+
 ## Três diferenças que mudam a resposta
 
 1. **Anatomia não é observação.** Saber onde fica o jarrete não quer dizer que você conseguiu vê-lo, e ver um passo diferente não permite saber qual estrutura explica a mudança.

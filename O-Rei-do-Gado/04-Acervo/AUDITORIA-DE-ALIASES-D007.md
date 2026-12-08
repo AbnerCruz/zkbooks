@@ -21,3 +21,7 @@ Auditoria focal de outro pesquisador, baseada em `93f14cc3b438af88607c670c81399b
 | Relógios de cria, RC01–03 | Embrapa/SciELO/DOI de Cavalcante são o mesmo artigo. PDF Embrapa/RBZ/SciELO/DOI de Forster são um artigo e duas comparações na mesma amostra; não somar uma identidade por raça ou época. BP18 em PDF/ISBN/Infoteca é um boletim (2005), não uma linha por ano. |
 
 Para promover uma ficha futuramente, registrar chave, edição, acesso legal, localizador, relação com fontes já fichadas e crivo. Distinguir uma unidade bibliográfica nova de evidência independente e da profundidade de leitura.
+
+## R6 — reconciliação dos lotes pós-entrega
+
+Entraram nove identidades no [índice](INDICE-CANONICO-D007.md#ingressos-r6). Aplicados DOI para Góis, Jardim e Langbecker et al.; handle/bitstream da mesma monografia para Quadros; artigo 155/PDF da mesma edição para Desconsi e Pacífico; números de ato ou documento e URLs institucionais para o restante. Não somados: Manual BPA 3ª ed. = R011; GTA v4.2 = R015; CUSTObov = R018; casos de cria = R016; BP13 = R052; BP18 = RC03. A IN MAPA 9/2021 não é o manual, mas não é evidência independente dele sobre a mesma regra. Reclassificação ou relação de amostra entre publicações filhas exige outra consulta. Sem saturação declarada.

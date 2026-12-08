@@ -632,3 +632,7 @@ A narrativa de 28 capítulos não foi estendida. Atualizamos os doze domínios n
 ## 2026-12-07, Brasília — R5 fecha a falha de tabela no leitor testado
 
 [Prova de publicação](08-Edicao/D010/README.md#r5--edição-revisada-para-leitura-estreita). Conversão EPUB de 29 quadros regulares para 124 registros com rótulo. Integridade diferencial de 426 células e oito tabelas preservadas. A falha visual não se reproduz no Foliate JS em 390 px ao avançar; conferidas outras três configurações, incluindo 320 px ampliados. O volume revisto tem PDF A5 de 304 páginas e EPUB equivalente do mesmo manuscrito. Nenhum capítulo reescrito. Preparação/revisão formal G9–G11, transferência com leitores e compatibilidade com celular/aplicativo físico continuam distintas, sem aprovação implícita.
+
+## 2026-12-07, Brasília — R6, parecer de escopo e quatro reparos verificados
+
+[Parecer de D1–D12 e portões](08-Validacao/R6-PARECER-FOCAL-DA-CANDIDATA.md), amostra da edição R5. Atualizados README e matriz (versões R1, R5 e deltas ainda não exportados). A revisão encontrou lacunas ensináveis e reparou ciclo/observação, registro de prevenção por lote, custo médio com perda e prazo de uso/cuidado da área. Conferidas as versões sem gabarito e ajustadas as três ambiguidades detectadas. O [índice](04-Acervo/INDICE-CANONICO-D007.md#ingressos-r6) incorpora nove identidades distintas de R2–R4 (149 total no recorte). Nenhum gate foi fechado. Próximo passo: revisar casos de aptidão e uso sazonal de terra e de passagem duradoura da decisão, confrontando provas e fontes, sem inflar o livro.

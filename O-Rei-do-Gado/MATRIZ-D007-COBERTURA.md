@@ -147,7 +147,9 @@ As linhas iniciais abaixo registram as lacunas na abertura de D007. Os avanços 
 - [O que foi observado na formação rural](02-Investigacao-Pedagogica/D007-FORMACAO-RURAL-O-QUE-FOI-OBSERVADO.md), domínios 1 e 12: compara plano/atuação observada com projeto/relato posterior. Não atribui aos estudos a capacidade de certificar um leitor ou uma tarefa de pecuária. Complementa, não valida, o ensaio de Silvano.
 - [A segunda volta do caderno](07-Manuscrito/LABORATORIO-TRANSICAO-DE-ESCALA.md), domínios 3, 8 e 10: fechamento de estoques, caixa e recebíveis abre o próximo ciclo. Testa data de compromisso, capacidade e alçada, incluindo perda de acesso entre os já cuidados. Verificação cega Sol, sem sugerir tamanho de rebanho nem comprovar escala real.
 
-## Cobertura da candidata integral D010
+## Cobertura histórica da primeira candidata D010 (R1)
+
+A tabela seguinte descreve **o recorte R1 em 7c3f834**. As pendências de variantes em D2–D5 foram tratadas nas rodadas listadas depois da tabela. Para o que já está na edição R5 e o delta ainda não exportado, veja o [parecer focal R6](08-Validacao/R6-PARECER-FOCAL-DA-CANDIDATA.md).
 
 [Volume-fonte `7c3f834`](https://github.com/AbnerCruz/zkbooks/tree/7c3f8342b486fe842d981cb2e8a52da1b27f4cb4/O-Rei-do-Gado/07-Manuscrito), [registro da edição](08-Edicao/D010/README.md). C = capítulo. A coluna de leitura é ficção pedagógica; demonstrações de mesa permanecem inventadas; o que foi observado em pesquisa de campo diz respeito apenas ao caso da fonte. Auditorias Sol alto: domínios 1–6 confrontados no PDF e no EPUB, 7–12 nos destinos do Git; o segundo leitor participou de C23–26, essa parte da cobertura é autoverificação. Crivo independente da narrativa em conjunto foi distinto. Não fechar gates pela tabela.
 
@@ -179,3 +181,7 @@ Os 12 domínios receberam nova conferência e correções focais de consulta, se
 ### R4: comparação pareada, continuidade e leitura da candidata
 
 [Dois crivos de competência e seus estudos](03-Investigacao-Pecuaria/D010-R4-O-QUE-UM-REGISTRO-ACOMPANHA.md). D4: totais antes/depois não equivalem a pares de mesmos animais. D10/D12: casos reais separam rotina, decisão e patrimônio, sem mesma trajetória integral comprovada; ficha prova a distinção em mesa. Três frentes Sol alto, incluindo revisor independente. EPUB R2 [aberto em leitor Foliate JS](08-Edicao/D010/README.md#r4--leitura-real-da-candidata-r2-e-um-defeito-em-tela-estreita): sumário e link testados em duas larguras; tabela de seis colunas truncada no leitor a 390 px. Ainda não é validação com leitores ou em aparelho físico. Nenhum aceite de gate.
+
+### R6: parecer da versão entregue e deltas de consulta
+
+[Parecer focal R6, lado a lado por competência](08-Validacao/R6-PARECER-FOCAL-DA-CANDIDATA.md). Leitura de destinos dos 12 domínios no texto da R5, sem reapresentar autoverificação ou revalidação como crivo cego novo. Quatro ajustes de consulta foram incorporados no Git: ciclo/observação (D6), registro preventivo por lote (D7), perdas/capital e base de custo (D8), direito de uso que vence/decisão/guarda (D10). Revisão de mesa dos quatro casos e premissas corrigidas. **Ainda não estão no PDF e EPUB R5.** Acervo conciliado em 149 identidades, sem saturação. Próximo: tornar rastreáveis alternativas de acesso/estrutura e continuidade duradoura (D3/D10), antes de avançar o portão.
