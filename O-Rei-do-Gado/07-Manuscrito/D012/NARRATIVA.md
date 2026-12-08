@@ -150,15 +150,21 @@ Lia viu os rótulos voltados para a parede. A fileira antiga, que devia sair pri
 
 Na faixa junto à porta, um saco parecia seco pela frente. Quando se agachou para recolher um papelão, Lia viu a costura escurecida por baixo e chamou Adélia, sem arrastá-lo para o lado seco. Adélia separou os volumes atingidos para avaliar depois. Já ia pedir pelo telefone uma carga de reposição, com tudo o que gastaria até a entrega seguinte. Lia apontou para a prateleira que acabara de refazer. Dali dava para ler cada rótulo e tirar o saco da frente sem desmontar a pilha. As duas contaram só o que Adélia tinha liberado. O motorista saiu para comprar a diferença. Quando uma pessoa da equipe passou para buscar o primeiro saco, Lia se afastou da porta. Gostou de vê-lo sair sem que precisassem chamar seu nome.
 
-Uma semana depois, Adélia chamou Lia para uma diária. Precisava levar quatro fardos ao portão da baixada, onde Ivo receberia até as dez e meia. Queria aproveitar e mandar dois para o alto. Lia já ia aceitar os seis. Na fábrica, se alguém apontava uma caixa esperando, as mãos dela já procuravam a fita. Dessa vez perguntou de que fardos precisavam naquele sábado. Os dois do alto só fariam falta no domingo. Combinaram a baixada primeiro, das oito e meia até o meio-dia, setenta e dois no fim. Se Ivo não estivesse no portão, nada seria deixado na passagem. Lia tinha doze para as passagens, de uma sobra da condução da fábrica.
+Uma semana depois, Adélia ofereceu setenta e dois por uma manhã de entrega. Quatro fardos precisavam chegar a Ivo, na baixada, antes que ele fosse embora às dez e meia. Havia ainda dois que Adélia queria adiantar para o alto, para se poupar de ir no domingo. Lia conferiu que tinha doze para ir e voltar. Aceitou a manhã.
 
-Naquela manhã, desceu a pé antes de buscar o carrinho. Achou que dava para ir, voltar e fazer tudo em vinte minutos. Na primeira viagem, o carrinho carregado não podia cortar onde ela tinha cortado a pé. No portão as duas esperaram Ivo afastar um balde da passagem. Depois empurraram de volta, morro acima. Saíram às oito e quarenta e cinco. Tornaram a chegar ao depósito às nove e vinte e cinco.
+Na descida, as duas esperaram Ivo afastar um balde diante do portão. Ele recebeu dois fardos. Na volta, morro acima, Lia entendeu o que tinha esquecido ao medir o caminho de mãos vazias: nem sem carga o carrinho subia como ela. Chegaram ao depósito às nove e vinte e cinco. Tinham levado quarenta minutos, não vinte. Adélia já estendia a mão para um dos volumes do alto.
 
-— Dá pra ganhar tempo na próxima — disse Adélia.
+— Se a gente fizer esses agora, o Ivo vai embora antes da outra volta.
 
-Lia olhou os quatro fardos que ainda estavam ali. Se fossem primeiro ao alto, teriam de confiar nesse tempo ainda não ganho para chegar a Ivo com o que ele realmente precisava. Puxou para a frente os dois da baixada. Adélia ficou um instante com a mão no pacote do alto. Queria mesmo livrar o domingo. Depois ligou para Ivo, que confirmou que podia receber os dois restantes na manhã seguinte, quando já passaria pelo alto. Ela mesma os levaria.
+Adélia ficou com a mão parada sobre o fardo. Ligou para ele. Ivo podia receber os dois do alto no domingo, quando já passaria por lá. Adélia combinou que levaria.
 
-Às dez e quinze, o carrinho voltou vazio. Lia tinha visto Ivo receber os quatro. Os outros dois continuavam no depósito. Adélia contou as notas e Lia demorou um pouco para fechar a mão: os dedos ainda tinham o jeito da manopla.
+— Lá se foi meu domingo inteiro.
+
+— Inteiro?
+
+Adélia olhou o relógio. Depois riu.
+
+Lia viu os outros dois da baixada passarem da mão de Adélia para a de Ivo antes das dez e meia. Quando recebeu as notas, os dedos demoraram a se fechar. Ainda tinham o jeito da manopla.
 
 Na cozinha de casa ela separou, dos setenta e dois, os doze que tinham ido de passagem. Deixou vinte dos sessenta que sobraram com o dinheiro das contas. Os quarenta restantes foram para um envelope novo. Usou a ponta da caneta para escrever seu nome nele. Abaixo deixou um espaço. Ainda não tinha nome para a vaca.
 
