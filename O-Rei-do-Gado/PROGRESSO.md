@@ -608,3 +608,7 @@ C21–C22 editados de `872adad`, leitura independente Sol alto. Depois de uma te
 ### Terra incorporada à narrativa
 
 O arco de `e256981` passa a ser C23–C26. O crivo independente exigiu renovação das duas vagas na mudança de categoria e origem de cada venda. A versão integrada nomeia as quatro saídas com datas distintas, conserva as quatro fêmeas e explicita a cobertura remunerada compartilhada. Compra de parcela efetivamente registrada e usada; 6.200 no caixa (5.000 protegidos), sem dívida financeira. As vendas não financiaram sozinhas a compra. A transição final para a empresa não deve duplicar a primeira entrega nem transformar reserva em verba de compra.
+
+### Desfecho em cena, primeira candidata de ponta a ponta
+
+C27–C28 integrados do recrivo em `ca0aa90`. O crivo exigiu origem das entradas no rebanho em cena, limite operacional de Sueli, documentos de cada partida, permanência dos retidos e distinção caixa/resultado. A compra de terra não é paga imaginariamente pelas vendas; a empresa começa alterando os fretes e desenvolve trabalho, capacidade e alçada ao longo dos ciclos. Estrela e Tuca encerram arcos; o “Minhas” fica depois de Sueli ter decidido e a entrega ter acontecido. Pela primeira vez há desfecho no mesmo corpo narrativo. Falta leitura linear independente da candidata, fechamento de transições, conferência da consulta e exportação. Não é aceite G10–G11.
