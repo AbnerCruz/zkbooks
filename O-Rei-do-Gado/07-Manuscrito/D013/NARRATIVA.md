@@ -14,7 +14,9 @@ Lia riu. À noite, quando o ônibus contornava a baixada, ela gostava de contar 
 
 — Então, sábado? — perguntou a encarregada.
 
-Havia cinco dias que Lia carregava o aviso de uma visita a uma criação. Tinha arrancado uma das tiras com o telefone do mural da associação de moradores, na rua da padaria. Ligara para Cida no intervalo, do lado de fora da fábrica. A próxima visita era naquele sábado de manhã. Lia não podia entrar em outro horário: só podia observar os animais de fora do curral, com a equipe presente. Quando Cida perguntou se ela queria ir para aprender ou para comprar, Lia respondeu que nem sabia se dava para responder de uma vez.
+Cinco dias antes, Lia tinha ido à associação de moradores perguntar se dava para visitar alguma criação. Começou pela da baixada, a única que sabia apontar. O homem do balcão não sabia de quem era o gado dali. Mostrou no mural duas manhãs de visita a uma fazenda da região. Cida, que recolhia recados na associação e cuidava dos registros do gado na fazenda de Raul, tinha combinado os horários com ele. Já tinham aparecido vizinhos no portão bem na hora de passar os animais. Dois sábados de turma pequena davam menos trabalho do que abrir de improviso.
+
+Lia arrancou a tira com o telefone e ligou no intervalo, do lado de fora da fábrica. O primeiro horário tinha enchido. Cida só ligou de volta na noite anterior: cabia mais uma pessoa no sábado, do lado de fora do curral. Quando perguntou se Lia queria ir para aprender ou para comprar, Lia respondeu que nem sabia se dava para responder de uma vez.
 
 — Nesse eu não venho — disse à encarregada.
 
@@ -80,7 +82,7 @@ Na volta, Cida deixou Lia sair primeiro e foi fechar o portão de entrada. Do la
 
 — Quando está carregando um balde, fala menos ainda.
 
-Lia riu. O celular vibrou. Era Bete mandando uma foto de três caixas fechadas tortas, com a legenda *sem você ninguém morreu*. Lia guardou o telefone e teve vontade de sair correndo pela rua, mostrar a alguém o tamanho da vaca com os braços. Em vez disso, abriu a passada até a associação. Tinha visto um anúncio ali na véspera e lembrava só das duas palavras em letra grande: *área disponível*. Queria ler o resto antes de o papel sumir.
+Lia riu. O celular vibrou. Era Bete mandando uma foto de três caixas fechadas tortas, com a legenda *sem você ninguém morreu*. Lia guardou o telefone e teve vontade de sair correndo pela rua, mostrar a alguém o tamanho da vaca com os braços. Em vez disso, abriu a passada até a associação. Na véspera, tinha reparado num papel com *área disponível* em letra grande. Nem parara para ver se falava de gado. Agora queria descobrir quem tinha posto o papel ali.
 
 ## 3. A chave verde
 
@@ -116,13 +118,13 @@ Ela quis pegar. Quis andar até o galpão com a chave fazendo volume no bolso e 
 
 O homem guardou a chave num bolso e, no outro, a nota da peça. Saiu apertando a caixa de papelão contra o peito. Lia ficou até a balconista recolher o café que ele tinha deixado pela metade.
 
-No dia seguinte, Cida telefonou para avisar que as visitas à fazenda entrariam em pausa. Havia trabalho acumulado, e ela e Raul precisavam de todos os sábados seguintes. Lia estava no ônibus de volta, com o cabelo ainda amarrado. Quase disse que podia esperar. Em lugar disso, contou a história da chave e perguntou se Cida conhecia alguém que lhe ensinasse algum serviço que tivesse mesmo de ser feito.
+No dia seguinte, Cida telefonou para avisar que as visitas à fazenda entrariam em pausa. Ela e Raul precisavam dos sábados para pôr o trabalho em dia. Lia estava no ônibus, com o cabelo ainda amarrado. Contou da chave. Antes de desligar, perguntou se podia deixar no balcão um recado oferecendo ajuda para separar entregas. Era o que sabia fazer na fábrica. Se a pessoa topasse mostrar como funcionava numa criação, Lia podia tentar numa manhã.
 
-— Conheço a Adélia. Ela recebe alimento e distribui pras criações que cuida. Perguntou outro dia se eu sabia de alguém com jeito pra arrumar o que chega e separar o que sai.
+— Pergunta à Adélia antes de pôr no mural. Conheço ela das entregas da associação. Ontem veio atrás de alguém pra receber uma carga na segunda.
 
 — Com o gado?
 
-— No depósito. Sábado de manhã ela vai estar na associação. Apareço lá e apresento vocês, se você vier. O resto você vê com ela.
+— No depósito. Ela vem buscar duas mudas no sábado. Se você passar lá, eu apresento vocês. O resto você vê com ela.
 
 O ônibus entrou na curva da baixada. O campo estava vazio àquela hora, ou escuro demais para que Lia visse os animais. Adiante, onde antes aparecia a primeira luz, alguém tinha trocado a lâmpada por uma mais forte. Apareceu uma passagem na cerca que Lia nunca tinha visto.
 
@@ -150,7 +152,7 @@ Lia viu os rótulos voltados para a parede. A fileira antiga, que devia sair pri
 
 Na faixa junto à porta, um saco parecia seco pela frente. Quando se agachou para recolher um papelão, Lia viu a costura escurecida por baixo e chamou Adélia, sem arrastá-lo para o lado seco. Adélia separou os volumes atingidos para avaliar depois. Já ia pedir pelo telefone uma carga de reposição, com tudo o que gastaria até a entrega seguinte. Lia apontou para a prateleira que acabara de refazer. Dali dava para ler cada rótulo e tirar o saco da frente sem desmontar a pilha. As duas contaram só o que Adélia tinha liberado. O motorista saiu para comprar a diferença. Quando uma pessoa da equipe passou para buscar o primeiro saco, Lia se afastou da porta. Gostou de vê-lo sair sem que precisassem chamar seu nome.
 
-Uma semana depois, Adélia ofereceu setenta e dois por uma manhã de entrega. Quatro fardos precisavam chegar a Ivo, na baixada, antes que ele fosse embora às dez e meia. Havia ainda dois que Adélia queria adiantar para o alto, para se poupar de ir no domingo. Lia conferiu que tinha doze para ir e voltar. Aceitou a manhã.
+Uma semana depois, Lia voltou à associação para saber se o que tinham separado tinha dado até a outra entrega. Adélia disse que o pessoal já tirava o que precisava sem chamá-la. Na segunda, precisara de alguém para receber o carro sozinho. Agora tinha uma entrega em que as duas podiam ir juntas. Ofereceu setenta e dois pela manhã. Quatro fardos precisavam chegar a Ivo, na baixada, antes que ele fosse embora às dez e meia. Havia ainda dois que Adélia queria adiantar para o alto, para se poupar de ir no domingo. Lia conferiu que tinha doze para ir e voltar. Aceitou a manhã.
 
 Na descida, as duas esperaram Ivo afastar um balde diante do portão. Ele recebeu dois fardos. Na volta, morro acima, Lia entendeu o que tinha esquecido ao medir o caminho de mãos vazias: nem sem carga o carrinho subia como ela. Chegaram ao depósito às nove e vinte e cinco. Tinham levado quarenta minutos, não vinte. Adélia já estendia a mão para um dos volumes do alto.
 
@@ -170,7 +172,9 @@ Na cozinha de casa ela separou, dos setenta e dois, os doze que tinham ido de pa
 
 ## 5. A água entre as cercas
 
-Na quarta-feira, quando Lia voltou à propriedade de Adélia, já não levava fardos. Queria saber onde ficaria uma vaca enquanto ela estivesse na fábrica. Adélia mostrou o caminho da baixada pelo lado de fora. Mais adiante, havia outro terreno, de outro dono, que alguém oferecia por menos. O preço era pelo chão. Quem pusesse um animal lá teria de descobrir de onde vinha a água, como entrava o alimento e quem chegava nos dias em que a estrada não ajudasse.
+Na segunda, Lia procurou Adélia de novo. No sábado, enquanto levava os fardos, tinha ficado olhando a baixada. Queria saber quem chegava até lá nos dias em que ela estivesse na fábrica. Adélia ia conferir o portão na quarta, às nove. Ainda dava para Lia pegar o ônibus de volta antes do turno.
+
+Às nove de quarta, Lia esperava no portão onde tinham deixado os fardos. A baixada fazia parte da criação de Adélia e não estava para alugar. Ivo tinha lhe passado o número de um vizinho, mais adiante pela estrada. Lia telefonara. O homem aceitava ganhar alguma coisa com o terreno vazio. Cedia só o chão. Disse de onde dava para vê-lo, sem passar pela porteira. Agora Lia enxergava o pedaço de capim. A água, a chegada do alimento e quem viria cuidar de um bicho nos dias ruins ainda não estavam naquela conversa.
 
 — Por aqui a pé eu chego — disse Lia.
 
@@ -194,7 +198,7 @@ Na segunda, em vez de esperar a encarregada chegar perguntando, Lia foi procurar
 
 Foi no pagamento da sexta que os cem entraram. Dez tinham ficado na comida e na volta daquele dia. Os noventa foram para o envelope. Em seis meses houve oito extras pagos. Quando a geladeira deixou de esfriar, Lia tentou salvar a comida na casa de Bete. Chegou com uma panela sem tampa e ouviu Bete reclamar que o pote de sorvete, pelo menos, podia ter sorvete. Riram as duas. Lia completou o conserto com cento e vinte que tirou do projeto. No fim dos seis meses, havia seiscentos e quarenta. Dava vontade de contar como se o conserto não tivesse acontecido. Mas na cozinha já dava para ouvir a geladeira voltar a trabalhar.
 
-No segundo semestre a divisão de cima foi ocupada. Uma entrega que Adélia havia oferecido a Lia também caiu: avisou antes do ônibus, então não houve diária nem passagem. Nesse meio-tempo, dez turnos extras, descontado o que custaram, acrescentaram novecentos. Ao fim de um ano, juntara mil quinhentos e quarenta. Uma vizinha mostrou a Lia uma fêmea nova que dava para reservar. Tinha uma mancha clara no meio da testa. Foi a primeira vez que Lia teve diante de si um animal prestes a ter outro destino e dinheiro suficiente para fazer um gesto antes que isso acontecesse. Não para comprar, ainda; para dizer que não comprassem.
+No segundo semestre a divisão de cima foi ocupada. Uma entrega que Adélia havia oferecido a Lia também caiu: avisou antes do ônibus, então não houve diária nem passagem. Nesse meio-tempo, dez turnos extras, descontado o que custaram, acrescentaram novecentos. Ao fim de um ano, juntara mil quinhentos e quarenta. Lia tinha perguntado a duas vizinhas se conheciam alguém que pudesse vender quando ela tivesse onde pôr um animal. Uma delas, que vinha do mercado com Lia às sextas, mostrou uma fêmea nova. Podia segurar o animal se Lia dissesse até que dia. Tinha uma mancha clara no meio da testa. Foi a primeira vez que Lia teve diante de si um animal prestes a ter outro destino e dinheiro suficiente para fazer um gesto antes que isso acontecesse. Não para comprar, ainda; para dizer que não comprassem.
 
 Na tarde em que a vizinha esperava a resposta, Lia chegou de uniforme, com o dinheiro da condução na mão. No portão, já havia um homem falando da viagem. Ela abriu a conversa com Adélia. Tinha começado a escrever que se a vaga não abrisse naquele mês poderia esperar até o seguinte. Logo abaixo estava o aviso de uma diária que caíra antes mesmo de ela pegar o ônibus. A vaga no alto continuava ocupada. Nem o turno seguinte, que ajudaria a pagar a reserva e a entrada, estava acertado.
 
@@ -206,7 +210,7 @@ A mulher olhou o carro.
 
 Lia guardou o telefone. Viu o homem segurar a porta para a vizinha passar com o papel e deu um passo para trás, antes de perceber que ela própria não precisava fazer parte da viagem. O carro saiu devagar. Antes que virasse a esquina, Lia já estava com saudade de uma vaca que nunca fora sua.
 
-Nos oito meses seguintes, Lia guardou noventa de cada um de dezoito turnos extras pagos: mil seiscentos e vinte. Fez outras quatro entregas para Adélia, daquelas com hora certa para terminar. Cada uma deixou sessenta depois dos doze da condução. Numa delas conheceu Gilda, que tinha uma vaca chamada Estrela e queria diminuir um dos grupos antes da época mais apertada daquele pasto. Lia chegou a ver Estrela de longe. A última diária acabou numa chuva fina. Adélia fechou a porta do depósito e contou que o cliente da divisão menor tinha retirado o animal. Agora podiam voltar a conversar.
+Nos oito meses seguintes, Lia guardou noventa de cada um de dezoito turnos extras pagos: mil seiscentos e vinte. Fez outras quatro entregas para Adélia, daquelas com hora certa para terminar. Cada uma deixou sessenta depois dos doze da condução. Numa delas Gilda pediu que abrissem a carga. No mês seguinte ia precisar de menos; queria diminuir um dos grupos antes da época mais ruim do pasto. Lia perguntou se as vacas já tinham comprador. Uma não tinha. Gilda mostrou de longe a de número trinta e oito, Estrela. Lia deixou o telefone, mas não pediu que a guardasse. A última diária acabou numa chuva fina. Quando Adélia fechava o depósito, Lia tornou a perguntar pela divisão menor. O cliente tinha retirado o animal. Agora podiam voltar a conversar.
 
 No vigésimo mês Lia juntou o que já tinha com o dinheiro que de fato entrara. Havia três mil e quatrocentos. Na manhã da visita a Gilda, passou antes pelo alto. A baixada estava ruim outra vez. Viu Ivo chegar no horário dele. Adélia mostrou onde estava a comida para a primeira janela, quando vinha a reposição e quem estaria lá se a entrega falhasse. A avaliação da estrutura permitia uma vaga, para um animal compatível. Cento e quarenta por mês, a partir da chegada; atendimento fora da rotina e mudança de lugar ficariam de fora. Ainda não comprara nada.
 
@@ -216,13 +220,13 @@ Lia desceu pelo caminho alto e pegou o ônibus até a casa de Gilda. Ao entrar n
 
 ## 6. O pão com manteiga
 
-Lia gostava da ponta do pão. Era a única parte em que a manteiga não corria até o fundo do prato. Na cozinha de Gilda, pegou a ponta sem perguntar, como faria em casa. Conhecia a porta de ir buscar encomenda. Naquela manhã, em vez de levar alguma coisa de Gilda para outra pessoa, estava ali por causa de Estrela. Tinha levado vinte meses para juntar o dinheiro.
+Lia gostava da ponta do pão. Era a única parte em que a manteiga não corria até o fundo do prato. Na cozinha de Gilda, pegou a ponta sem perguntar, como faria em casa. Já tinha passado por aquela cozinha numa das entregas de Adélia. Dessa vez viera por causa de Estrela. Tinha levado vinte meses para juntar o dinheiro.
 
 Pela janela, Gilda mostrou Estrela. A vaca tinha uma mancha escura em torno do olho esquerdo. Do outro lado da cerca, esperava que uma companheira acabasse de beber. Quando a outra saiu, Estrela não tomou logo o lugar. Levantou o focinho e deixou passar um cachorro que vinha rente ao arame.
 
 — Essa aí não me dá trabalho — disse Gilda. — O que me dá trabalho é manter todas.
 
-Ela vinha diminuindo o grupo antes que o pasto piorasse. Já tinha vendido duas. De Estrela, guardava o registro de um parto e sabia dizer o que fora da cria. Gestante agora, não sabia. Não ia vender como se estivesse. A veterinária que a examinara uns dias antes tinha conferido o número, trinta e oito, e avaliado se podia ir para o alto, na propriedade de Adélia. Não tinha ido descobrir se havia outra vida ali dentro.
+Ela vinha diminuindo o grupo antes que o pasto piorasse. Já tinha vendido duas. Gilda oferecera outra fêmea a Lia, por menos. Da outra, não tinha o mesmo histórico. Na ficha de Estrela, a de número trinta e oito, havia um parto anotado. A cria tinha ficado com Gilda até a desmama. Lia voltara com Adélia uns dias antes, para acompanhar a visita da veterinária. A profissional conferiu o número e avaliou se Estrela podia ir para o alto, na propriedade de Adélia. Não tinha ido descobrir se havia outra vida ali dentro. Gilda não sabia se a vaca estava prenhe. Não ia vender como se soubesse.
 
 Gilda podia deixar a vaca até a manhã seguinte. Depois precisaria usar o curral com o resto do grupo. Lia já tinha visto o carro de um comprador levar a fêmea mais nova que ela quisera reservar. Naquela vez não tinha lugar onde a pôr. Agora tinha dinheiro, pessoa para o transporte e um lugar no alto. Faltava responder a uma pergunta que Adélia fizera na véspera e Lia fingira não ouvir: *se acontecer alguma coisa enquanto você estiver trabalhando, o que eu posso decidir sem você?*
 
@@ -740,7 +744,7 @@ O motorista voltou para a cabine com a via dos três. Sueli ficou na passagem at
 
 — Amanhã cedo eu já venho por aqui — disse Rita. — À tarde eu não consigo.
 
-Foram juntas até a divisão onde os dois podiam ficar, com água e espaço no grupo que Rita já acompanhava. A volta da tarde ficou com Sueli, a da manhã com Rita. A transportadora pediu trezentos e cinquenta para a quinta. Lia tinha deixado Sueli acertar até quatrocentos. Sueli só tornou a falar com Luciana depois que os três chegaram, quando pôde riscar, na sua cópia, os mesmos números da confirmação.
+Foram juntas até a divisão onde os dois podiam ficar, com água e espaço no grupo que Rita já acompanhava. Até quinta, Rita faria as manhãs e Sueli assumiria as tardes. Sueli fotografou a folha com as duas anotações soltas e mandou à técnica que guardava os registros do grupo antigo. Perguntou se ela ainda tinha a folha do dia da mudança. A transportadora pediu trezentos e cinquenta para a quinta. Lia tinha deixado Sueli acertar até quatrocentos. Sueli só tornou a falar com Luciana depois que os três chegaram, quando pôde riscar, na sua cópia, os mesmos números da confirmação.
 
 Na rua da ótica, Cida descobriu que o risco que atravessava a lente nova não era defeito. Lia puxou um fio de cabelo. Foram comer bolo. Cida desmanchou com o garfo a parte mais escura da fatia e empurrou o prato para Lia.
 
@@ -758,7 +762,7 @@ Sueli dobrou a folha, sem esconder a linha que faltava.
 
 ## 18. Antes de fechar
 
-Na quinta, a técnica que mantinha os registros do grupo antigo encontrou uma anotação arquivada que ligava a marca 97 à ficha de um dos jovens. Não encontrou o mesmo para o outro. Sueli avisou a Luciana que sairia um só. A documentação do segundo trânsito registrava a origem, o destino e a saída de um só animal. Na relação, Sueli marcou o 97. O 97 foi no segundo carro. Sueli pagou os trezentos e cinquenta à transportadora e guardou o recibo. O quinto continuou com o grupo. Rita e Sueli combinaram as voltas também depois da quinta; o fim da venda não era o fim do trabalho com ele.
+Na quinta, a técnica encontrou, entre os registros do grupo antigo, uma anotação que ligava a marca 97 à ficha de um dos jovens. Não encontrou o mesmo para o outro. Sueli avisou a Luciana que sairia um só. A documentação do segundo trânsito registrava a origem, o destino e a saída de um só animal. Na relação, Sueli marcou o 97. O 97 foi no segundo carro. Sueli pagou os trezentos e cinquenta à transportadora e guardou o recibo. O quinto continuou com o grupo. Rita e Sueli combinaram as voltas também depois da quinta; o fim da venda não era o fim do trabalho com ele.
 
 Quando entrou no depósito, naquela tarde, Lia precisou dar a volta pelo lado mais comprido para não pisar na faixa úmida junto à parede. O telheiro era seu, os dois hectares eram seus, e ainda havia aquela faixa onde não se podia apoiar um saco. Deu vontade de arrastar um dos bancos até ali e investigar de novo a telha. Na mesa, porém, estava a confirmação de chegada do quarto animal. Sueli tinha deixado o recibo do frete por baixo, preso com um pote de vidro vazio para não voar.
 
