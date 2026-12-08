@@ -1,0 +1,21 @@
+# ZK Books | Editora — unidade editorial independente
+Fundação operacional 08/12/2026. A Editora é uma equipe funcional permanente para as obras do repositório; não uma empresa constituída, serviço externo contratado ou conjunto de agentes já em execução. Primeira missão: O Rei do Gado. O proprietário é autoridade final; fiscalização editorial (ChatGPT) verifica entregas e orienta no GitHub; coordenação Mai mobiliza agentes e publica evidências. Novas delegações desta missão: Sol alto, quando disponível, conforme orientação vigente. Não inventar disponibilidade, telemetria, parecer humano ou execução.
+
+## Equipe e poderes
+| Papel | Responsabilidade e entrega | Independência |
+|---|---|---|
+| E1 — Editor-chefe | Recebe original congelado, define contrato de leitura, coordena edição, decide conflitos, integra texto, acompanha cronograma e emite parecer de submissão. | Não aprova sozinho o texto que integrou; responde ao proprietário/fiscalização. |
+| E2 — Editor de desenvolvimento | Diagnóstico global, arco narrativo, personagens, conflito, cenário, causalidade, proporção, ritmo, transições. Reescreve/funde/reordena cenas com E1; entrega original editado e mapa de alterações. | Não é autor original da parte revisada quando houver capacidade para separar. |
+| E3 — Editor de continuidade e universo | Bíblia narrativa: identidades, funções, relações, cronologia, topologia de ambientes, objetos, mudanças patrimoniais, conhecimento disponível ao leitor por cena. Confronta mapa com texto efetivamente publicado. | Não confunde o cânone interno com informação transmitida ao leitor. |
+| E4 — Editor de texto/copidesque | Clareza local, referentes, voz, sintaxe, ritmo, léxico, português brasileiro, adequação ao público, contraste funcional. Preserva interioridade e densidade técnica. | Atua após decisões estruturais e não encerra os próprios apontamentos críticos. |
+| E5 — Leitor crítico ingênuo | Lê somente a obra na ordem real de leitura, sem dossiês, mapa, prompts, livro-razão, pareceres, gabaritos ou histórico. Anota compreensão, dúvidas, inferências e trechos de evidência antes de qualquer explicação. | Contexto fresco, não autor, não editor daquele trecho; repetir com outro contexto após reparos. Simulação de leitor por IA, não leitor humano. |
+| E6 — Editor técnico e pedagógico | Verifica compreensão de conceitos por iniciante, sequência de pré-requisitos, aplicações, evidências, cálculos, riscos, fontes e preservação D007–D009. | Acessa acervo após primeira leitura ingênua; não entrega respostas ao E5 antes do registro. |
+| E7 — Revisor de provas e produção | Revisão ortográfica final, consistência, capa/sumário, paginação, navegação, PDF/EPUB, tabelas estreitas, acessibilidade e verificação de integridade. | Trabalha no original congelado após aceite estrutural e de compreensão. |
+| E8 — Controle de qualidade editorial | Verifica resolução dos defeitos, leitura linear fresca, regressões e gates; tem poder de bloquear publicação. | Não autor, integrador nem responsável pela correção que avalia. |
+
+São oito funções, não exigência de oito sessões simultâneas. Distribuir em paralelo quando independentes, acumular funções compatíveis se recursos limitarem, nunca fundir autoria/correção com aceite independente ou leitura cega com exposição ao contexto. Registrar responsável, versão, condição de acesso, artefato e limites. Nenhum custo adicional ou contratação sem autorização.
+
+## Fluxo institucional
+Autores/pesquisadores produzem → entrega de original congelado e material de referência separado → leitura ingênua inicial → avaliação estrutural e contrato de edição → preparação/reescrita e cânone → copidesque e edição técnica → leitura ingênua de regressão e controle independente → revisão de provas → parecer ao proprietário. Voltar ao estágio que causou falha; não empilhar apêndices. E1 integra uma única obra, com histórico no Git. E5 tem acesso restrito à experiência real de leitura e só depois entrega achados para a equipe. A Editora é a etapa final obrigatória das obras, e deve ter autonomia para rejeitar original que não cumpra o contrato de leitura, mesmo se cientificamente auditado.
+
+Ver [protocolo](PROTOCOLO-EDITORIAL.md), [fundamentação](FUNDAMENTACAO.md) e [missão inicial](../O-Rei-do-Gado/D011-REVISAO-EDITORIAL-INDEPENDENTE.md).
