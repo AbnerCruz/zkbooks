@@ -86,7 +86,7 @@ Lia se levantou para ir. Pela janela, viu o mesmo terreno que Raul desenhara.
 
 ## 9A. Do outro lado do caderno
 
-Lia já tinha a mão na alça da bolsa quando Cida perguntou se ainda cabia uma conta. No exercício, um comprador oferecia por cabeça e o outro por quilo vivo. Raul apontou a seta de Lia: se o canal pagasse por carcaça, a pesagem ali não bastaria. Tiradas as despesas, faturavam os mesmos novecentos nas duas propostas. Cida virou a folha.
+Lia já tinha a mão na alça da bolsa quando Cida perguntou se ainda cabia uma conta. No exercício, um comprador oferecia por cabeça e o outro por quilo vivo. Raul apontou a seta de Lia: se o canal pagasse por carcaça, a pesagem ali não bastaria. As duas propostas deixariam novecentos depois dos descontos previstos. Cida virou a folha.
 
 — Agora, os dias.
 

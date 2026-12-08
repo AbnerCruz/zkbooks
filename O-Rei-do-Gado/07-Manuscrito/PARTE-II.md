@@ -84,7 +84,7 @@ Na volta ao trabalho, a rua da cidade já tinha secado em manchas. Dessa vez, Li
 
 Cida desenhou um terreno inventado no lado liso de uma caixa. Lia fez uma seta só, do reservatório até o pasto. Cida virou a caixa pela dobra: por ali entrava quem ia ao pasto; a travessia de serviço ficava do outro lado e tinha fechado. Na chuva, ainda havia água no reservatório. No bebedouro daquele trecho, não chegava.
 
-Lia escreveu *beberam* ao lado do único ponto que funcionava. Cida perguntou se ela tinha visto. Lia riscou o verbo. Uma pessoa vira um animal beber duas vezes; nem sabia se era o mesmo. Na sobra do papel, fizeram a conta do alimento. Lia juntou as duas datas e achou oito de sobra. Na primeira, faltavam dez. Puxou o lápis de volta para a linha de cima e marcou o dia em que a reserva precisaria chegar.
+Lia escreveu *beberam* ao lado do único ponto que funcionava. Cida perguntou se ela tinha visto. Lia riscou o verbo. Havia dois registros de um animal bebendo; não se sabia se era o mesmo nas duas ocasiões. Na sobra do papel, fizeram a conta do alimento. Lia juntou as duas datas e achou oito de sobra. Na primeira, faltavam dez. Puxou o lápis de volta para a linha de cima e marcou o dia em que a reserva precisaria chegar.
 
 Quando Cida precisou fechar a porta do comércio, Lia recortou a tira com os dois intervalos. Levou-a para casa. No verso, antes de fazer qualquer soma, pôs as datas.
 
