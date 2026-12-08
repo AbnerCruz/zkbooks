@@ -18,3 +18,5 @@
 - D011 — 08/12/2026 — O proprietário relata falhas graves de orientação e identidade ao ler R8. Fundação da Editora ZK Books como etapa final independente. Devolver original para edição estrutural e textual completa com leitores de contexto fresco; preservar provas e pesquisa, não aprovar por auditoria técnica isolada. Ver D011-REVISAO-EDITORIAL-INDEPENDENTE.md.
 
 - D012 — 08/12/2026 — Proprietário reconhece melhora D011, mas relata falta de interesse. Autorizada produção da edição real, sem protótipos nem rodapés de anotações; estudo de envolvimento, edição estrutural global, personagens e ritmo, crivo independente e bastidores separados. Ver D012-PRODUCAO-DA-OBRA.md.
+
+- D013 — 08/12/2026 — Leitor aponta regressão de contexto e conveniências narrativas em D012 apesar do ganho de interesse. Reabrir aceite, auditoria integral dos materiais, reescrita causal e crivo cumulativo sem perder ganhos. WeBook/Eco será destino da obra completa; não migrar nem publicar automaticamente. Ver D013-EDICAO-CAUSAL-E-SEM-REGRESSOES.md e D013-AUDITORIA-CAUSALIDADE-E-REGRESSOES.md.
