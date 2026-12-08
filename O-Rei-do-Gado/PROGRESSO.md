@@ -604,3 +604,7 @@ A leitura linear independente da base C1–19 localizou dois reinícios, uma pro
 ### Pequeno rebanho integrado
 
 C21–C22 editados de `872adad`, leitura independente Sol alto. Depois de uma tentativa sem confirmação posterior e de uma primeira venda de fato recebida, a história chega a quatro animais próprios e 4.455 em caixa no M61. Documento, autorização, saída/chegada e crédito ficaram distintos. Corrigidas emenda do último sábado e avaliação no M54. Zero terra e dívida. As duas crias novas ainda não foram desmamadas. Handoff para a aquisição sem fortuna inicial presumida.
+
+### Terra incorporada à narrativa
+
+O arco de `e256981` passa a ser C23–C26. O crivo independente exigiu renovação das duas vagas na mudança de categoria e origem de cada venda. A versão integrada nomeia as quatro saídas com datas distintas, conserva as quatro fêmeas e explicita a cobertura remunerada compartilhada. Compra de parcela efetivamente registrada e usada; 6.200 no caixa (5.000 protegidos), sem dívida financeira. As vendas não financiaram sozinhas a compra. A transição final para a empresa não deve duplicar a primeira entrega nem transformar reserva em verba de compra.
