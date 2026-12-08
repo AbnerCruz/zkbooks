@@ -580,3 +580,7 @@ Leitura integral da [D009 na main](https://github.com/AbnerCruz/zkbooks/blob/660
 ### Primeira rodada D009
 
 Leitura contextual integral de C1–C5 e interpostos C2A/C4A até a entrada de C6; primeiras intervenções registradas no [mapa de cobertura](01-Investigacao-Literaria/D009-COBERTURA-EDITORIAL.md). Preservadas abertura já aprovada, diferenças técnicas, números e transições. Incorporadas referências comparativas de Graciliano Ramos e Maria Firmina dos Reis. Crivo de outro revisor sobre a versão alterada ainda pendente.
+
+### Segunda rodada D009
+
+Leitura contextual C15–C18 e emendas, com cortes aplicados e razões na matriz editorial. Confirmada por Sol alto a solução de acesso na chuva e a distinção de mensalidades em C18; a amostra pós-cortes terá outro leitor. Sem alteração dos valores ou da origem de qualquer pagamento.
