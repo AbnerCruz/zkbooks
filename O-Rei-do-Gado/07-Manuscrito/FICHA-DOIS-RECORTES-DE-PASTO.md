@@ -37,3 +37,20 @@ Uma pessoa diz: “Há mais capim na segunda folha. Já sabemos que a segunda pr
 **De onde vem a distinção:** em [Limite sazonal](../03-Investigacao-Pecuaria/D007-B-LIMITE-SAZONAL.md), Almeida et al. (2002, Métodos e Resultados) registram desempenho em janelas de durações diferentes; Santos et al. (2002, Métodos e Tabela 2) separam estimativa de massa e contribuição de áreas acessíveis. Em [Conservação e responsáveis](../03-Investigacao-Pecuaria/D007-B-CONSERVACAO-E-RESPONSAVEIS.md), distingua a reserva da entrega e o registro de uso da condição física. [Qualidade e fase](../03-Investigacao-Pecuaria/D007-B-QUALIDADE-E-FASE.md) detalha por que composição e necessidades não são a mesma medida. Os estudos não forneceram os números da ficha nem validam esta área inventada. Numa situação real, a leitura prepara perguntas para avaliação técnica; não autoriza entrada, mudança de cuidado, dieta ou lotação.
 
 *Revisão de mesa: o Sol alto refez os dois subtotais antes de ver o gabarito e separou massa disponível de avaliação alimentar. Não é teste com leitores ou de campo.*
+
+## Variante | A reserva acha a primeira janela?
+
+A equipe trouxe um segundo quadro, inventado apenas para comparar datas. Os números são totais de matéria seca em cada janela, não quantidades a oferecer por cabeça. A oferta anotada é a que pode chegar a cada grupo pelo caminho verificado; a água no segundo intervalo ainda não foi conferida no ponto de beber.
+
+| Janela | Vacas em lactação: oferta / necessidade anotada | Jovens em crescimento: oferta / necessidade anotada |
+|---|---:|---:|
+| Primeira | 55 / 70 kg | 30 / 30 kg |
+| Segunda | 84 / 64 kg | 56 / 40 kg |
+
+Há 18 kg de matéria seca numa reserva ainda fora do quadro. Por enquanto só se sabe que existe; a pessoa responsável não confirmou a entrega a tempo de cobrir a falta da primeira janela, nem a avaliação de sua adequação para as vacas. **Qual falta está demonstrada? O que precisaria mudar para alterar a decisão?**
+
+### Resposta | Conte por grupo, fase e data
+
+A primeira janela fica em **−15 kg** para as vacas e **zero** para os jovens. Na segunda, a diferença aritmética é **+20 kg** e **+16 kg**, respectivamente; nenhum desses valores volta no tempo. Se os 18 kg chegarem a tempo de cobrir essa falta e forem confirmados como utilizáveis para as vacas, a conta delas passa a **+3 kg**. Chegada tardia ou adequação em aberto não modifica o primeiro saldo. Mesmo quando a conta empata ou sobra, peça a confirmação da água no ponto e da qualidade e do acesso ao material para a fase; não confunda oferta com ingestão medida.
+
+*Os valores são do exercício. [Vieira et al. (2005), Tabela 7 e Figura 10](https://www.infoteca.cnptia.embrapa.br/handle/doc/326265) acompanha fases e diferenças nas pastagens em um sistema específico; não fornece necessidades, suplemento ou valores para este quadro. Não é cálculo de dieta, lotação nem validação com leitores.*

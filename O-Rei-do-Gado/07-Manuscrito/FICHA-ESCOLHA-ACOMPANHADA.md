@@ -39,3 +39,15 @@ O homem trouxe duas folhas. A primeira tinha a foto de um grupo e a palavra “r
 *Base: [Adaptação ao sistema não atesta o animal à sua frente](https://github.com/AbnerCruz/zkbooks/blob/2d46bb30954a1d21f095afead89d6b6252612721/O-Rei-do-Gado/03-Investigacao-Pecuaria/D007-C-ADAPTACAO-E-ESCOLHA-ASSISTIDA.md). Os dois casos desta ficha são inventados e não reproduzem resultados dos estudos.*
 
 Revisão focal independente: vínculo documental não prova comparabilidade entre manejos, adaptação, saúde ou capacidade de assumir um animal. Sem avaliação de campo ou com leitores.
+
+## Variante | A raça no anúncio e o destino
+
+Duas fêmeas identificadas, 31 e 42, são oferecidas para o mesmo objetivo: acompanhar cria num lugar onde a passagem baixa fecha na época úmida. O anúncio da 31 destaca a raça e o peso médio das crias da origem, sem dizer quais matrizes entraram na conta. A 42 traz registros individuais de uma estação mais parecida com a do destino, mas nenhum relato verificável de como ela se comporta quando o grupo muda de passagem. O responsável do destino mostrou uma rota alternativa; ainda não confirmou quem faria a volta por ali naquele período.
+
+**Sua vez.** Que registro você pediria para comparar as duas sem escolher pela raça? O que perguntaria a quem acompanha o manejo, sem tentar reproduzir sozinho uma situação que assuste os animais?
+
+### Resposta | Compare o que pode comparar
+
+Peça registros de grupos com objetivo e condições parecidos: época, alimento, cobertura de água e cuidado, onde cada fêmea aparece e quantos animais têm observações válidas. Pergunte a quem acompanha a rotina o que foi observado, em qual passagem e com quem presente; combine apenas uma observação segura e autorizada, se houver. Os registros da 42 ajudam a formular perguntas sobre a adaptação, mas não provam como ela reagiria no destino. A média da origem não descreve a 31 individualmente. A rota alternativa é uma informação útil; não confirma o turno. Nenhuma das duas está liberada para compra ou entrada por esta ficha.
+
+*Referência: [Forster, Pimentel e Moraes (2010), métodos e resultados](https://rbz.org.br/pt-br/article/disponibilidade-de-energia-liquida-no-leite-e-desempenho-ponderal-de-bezerros-hereford-e-aberdeen-angus-do-nascimento-a-desmama/). O estudo acompanha crias em um sistema específico e analisa separadamente época de nascimento e raça materna; não mede adaptação individual à rota do exercício nem estabelece superioridade geral. Variante fictícia, sem avaliação de animais ou validação com leitores.*
