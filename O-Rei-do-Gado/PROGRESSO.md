@@ -600,3 +600,7 @@ Diretriz vinculante confirmada na main. [Mapa global e responsabilidade dos arco
 ### Primeira intervenção de unidade
 
 A leitura linear independente da base C1–19 localizou dois reinícios, uma promessa didática sem consequência em C10 e o guia que ainda falava em dez capítulos. A emenda atual retira a promessa: o recado datado permanece e Lia escreve no verso onde procurará trabalho. Parte V abre com consequência, não nova preparação. C20, fonte `a7c273f`, integrado após crivo, com limites explícitos da substituição de Sueli e M30 ainda a vencer. Ausência coberta não é sucessão; essa competência só poderá ser observada depois. Abertura única. Consulta, transições dos interpostos e leitura linear final ainda em edição.
+
+### Pequeno rebanho integrado
+
+C21–C22 editados de `872adad`, leitura independente Sol alto. Depois de uma tentativa sem confirmação posterior e de uma primeira venda de fato recebida, a história chega a quatro animais próprios e 4.455 em caixa no M61. Documento, autorização, saída/chegada e crédito ficaram distintos. Corrigidas emenda do último sábado e avaliação no M54. Zero terra e dívida. As duas crias novas ainda não foram desmamadas. Handoff para a aquisição sem fortuna inicial presumida.
