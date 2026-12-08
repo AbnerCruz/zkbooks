@@ -18,6 +18,7 @@ ink=colors.HexColor('#242c25');green=colors.HexColor('#1d493c');soft=colors.HexC
 def st(n,font='Book',fs=10.7,leading=15.8,**kw):return ParagraphStyle(n,fontName=font,fontSize=fs,leading=leading,textColor=kw.pop('textColor',ink),**kw)
 body=st('body',leading=15.45,spaceAfter=7.15,allowWidows=0,allowOrphans=0)
 head=[None,st('H1','BookB',21,26,spaceAfter=16,textColor=green,keepWithNext=1),st('H2','BookB',15.5,19,spaceBefore=12,spaceAfter=9,textColor=green,keepWithNext=1),st('H3','BookB',11.5,15.5,spaceBefore=9,spaceAfter=5.5,textColor=green,keepWithNext=1)]
+subhead=st('Subhead','BookB',10.7,14.5,spaceBefore=5,spaceAfter=4,keepWithNext=1)
 bold=st('cellH','BookB',8.2,11.2)
 cell=st('cell','Book',8.2,11.2)
 small=st('small','Lab',8.5,13,textColor=soft,spaceAfter=7)
@@ -56,6 +57,8 @@ def elems(e):
     if t=='p':return [Paragraph(segment(e),body)]
     if t in ('h1','h2','h3'):
         return ([CondPageBreak(240)] if htext(e).startswith('Duas unidades, a mesma porcentagem') else ([CondPageBreak(50)] if htext(e).lower().startswith('gabarito') else [])) + [H(e)]
+    if t in ('h4','h5','h6'):
+        return [Paragraph(segment(e),subhead)]
     if t=='table':
         rows=[]
         for tr in e.xpath('thead/tr|tbody/tr|tr'):

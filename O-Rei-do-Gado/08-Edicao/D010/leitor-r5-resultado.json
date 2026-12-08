@@ -1,0 +1,210 @@
+{
+  "320": {
+    "toc": 46,
+    "consulta_link": {
+      "tag": "section",
+      "heading": "Ficha do leitor | Quanto custa uma cria?\nCaso inteiramente inventado. As contas usam fichas de papel. Não são estimativa de custo rural, indicação de ",
+      "visible": true,
+      "from": {
+        "label": "Consulta",
+        "loc": 0.3400801315557418
+      },
+      "to": {
+        "label": "Consulta",
+        "loc": 0.6413275605182668
+      }
+    },
+    "progress_events": 11,
+    "reflow": {
+      "ch008.xhtml": {
+        "window": 320,
+        "cards": 26,
+        "small": 8,
+        "max_label": 275.25,
+        "max_value": 262.25,
+        "max_small": 275.25,
+        "rows": 103,
+        "wrappers": true,
+        "scale": "20px"
+      },
+      "ch009.xhtml": {
+        "window": 320,
+        "cards": 2,
+        "small": 0,
+        "max_label": 275.25,
+        "max_value": 262.25,
+        "max_small": 0,
+        "rows": 7,
+        "wrappers": true,
+        "scale": "20px"
+      },
+      "ch012.xhtml": {
+        "window": 320,
+        "cards": 1,
+        "small": 0,
+        "max_label": 275.25,
+        "max_value": 262.25,
+        "max_small": 0,
+        "rows": 14,
+        "wrappers": true,
+        "scale": "20px"
+      }
+    }
+  },
+  "390": {
+    "toc": 46,
+    "consulta_link": {
+      "tag": "section",
+      "heading": "Ficha do leitor | Quanto custa uma cria?\nCaso inteiramente inventado. As contas usam fichas de papel. Não são estimativa de custo rural, indicação de ",
+      "visible": true,
+      "from": {
+        "label": "Consulta",
+        "loc": 0.3407419989251948
+      },
+      "to": {
+        "label": "Consulta",
+        "loc": 0.641402772719341
+      }
+    },
+    "progress_events": 11,
+    "reflow": {
+      "ch008.xhtml": {
+        "window": 390,
+        "cards": 26,
+        "small": 8,
+        "max_label": 335.4375,
+        "max_value": 325.046875,
+        "max_small": 335.4375,
+        "rows": 103,
+        "wrappers": true,
+        "scale": "16px"
+      },
+      "ch009.xhtml": {
+        "window": 390,
+        "cards": 2,
+        "small": 0,
+        "max_label": 335.4375,
+        "max_value": 325.046875,
+        "max_small": 0,
+        "rows": 7,
+        "wrappers": true,
+        "scale": "16px"
+      },
+      "ch012.xhtml": {
+        "window": 390,
+        "cards": 1,
+        "small": 0,
+        "max_label": 335.4375,
+        "max_value": 325.046875,
+        "max_small": 0,
+        "rows": 14,
+        "wrappers": true,
+        "scale": "16px"
+      }
+    }
+  },
+  "770": {
+    "toc": 46,
+    "consulta_link": {
+      "tag": "section",
+      "heading": "Ficha do leitor | Quanto custa uma cria?\nCaso inteiramente inventado. As contas usam fichas de papel. Não são estimativa de custo rural, indicação de ",
+      "visible": true,
+      "from": {
+        "label": "Consulta",
+        "loc": 0.3399387411403513
+      },
+      "to": {
+        "label": "Consulta",
+        "loc": 0.6386259936527697
+      }
+    },
+    "progress_events": 11,
+    "reflow": {
+      "ch008.xhtml": {
+        "window": 770,
+        "cards": 26,
+        "small": 8,
+        "max_label": 662.25,
+        "max_value": 651.859375,
+        "max_small": 662.25,
+        "rows": 103,
+        "wrappers": true,
+        "scale": "16px"
+      },
+      "ch009.xhtml": {
+        "window": 770,
+        "cards": 2,
+        "small": 0,
+        "max_label": 662.25,
+        "max_value": 651.859375,
+        "max_small": 0,
+        "rows": 7,
+        "wrappers": true,
+        "scale": "16px"
+      },
+      "ch012.xhtml": {
+        "window": 770,
+        "cards": 1,
+        "small": 0,
+        "max_label": 662.25,
+        "max_value": 651.859375,
+        "max_small": 0,
+        "rows": 14,
+        "wrappers": true,
+        "scale": "16px"
+      }
+    }
+  },
+  "1100": {
+    "toc": 46,
+    "consulta_link": {
+      "tag": "section",
+      "heading": "Ficha do leitor | Quanto custa uma cria?\nCaso inteiramente inventado. As contas usam fichas de papel. Não são estimativa de custo rural, indicação de ",
+      "visible": true,
+      "from": {
+        "label": "Consulta",
+        "loc": 0.34473451326555066
+      },
+      "to": {
+        "label": "Consulta",
+        "loc": 0.6408324135278615
+      }
+    },
+    "progress_events": 11,
+    "reflow": {
+      "ch008.xhtml": {
+        "window": 1100,
+        "cards": 26,
+        "small": 8,
+        "max_label": 434.5,
+        "max_value": 424.109375,
+        "max_small": 434.5,
+        "rows": 103,
+        "wrappers": true,
+        "scale": "16px"
+      },
+      "ch009.xhtml": {
+        "window": 1100,
+        "cards": 2,
+        "small": 0,
+        "max_label": 434.5,
+        "max_value": 424.109375,
+        "max_small": 0,
+        "rows": 7,
+        "wrappers": true,
+        "scale": "16px"
+      },
+      "ch012.xhtml": {
+        "window": 1100,
+        "cards": 1,
+        "small": 0,
+        "max_label": 434.5,
+        "max_value": 424.109375,
+        "max_small": 0,
+        "rows": 14,
+        "wrappers": true,
+        "scale": "16px"
+      }
+    }
+  }
+}

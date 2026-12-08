@@ -628,3 +628,7 @@ A narrativa de 28 capítulos não foi estendida. Atualizamos os doze domínios n
 ## 2026-12-07, Brasília — R4: dois contrastes examinados e primeira leitura EPUB renderizada
 
 [Estudos, exercício de adaptação e exercício de continuidade](03-Investigacao-Pecuaria/D010-R4-O-QUE-UM-REGISTRO-ACOMPANHA.md). Dois pesquisadores Sol alto e um crivo independente; fichas incluídas após teste de mesa. Coordenação abriu o EPUB R2 já entregue no [leitor Foliate JS](08-Edicao/D010/README.md#r4--leitura-real-da-candidata-r2-e-um-defeito-em-tela-estreita), navegou capítulo/consulta em 390 e 1100 px e reproduziu o corte da tabela larga em 390. Sem substituir o EPUB ou o PDF entregues. Próximo: corrigir apresentações largas em EPUB sem perder enunciados e gabaritos e rodar o mesmo teste reproduzível; sem declarar gate fechado.
+
+## 2026-12-07, Brasília — R5 fecha a falha de tabela no leitor testado
+
+[Prova de publicação](08-Edicao/D010/README.md#r5--edição-revisada-para-leitura-estreita). Conversão EPUB de 29 quadros regulares para 124 registros com rótulo. Integridade diferencial de 426 células e oito tabelas preservadas. A falha visual não se reproduz no Foliate JS em 390 px ao avançar; conferidas outras três configurações, incluindo 320 px ampliados. O volume revisto tem PDF A5 de 304 páginas e EPUB equivalente do mesmo manuscrito. Nenhum capítulo reescrito. Preparação/revisão formal G9–G11, transferência com leitores e compatibilidade com celular/aplicativo físico continuam distintas, sem aprovação implícita.

@@ -1,1 +1,11 @@
 body{line-height:1.5;} h1,h2,h3{line-height:1.18;} h1,h2{color:#25473a;} table{width:100%;border-collapse:collapse;font-size:.88em;} td,th{vertical-align:top;border-bottom:1px solid #aab7ac;padding:.35em;} th{background:#e7eee8;text-align:left;} a{color:#276050;} pre{white-space:pre-wrap;font-size:.85em;}
+
+/* EPUB: títulos das células continuam texto real, do lado de cada valor. */
+body { overflow-wrap: anywhere; }
+table { table-layout: fixed; }
+.quadro-leitura { margin: 1em 0; }
+.linha-quadro { margin: .8em 0; border-top: 1px solid #aab7ac; padding-top: .55em; }
+.linha-quadro dt { font-weight: bold; color: inherit; break-after: avoid; }
+.linha-quadro dd { margin: 0 0 .4em .65em; }
+.linha-quadro dt:first-child { margin-top: .1em; }
+.linha-quadro dd:first-of-type { font-weight: bold; }
