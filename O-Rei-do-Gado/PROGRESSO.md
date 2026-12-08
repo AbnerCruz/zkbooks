@@ -588,3 +588,7 @@ Leitura contextual C15–C18 e emendas, com cortes aplicados e razões na matriz
 ## 2026-12-07 — ciclo 083, C19 integrado
 
 [O espaço de uma cabeça](07-Manuscrito/PARTE-V-PRIMEIRA-OPORTUNIDADE.md#19-o-espaço-de-uma-cabeça), fonte `01351e2`, Sol alto. Parecer independente conferiu abertura, teste frustrado, rotina e razões da intervenção. Aplicados cortes de voz, distinção entre diferença paga e salário bruto e saldo livre de 70 após compromisso M28 (sem custo futuro presumido). A jovem ganhou nome, Tuca. A avaliação da matriz segue apenas marcada. Sem avanço de gate.
+
+### Terceira rodada D009
+
+C6–C10 e três interpostos revisados e verificados por Sol alto independente, com [memorial](01-Investigacao-Literaria/D009-REVISAO-C06-C10.md), recálculo do exercício de C9A e duas precisões de atribuição/tempo. Nenhum novo aceite de gate.

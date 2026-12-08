@@ -5,7 +5,7 @@ Diretriz vinculante: [texto na main](https://github.com/AbnerCruz/zkbooks/blob/6
 | Corpo | Leitura contextual D009 | Exemplos e decisão | Crivo independente |
 |---|---|---|---|
 | C1–C5, C2A e C4A | Leitura contextual integral, desde C1 até a entrada de C6 | Primeira intervenção integrada; ver rodada 1 | Sol alto independente confirmou em `f77f281`; observações abaixo |
-| C6–C10 | Em curso | Pendente | Pendente |
+| C6–C10, C6A, C7A e C9A | Leitura contextual integral e emendas C5→C6, C10→C11 | 33 parágrafos revisados; ver memorial C06–C10 | Sol alto não autor conferiu a candidata; duas precisões integradas |
 | C11–C14 | Em curso | Pendente | Pendente |
 | C15–C18 | Leitura contextual integral, do fecho de C14 ao final de C18 | Primeira intervenção integrada; ver rodada 2 | Feito na base pré-cortes; pendente em versão pós-cortes |
 | C19 em diante | Aplicar a cada capítulo | Redação continua, sem pular transições da D008 | Pendente |
@@ -32,3 +32,7 @@ Leitura integral de `01351e2` por Sol alto não autor, transição de C18 e parc
 ### Conferências pós-cortes
 
 C1–C5, C2A e C4A: Sol alto independente leu integralmente `f77f281` e comparou com o pai e entrada de C6. Conferiu contagem por extenso, quadro das duas estações e 70/98 contra 80/80, o limite de tempo em C5, quem tem chave e quem pode autorizar. Não identificou quebra pelo corte. Duas precisões anteriores ao corte: C5 passa a dizer “nome riscado do homem da chave”, sem sugerir que foi consultado; em C1, verificar a ordem dos sábados sem mexer na abertura aprovada. C15–C18: diff `f77f281`→`d6ee42c` e razão conferidos por Sol alto. O leitor escreveu versões-base de C15/C17; confirma os cortes de outro autor, não substitui parecer integral independente sobre a prosa-base (feito por outro leitor antes dos cortes). C16/C18 não são de sua autoria. C19: transição separa explicitamente o retorno de Lia, sem misturar as duas visitas; mantém o relato de Adélia e a observação de Lia como origens diferentes.
+
+## Rodada 3 — C6–C10 e interpostos
+
+[Memorial de C6–C10](D009-REVISAO-C06-C10.md) conserva as decisões por capítulo e o confronto de fontes. Sol alto independente leu candidatas III/IV de `61ba476` por inteiro e comparou todos os parágrafos mudados com `eadabc36` e emendas C5/C11. Conferiu identidades, cobertura, diferenças de peso/carcaça e os vencimentos do C9A: 900 líquidos da venda, falta 100 no dia 12, saldo final 800 sob pagamento de todos os vencimentos e resultado econômico 270. C6 distingue ver hoje de provar começo hoje; C10 especifica que é a saída de Raul a adiada. Nenhum valor, ativo ou compromisso alterado. Parecer não equivale a leitura da obra inteira ou fechamento de gate.
