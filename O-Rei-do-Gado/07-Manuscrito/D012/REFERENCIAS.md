@@ -3,15 +3,15 @@
 ## Rebanho, cuidado e ambiente
 
 - BENEDETI, Pedro Del Bianco et al. [Tabelas de exigências nutricionais de bovinos de corte](https://doi.org/10.26626/978-85-8179-192-0.2023.C017.p.431-480). In: *BR-CORTE*. 2023, cap. 17, pp. 431–480.
-- BICA, Gabriela Schenato. [Hierarquia social e comportamento alimentar de bovinos](https://repositorio.ufsc.br/handle/123456789/206207). Universidade Federal de Santa Catarina. Estudo 2.
-- BICA, Gabriela Schenato et al. [Time of Grain Supplementation and Social Dominance](https://doi.org/10.3389/fvets.2020.00061). *Frontiers in Veterinary Science*, 2020.
-- CAVALCANTE, Francisco Assis et al. [Período de gestação em rebanho Nelore na Amazônia Oriental](https://doi.org/10.1590/S1516-35982001000600010). *Revista Brasileira de Zootecnia*, 2001.
+- BICA, Gabriela Schenato. [Hierarquia social e comportamento alimentar de bovinos](https://repositorio.ufsc.br/handle/123456789/206207). Universidade Federal de Santa Catarina, 2018. Estudo 2.
+- BICA, Gabriela Schenato et al. [Time of Grain Supplementation and Social Dominance Modify Feeding Behavior of Heifers in Rotational Grazing Systems](https://doi.org/10.3389/fvets.2020.00061). *Frontiers in Veterinary Science*, 2020.
+- CAVALCANTE, Francisco Aloísio et al. [Período de gestação em rebanho Nelore na Amazônia Oriental](https://doi.org/10.1590/S1516-35982001000600010). *Revista Brasileira de Zootecnia*, 2001.
 - EMBRAPA GADO DE CORTE. [Boas práticas agropecuárias: bovinos de corte. Manual de orientações](https://www.infoteca.cnptia.embrapa.br/handle/doc/897243). Campo Grande, 2011.
 - EMBRAPA GADO DE CORTE. [Planejamento sanitário: cuidados com o bezerro](https://old.cnpgc.embrapa.br/publicacoes/doc/doc72/cuidadobez.html), § 4.1.
-- EMBRAPA. [Cálculo de misturas minerais para bovinos de corte](https://www.infoteca.cnptia.embrapa.br/infoteca/handle/doc/325195).
+- EMBRAPA. [Cálculo de misturas minerais para bovinos](https://www.infoteca.cnptia.embrapa.br/infoteca/handle/doc/325195).
 - EMBRAPA. [Cria: oitenta por cento e além!](https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1171652/1/Cria.pdf), p. 2.
 - EMBRAPA GADO DE CORTE. [O que significa Diferença Esperada na Progênie (DEP)?](https://cloud.cnpgc.embrapa.br/sac/2012/07/18/411-o-que-significa-diferenca-esperada-na-progenie-dep/). 2012.
-- FORSTER, Karine Martins; PIMENTEL, Marcelo Alves; MORAES, José Carlos Ferrugem. [Disponibilidade de energia líquida no leite e desempenho ponderal de bezerros Hereford e Aberdeen Angus do nascimento à desmama](https://doi.org/10.1590/S1516-35982010001100030). *Revista Brasileira de Zootecnia*, 2010.
+- FORSTER, Karine Maciel; PIMENTEL, Marcelo Alves; MORAES, José Carlos Ferrugem. [Disponibilidade de energia líquida no leite e desempenho ponderal de bezerros Hereford e Aberdeen Angus do nascimento à desmama](https://doi.org/10.1590/S1516-35982010001100030). *Revista Brasileira de Zootecnia*, 2010.
 - LOPES, Jader Silva et al. [Efeito da interação genótipo × ambiente sobre o peso ao nascimento, aos 205 e aos 550 dias de idade de bovinos da raça Nelore na Região Sul do Brasil](https://repositorio.unesp.br/entities/publication/6c08f0e6-7d59-475f-9b54-b00a020c1872). *Revista Brasileira de Zootecnia*, v. 37, n. 1, 2008.
 - MELO-STERZA, Fabiana Andrade et al. [Anatomofisiologia do ciclo estral de fêmeas bovinas](https://www.infoteca.cnptia.embrapa.br/infoteca/handle/doc/1140664). Embrapa.
 - RODRIGUES, Armando de Andrade; SOUZA, Francisco H. Dübbern de. [Utilização da palhada residual da produção de sementes de capim na alimentação de ruminantes](https://www.infoteca.cnptia.embrapa.br/bitstream/doc/47261/1/Circular42.pdf). Embrapa Pecuária Sudeste, Circular Técnica 42, 2005, § 2.
