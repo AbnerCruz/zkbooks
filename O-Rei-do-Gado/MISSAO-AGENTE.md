@@ -17,3 +17,6 @@ Aplicar [D008](D008-ARCO-DE-FORMACAO.md) imediatamente: expandir a trajetória d
 
 ## D009 — revisão da prosa
 Aplicar [D009](D009-QUALIDADE-LITERARIA.md) na redação e revisão contínuas. Ler comparativamente literatura brasileira, revisar todos os capítulos e registrar cobertura, alterações e parecer independente. Preservar D007/D008, sem substituir produção por triagem mecânica.
+
+## D010 — concluir o volume
+Executar [D010](D010-EDICAO-UNITARIA.md) imediatamente: mapa único começo–meio–fim, reorganização do texto anterior, arcos restantes em paralelo sob coordenação editorial única, integração e leitura de conjunto, exportação em volume único hoje. Não acumular peças soltas, não esconder lacunas ou declarar aprovação inexistente.
