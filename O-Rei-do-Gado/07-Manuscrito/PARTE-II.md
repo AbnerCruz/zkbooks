@@ -46,19 +46,19 @@ Cida tinha de voltar. Antes de sair, Lia perguntou se ela podia lhe dizer que pa
 
 Ao voltar ao trabalho, Lia meteu a mão no bolso por hábito. Encontrou o rascunho da visita no lugar onde, por um instante, imaginara a chave. À noite, escreveu duas linhas novas no verso. Na primeira, escreveu que havia alguém disposto a abrir o portão. Na segunda, deixou espaço para o nome de quem pudesse lhe garantir alguma coisa além disso. Não anotou o nome do irmão por antecipação.
 
-A conversa prometida não aconteceu naquela semana. O recado veio depois: ele ainda não sabia o que faria da área. O nome ficou em branco.
+A conversa prometida não aconteceu naquela semana. O recado veio depois: o irmão ainda não sabia o que faria da área. O nome ficou em branco.
 
 ## 4. Quando a estrada fecha
 
 O anúncio continuava no mural quando a poeira começou a entrar pelas frestas da porta do comércio. Naquele período seco, nem a roupa escura de Lia chegava escura ao trabalho. Cida lhe mostrou, numa conversa breve no comércio, duas anotações da operação de Raul. Numa delas a pessoa encarregada tinha chegado no horário de sempre. Na outra, a água não estava disponível no lugar onde costumava estar.
 
-— Ele chegou e viu — disse Cida. — Uma coisa não resolveu a outra.
+— Quem estava de turno chegou e viu — disse Cida. — Uma coisa não resolveu a outra.
 
 Atenção não fazia chover, Lia pensou. Era uma ideia simples, mas ela ainda se pegava fazendo frases em que tudo se ajeitava assim que alguém estava disposto a ajudar. Com o terreno do anúncio, seu primeiro cálculo fora parecido: achar a entrada e um jeito de chegar. O homem da chave, com todas as limitações, lhe parecera a resposta para o resto. Pediu a Cida que guardasse uma pergunta para quando tivessem mais tempo: se a pessoa chegasse e a água faltasse, quem assumiria o problema? Não estavam falando do terreno do anúncio como se alguém o tivesse inspecionado. Lia nem sabia de onde viria a água ali.
 
-Passaram-se semanas. A poeira deixou uma faixa clara no alto da vitrine do comércio, onde a chuva não alcançava. A primeira pancada forte foi assunto agradável no trabalho. A terceira já entrou nas conversas como motivo de atraso. Choveu também na noite anterior à visita à fazenda de Raul. Tinham combinado uma conversa curta do lado de fora das instalações, com data e trajeto a pé acertados só para ele mostrar, de longe, onde começava a parte em que visitantes não entravam. Como não tinham um número pelo qual Raul pudesse falar diretamente com Lia, a pessoa do balcão tinha aceitado receber um recado naquele dia, se fosse necessário. Lia tinha trocado de horário no trabalho. Não podia simplesmente contar com outra folga.
+Passaram-se semanas. A poeira deixou uma faixa clara no alto da vitrine do comércio, onde a chuva não alcançava. A primeira pancada forte foi assunto agradável no trabalho. A terceira já entrou nas conversas como motivo de atraso. Choveu também na noite anterior à visita à fazenda onde Raul cuidava do gado. Tinham combinado uma conversa curta do lado de fora das instalações, com data e trajeto a pé acertados só para ele mostrar, de longe, onde começava a parte em que visitantes não entravam. Como não tinham um número pelo qual Raul pudesse falar diretamente com Lia, a pessoa do balcão tinha aceitado receber um recado naquele dia, se fosse necessário. Lia tinha trocado de horário no trabalho. Não podia simplesmente contar com outra folga.
 
-Pouco antes da saída, o aviso chegou ao comércio, no telefone do balcão. Raul avisava que a visita à fazenda dele estava cancelada. A enxurrada tinha fechado um trecho da estrada por onde Lia chegaria a pé. Quem recebeu a ligação perguntou se não havia outro caminho.
+Lia esperava no comércio antes de seguir a pé para a visita. O telefone do balcão tocou. Raul avisava que a visita estava cancelada. A enxurrada tinha fechado um trecho da estrada por onde Lia chegaria a pé. Quem recebeu a ligação perguntou se não havia outro caminho.
 
 Lia sentiu a tentação no corpo, como se já estivesse andando. Queria aproveitar a folga, queria ver se de fato não passava; uma parte dela não queria chegar ao próximo turno com aquela tarde tão difícil de arranjar inteiramente em branco. Mas não conhecia outra rota confirmada. Respondeu dali mesmo que ficaria. Não perguntou a quantos metros do ponto bloqueado conseguiria chegar.
 
@@ -78,11 +78,11 @@ Ela virou o papel. De um lado, deixou o caminho aberto e a água incerta; do out
 
 Cida assentiu. Para Lia, não comprar era uma decisão que ainda lhe pertencia. Para Raul, cancelar a visita era fácil; não cuidar dos animais não virava uma opção porque o caminho fechara.
 
-Na volta ao trabalho, a rua da cidade já tinha secado em manchas. Dessa vez, Lia passou pelo mural sem parar. Se o terreno voltasse a aparecer como possibilidade, estaria de volta só aquela pergunta. A do cuidado continuaria onde tinha ficado.
+Na volta ao trabalho, a rua da cidade já tinha secado em manchas. Dessa vez, Lia passou pelo mural sem parar. Se voltasse a falar com o homem, a primeira pergunta ainda seria quem podia ceder o lugar. Depois teria de saber quem cuidaria de um animal ali.
 
 ## 4A. O pasto que dá para contar
 
-Quando as duas voltaram a se encontrar no comércio, Cida pediu a Lia que arranjasse um papel para desenhar. Usaram o lado liso de uma caixa aberta. Desenharam um terreno inventado, sem relação com a área do anúncio ou a fazenda de Raul. Na chuva, o caminho até um dos pastos ainda estava aberto. A passagem que a equipe usava para o serviço, do outro lado da dobra, tinha fechado. Havia água no reservatório, mas ela não chegava ao bebedouro daquele pasto.
+Quando as duas voltaram a se encontrar no comércio, Cida pediu a Lia que arranjasse um papel para desenhar. Usaram o lado liso de uma caixa aberta. Desenharam um terreno inventado, sem relação com a área do anúncio nem com a criação que tinham ido ver. Na chuva, o caminho até um dos pastos ainda estava aberto. A passagem que a equipe usava para o serviço, do outro lado da dobra, tinha fechado. Havia água no reservatório, mas ela não chegava ao bebedouro daquele pasto.
 
 Ao lado de outro bebedouro, que ainda funcionava, Lia escreveu *beberam*. Cida perguntou se ela tinha visto. Cada anotação dizia que alguém tinha visto um animal beber. Nenhuma permitia dizer se era o mesmo nas duas ocasiões. Lia riscou o verbo e deixou os dois registros no papel.
 
@@ -92,7 +92,7 @@ Na sobra da caixa, fizeram outra conta. Para o grupo inventado, Cida anotou uma 
 
 Lia voltou à linha de cima. Faltavam dez quilos naquele período. A sobra do segundo só viria mais tarde. Lia marcou o dia em que teria de chegar uma reserva para cobrir a falta.
 
-Quando Cida precisou fechar a porta do comércio, Lia recortou a tira com os dois intervalos. Levou-a para casa. No verso, antes de fazer qualquer soma, pôs as datas.
+Perto da hora de o comércio fechar, Lia recortou a tira com os dois intervalos. Levou-a para casa. No verso, pôs as datas antes de refazer a conta.
 
 [O croqui e a conta completos](APENDICE-CENAS-DE-CALCULO.md#croqui-e-reserva-na-data)
 
@@ -130,4 +130,4 @@ Saiu ainda irritada por não poder fazer caber nada ali. Comparou a sensação c
 
 Alguns dias depois, Raul apareceu no comércio para avisar que o trecho previsto para a visita cancelada estava de novo aberto; já tinha passado por lá. Ofereceu uma manhã específica, não outra folga qualquer: Cida estaria na operação e ele poderia receber Lia. Se o retorno e o horário dessem certo para ela, poderia acompanhar de uma posição segura fora da área de manejo, no lugar que ele indicaria, e anotar o que visse sob supervisão. Quem cuidava dos animais continuava sendo ele. Não esperava que ela entrasse nem interferisse.
 
-Lia conferiu de novo a escala, o trajeto a pé até a fazenda de Raul e a hora da volta. Só então aceitou. Não tocou no assunto do anúncio, e Raul não tocou no assunto da compra. Em casa, tirou da pasta as folhas daquela tentativa: a primeira anotação refeita, o nome riscado do homem da chave, a palavra *nenhuma*. Guardou-as como estavam. Abriu uma folha limpa para aquela manhã.
+Lia conferiu de novo a escala, o trajeto a pé até a fazenda e a hora da volta. Só então aceitou. Não tocou no assunto do anúncio, e Raul não tocou no assunto da compra. Em casa, tirou da pasta as folhas daquela tentativa: a primeira anotação refeita, o nome riscado do homem da chave, a palavra *nenhuma*. Guardou-as como estavam. Abriu uma folha limpa para aquela manhã.

@@ -104,7 +104,7 @@ Lia refez a linha: seis prenhezes entre oito fêmeas com avaliação registrada.
 
 Raul voltou à cozinha, tirou o boné e ficou de pé ao lado da cadeira, examinando uma anotação que tinha trazido do bolso. Era sobre um nascimento recente. Ele conseguia identificar a mãe, havia visto a cria viva e lembrava a data. Lia anotou os três fatos no papel de treino. Deixou espaço para outro campo. Já tinha visto gente escrever *garantido* numa lista de trabalho para algo que nem saíra do lugar de origem. Ali seria ainda mais estranho dar por concluído o que mal começara.
 
-No fim da tarde, foram até o ponto de observação, do lado de fora da cerca. Raul apontou a mãe e o bezerro que ela acabara de ter. Era o primeiro parto daquela vaca. O bezerro avançou uma distância curta e voltou para perto da mãe. Tinha um jeito sério de decidir para onde iria, com as pernas ainda pouco firmes. Ficaram ali até que o animal se deitasse. Na volta à mesa, Lia fez uma pergunta que antes teria vergonha de fazer:
+No fim da tarde, foram até o ponto de observação, do lado de fora da cerca. Raul apontou uma vaca e o bezerro que ela acabara de ter. Era o primeiro parto daquela vaca. O bezerro avançou uma distância curta e voltou para perto da mãe. Tinha um jeito sério de decidir para onde iria, com as pernas ainda pouco firmes. Ficaram ali até que o animal se deitasse. Na volta à mesa, Lia fez uma pergunta que antes teria vergonha de fazer:
 
 — O que é que vocês chamam de desmame?
 

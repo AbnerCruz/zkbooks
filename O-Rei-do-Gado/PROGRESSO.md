@@ -660,3 +660,7 @@ A narrativa de 28 capítulos não foi estendida. Atualizamos os doze domínios n
 ## 2026-12-08, Brasília — D011, edição de corpo em seis partes
 
 [Mapa C1–28, decisões e provas que faltam](08-Validacao/D011/MAPA-E-REVISAO-DE-CORPO.md). C2–15: caminhos, funções, vínculo dos papéis e situações simuladas ganham contexto no corpo. C16–28: relógio desde a entrada de Estrela, relações de trabalho, áreas, chegada/saída do gado e caixa. Manter a retomada por Consulta/Caderno, leitura sem pistas, copidesque, E6 e E8 antes de exportar. Não é uma edição aprovada nem nova entrega de PDF.
+
+## 2026-12-08, Brasília — D011, volta da revisão editorial
+
+[E8 leu a narrativa integral e E6 refez 28 contas, registro do crivo](08-Validacao/D011/MAPA-E-REVISAO-DE-CORPO.md#primeiro-crivo-da-edição-integrada). Corrigidos sujeito do pagamento na cena com Doralice, turno atual de Lia e futura mudança de setor, relação do irmão, localização do aviso de cancelamento e sequência de frete/crédito no fecho. Leitura isolada linear ainda parcial. Manter a conferência de corpo, Consulta e navegação antes da exportação; não exportar automaticamente após uma checagem de mesa.
