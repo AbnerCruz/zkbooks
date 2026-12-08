@@ -6,7 +6,7 @@ Diretriz vinculante: [texto na main](https://github.com/AbnerCruz/zkbooks/blob/6
 |---|---|---|---|
 | C1–C5, C2A e C4A | Leitura contextual integral, desde C1 até a entrada de C6 | Primeira intervenção integrada; ver rodada 1 | Sol alto independente confirmou em `f77f281`; observações abaixo |
 | C6–C10, C6A, C7A e C9A | Leitura contextual integral e emendas C5→C6, C10→C11 | 33 parágrafos revisados; ver memorial C06–C10 | Sol alto não autor conferiu a candidata; duas precisões integradas |
-| C11–C14 | Em curso | Pendente | Pendente |
+| C11–C14 | Leitura contextual integral com emendas externas | Ver D009-CRIVO-C11-C14.md e versão aplicada; abertura C11 segue D010 | Sol alto independente conferiu as mudanças |
 | C15–C18 | Leitura contextual integral, do fecho de C14 ao final de C18 | Primeira intervenção integrada; ver rodada 2 | Feito na base pré-cortes; pendente em versão pós-cortes |
 | C19 em diante | Aplicar a cada capítulo | Redação continua, sem pular transições da D008 | Pendente |
 | Obra em conjunto | Pendente: aberturas, encerramentos, transições, blocos interpostos e balanço entre fio narrativo e ensino | Pendente | Condição para G11 |
@@ -36,3 +36,7 @@ C1–C5, C2A e C4A: Sol alto independente leu integralmente `f77f281` e comparou
 ## Rodada 3 — C6–C10 e interpostos
 
 [Memorial de C6–C10](D009-REVISAO-C06-C10.md) conserva as decisões por capítulo e o confronto de fontes. Sol alto independente leu candidatas III/IV de `61ba476` por inteiro e comparou todos os parágrafos mudados com `eadabc36` e emendas C5/C11. Conferiu identidades, cobertura, diferenças de peso/carcaça e os vencimentos do C9A: 900 líquidos da venda, falta 100 no dia 12, saldo final 800 sob pagamento de todos os vencimentos e resultado econômico 270. C6 distingue ver hoje de provar começo hoje; C10 especifica que é a saída de Raul a adiada. Nenhum valor, ativo ou compromisso alterado. Parecer não equivale a leitura da obra inteira ou fechamento de gate.
+
+### C11–C14 após integração
+
+Leitura integral e propostas em [crivo C11–14](D009-CRIVO-C11-C14.md). Aplicação isolada `695d6902`: vinte parágrafos; outro Sol alto comparou a candidata e conferiu as duas fileiras que Lia refez, entregas de quatro fardos, reserva 40 e 6+6+8 meses de renda descontada até 3.400. Conservadas compra 2.360, transporte e mensalidade 140 cada, 760 remanescentes com 200 dentro. Aplicação preserva abertura de C11 na edição D010 e toda a sequência pós-C14. Não é leitura de conjunto.
