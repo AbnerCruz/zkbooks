@@ -616,3 +616,7 @@ C27–C28 integrados do recrivo em `ca0aa90`. O crivo exigiu origem das entradas
 ## 2026-12-07 — entregue candidata integral D010
 
 [Registro da edição](08-Edicao/D010/README.md), fonte `7c3f8342b486fe842d981cb2e8a52da1b27f4cb4`. PDF A5 de 281 páginas e EPUB do mesmo corpo, enviados no chat. Leitura linear independente feita e deltas incorporados; paridade de 46 títulos, inspeção visual amostral e destinos internos aprovados. Auditoria integral de competências e confirmação final de edição seguem pendentes; nenhum G9–G11 marcado por prazo.
+
+### Auditoria D007 pós-entrega
+
+A narrativa de 28 capítulos não foi estendida. Atualizamos os doze domínios na [matriz](MATRIZ-D007-COBERTURA.md), corrigimos fontes e inserimos variantes nas fichas existentes. Três revisores conferiram os deltas, a aritmética, o papel dos órgãos, documentos, autorização/caixa, e os limites probatórios; sem validar o uso real de nada disso. A [fonte primária sobre entrada sem pasto](03-Investigacao-Pecuaria/D007-ENTRADA-SEM-PASTO-E-LIMITES-DO-ZERO.md) confirma uma rota por trabalho e rede anterior, não ingresso do zero absoluto. Artefatos da rodada anterior são preservados. Nenhum fechamento de gate nesta rodada.
