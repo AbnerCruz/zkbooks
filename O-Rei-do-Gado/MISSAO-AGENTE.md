@@ -14,3 +14,6 @@ Aplicar imediatamente [D007](D007-ESCOPO-INTEGRAL.md): preservar a minuta, expan
 
 ## D008 — formação por ação
 Aplicar [D008](D008-ARCO-DE-FORMACAO.md) imediatamente: expandir a trajetória de Lia além da preparação, com primeira matriz, cria, rebanho, terra e operação madura; integrar pesquisa D007, decisões realizadas, consequências e registro de continuidade. Preservar a minuta e produzir capítulos novos, não outro planejamento isolado.
+
+## D009 — revisão da prosa
+Aplicar [D009](D009-QUALIDADE-LITERARIA.md) na redação e revisão contínuas. Ler comparativamente literatura brasileira, revisar todos os capítulos e registrar cobertura, alterações e parecer independente. Preservar D007/D008, sem substituir produção por triagem mecânica.
