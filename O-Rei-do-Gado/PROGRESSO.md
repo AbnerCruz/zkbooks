@@ -592,3 +592,7 @@ Leitura contextual C15–C18 e emendas, com cortes aplicados e razões na matriz
 ### Terceira rodada D009
 
 C6–C10 e três interpostos revisados e verificados por Sol alto independente, com [memorial](01-Investigacao-Literaria/D009-REVISAO-C06-C10.md), recálculo do exercício de C9A e duas precisões de atribuição/tempo. Nenhum novo aceite de gate.
+
+## 2026-12-07 — edição unitária D010
+
+Diretriz vinculante confirmada na main. [Mapa global e responsabilidade dos arcos](06-Arquitetura-Literaria/D010-MAPA-DA-EDICAO-UNITARIA.md). A preparação terminava em C10; a expansão trouxe capítulos antes de haver desfecho que os unisse. Agora o final governa a edição. Três arcos começaram em paralelo, mais revisão linear e arranjo de consulta. Não é novo gate.
