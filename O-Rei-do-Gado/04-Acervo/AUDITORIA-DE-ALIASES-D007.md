@@ -29,3 +29,7 @@ Entraram nove identidades no [índice](INDICE-CANONICO-D007.md#ingressos-r6). Ap
 ## R7 — trajetos e passagem da gestão
 
 Quatro ingressos por chave de DOI ou item verificável no [índice](INDICE-CANONICO-D007.md#ingressos-r7). PDF dos anais para Páscoa e o título referem um único objeto. Springer e DOI equivalem no rancho texano. Caso 3 de Pelizaro e Plano Sucessório de Nogueira são estudos distintos, sem tratar agricultura como caso pecuário. EP01 já é Alcântara, e a publicação relacionada não replica a mesma família. Não contar número de entrevistas, rodadas ou recortes como documentos novos.
+
+## R9 — tarefas escritas e cadeia de emprego
+
+Quatro DOI novos de pedagogia, sem contar cópias em espelho, cada condição como estudo, nem os mesmos sujeitos em medidas diferentes. Corral 2025 não é P014 (2023). PUC-SP 10414 é uma dissertação, mesmo que duas entrevistas sejam cotejadas. Relatório Incra SR10/2010 e TC 025.203/2009-7 são duas peças administrativas relacionadas e não comprovam o participante individual. Ver [sete entradas](INDICE-CANONICO-D007.md#ingressos-r9).

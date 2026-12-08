@@ -193,3 +193,7 @@ Os 12 domínios receberam nova conferência e correções focais de consulta, se
 ### R8: congelamento da candidata com seis reparos
 
 Os estados “não exportados” das R6/R7 são históricos e foram superados pela [edição R8](08-Edicao/D010/README.md#r8--primeira-edição-completa-em-revisão-consolidada). As duas provas de formato superaram controle de estrutura, renderização e localização das seis fichas, sem substituir o parecer de competências. Acervo R7 de 153 identidades continua válido; não afirmar a meta ou saturação. G9–G11 não aprovados.
+
+### R9: separar consulta e seleção; não promover oferta a trabalho
+
+[Auditoria de sinais oferecidos ao leitor](02-Investigacao-Pedagogica/D010-R9-SELECAO-CONSULTA-E-RETENCAO.md): caderno 9 usa consulta explícita; 10 indica operações; 3 é candidato a seleção em outro domínio escrito; bancada biblioteca A/B valida a diferença de resposta sem testar aprendizagem. [Trajetórias e ponte institucional em SC](03-Investigacao-Pecuaria/D010-R9-FORMACAO-OFERTA-E-TRABALHO.md) registram um trabalho assumido e outro que não seguiu em uma mesma turma, sem fusão de biografias ou zero absoluto. 160 objetos catalogados. Não altera o volume R8, aprovação de gates ou estado de campo.
