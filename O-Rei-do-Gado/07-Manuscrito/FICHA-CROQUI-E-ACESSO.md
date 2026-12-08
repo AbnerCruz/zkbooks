@@ -60,7 +60,7 @@ Chegam três propostas para esse mesmo lugar: **A**, uso temporário por valor f
 
 ## Outra decisão | A mesma faixa, o mesmo turno?
 
-Para a faixa Alta, a janela que Bia precisa avaliar é terça, das 13h às 15h. Nessa janela, uma folha registra que o grupo alcançou a sombra e passou pelo caminho dos animais. O ponto de beber funcionou às 8h, ficou fechado para manutenção das 10h às 16h e voltou a funcionar no teste das 16h. A única anotação de forragem é da Baixa. O caminho de serviço na Alta foi conferido antes da chuva, não depois; a pessoa que faria o turno confirmou sua disponibilidade, não o trajeto. A ordem de manutenção agora consta como concluída.
+Para a faixa Alta, a janela que Bia precisa avaliar é terça, das 13h às 15h. Nessa janela, uma folha registra que o grupo alcançou a sombra e passou pelo caminho dos animais. O ponto de beber funcionou às 8h, ficou fechado para manutenção das 10h às 16h e voltou a funcionar no teste das 16h. A única anotação de forragem é da Baixa. O caminho de serviço na Alta foi conferido antes da chuva, não depois; a pessoa que faria o turno confirmou sua disponibilidade, não o trajeto. A ordem de manutenção do ponto de beber original agora consta como concluída.
 
 **Sua vez.** Qual condição ficou comprovadamente indisponível naquela janela? O que ainda não tem informação? Que dado pediria, a quem e para qual faixa e horário? Mais tarde, uma folha datada comprova que havia outro ponto de beber funcional e alcançável na Alta naquela terça, entre 13h e 15h. O que essa folha muda?
 
