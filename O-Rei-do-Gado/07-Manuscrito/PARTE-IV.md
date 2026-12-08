@@ -144,19 +144,9 @@ Cida aceitou ficar com as folhas na mesa e anotar as respostas que chegassem. Qu
 
 Raul ficou com a boca entreaberta. Tinha contado com mais. No caderno, a manhã continuou sem resposta.
 
-Lia tinha trazido consigo a folha em que anotara, no princípio, o que lhe parecia indispensável para conseguir o primeiro animal. Passou alguns minutos relendo os espaços que deixara em branco. Antes, tinha vergonha deles. Em casa, chegara a escrevê-los de novo numa folha limpa para que ficassem alinhados, como se alguém pudesse julgar o desejo dela por causa da letra. Agora havia marcas suficientes para saber por que um espaço não podia ser preenchido. Não tinha encontrado um local cujo uso estivesse demonstrado; seu horário ainda mudava; ninguém havia aceitado cobrir uma ausência.
+Lia desdobrou a folha que tinha trazido de casa. No espaço destinado ao lugar não havia endereço. Naquele reservado a quem pudesse cobrir sua ausência, não havia nome.
 
-Na mesa, Cida perguntou se Lia queria mais uma visita de exercício. Precisavam confirmar um dia que desse para Raul e em que Lia pudesse chegar e voltar. Seria outra folha fictícia. Cida tinha pensado em trazer duas fichas com informações que parecessem se completar; só uma pertenceria ao conjunto de animais imaginados.
-
-Lia abriu a boca para dizer que sim ao próximo sábado. Lembrou que ainda não tinha visto a escala do trabalho.
-
-— Quando eu souber se dá pra chegar e voltar, pergunto se o dia serve.
-
-Cida sorriu sem levantar os olhos.
-
-— Combinado. Depois me pergunta.
-
-Lia fechou o caderno sem acrescentar data. Na folha do primeiro animal, porém, escreveu uma frase inteira onde antes deixara só traços: não ia assumir a guarda no tempo que tinha imaginado. A decisão a entristeceu mais do que esperava. Havia manhãs em que ela só suportara a volta do trabalho porque, na janela do ônibus, vira os terrenos clareando e conseguira pensar que algum dia atravessaria uma porteira sem pedir a ninguém. Queria isso ainda.
+Na folha do primeiro animal, escreveu onde antes deixara só traços: não ia assumir a guarda naquele prazo. A decisão a entristeceu mais do que esperava. Havia manhãs em que ela só suportara a volta do trabalho porque, na janela do ônibus, vira os terrenos clareando e conseguira pensar que algum dia atravessaria uma porteira sem pedir a ninguém. Queria isso ainda.
 
 Raul voltou do terreiro. Tinha adiado a própria saída. Continuaria responsável pelos animais e procuraria nova combinação antes de se ausentar. Cida pôs a resposta dele, com suas próprias palavras, no caderno. Quando Lia lhe mostrou a frase escrita na folha antiga, Raul demorou a ler. Depois devolveu a folha sem dobrá-la.
 
@@ -175,4 +165,4 @@ Abriu o caderno da fazenda. Riscou “amanhã” no recado e copiou da margem a 
 
 Cida leu de novo e abriu o caderno na página indicada. Prendeu o recado ali, com a fita que já marcava o lugar. Lia esperou que ela erguesse os olhos. Cida fez que sim, ainda com o dedo em cima do dia.
 
-Lia guardou no próprio caderno a folha antiga do primeiro animal. Já estava do lado de fora quando ouviu o trinco pegar.
+Lia guardou a folha antiga no próprio caderno. No ponto, tirou-a outra vez. No verso escreveu o nome da associação. De manhã cedo, no sábado, sabia onde encontrar as pessoas que acertavam entregas.

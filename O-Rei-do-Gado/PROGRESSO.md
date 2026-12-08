@@ -596,3 +596,7 @@ C6–C10 e três interpostos revisados e verificados por Sol alto independente, 
 ## 2026-12-07 — edição unitária D010
 
 Diretriz vinculante confirmada na main. [Mapa global e responsabilidade dos arcos](06-Arquitetura-Literaria/D010-MAPA-DA-EDICAO-UNITARIA.md). A preparação terminava em C10; a expansão trouxe capítulos antes de haver desfecho que os unisse. Agora o final governa a edição. Três arcos começaram em paralelo, mais revisão linear e arranjo de consulta. Não é novo gate.
+
+### Primeira intervenção de unidade
+
+A leitura linear independente da base C1–19 localizou dois reinícios, uma promessa didática sem consequência em C10 e o guia que ainda falava em dez capítulos. A emenda atual retira a promessa: o recado datado permanece e Lia escreve no verso onde procurará trabalho. Parte V abre com consequência, não nova preparação. C20, fonte `a7c273f`, integrado após crivo, com limites explícitos da substituição de Sueli e M30 ainda a vencer. Ausência coberta não é sucessão; essa competência só poderá ser observada depois. Abertura única. Consulta, transições dos interpostos e leitura linear final ainda em edição.
