@@ -34,4 +34,4 @@
 
 ## 08/12 — prova de publicação aprovada pela Editora
 
-E5, E6 e E8 fecharam seus escopos; conteúdo da consulta conferido e cotejo editorial terminado. E7 reconstruiu e reabriu ambos os formatos; a reexecução é byte a byte. [Provas, versão congelada e roteiro de reprodução](../../08-Edicao/D012/README.md). Arquivos privados salvos e verificados; resta a entrega no chat e, depois, só o aceite separado do proprietário e eventual nova direção autenticada no PR.
+E5, E6 e E8 fecharam seus escopos; conteúdo da consulta conferido e cotejo editorial terminado. E7 reconstruiu e reabriu ambos os formatos; a reexecução é byte a byte. [Provas, versão congelada e roteiro de reprodução](../../08-Edicao/D012/README.md). Arquivos privados salvos, verificados e entregues em 08/12 às 08h50 (horário de Brasília), dois anexos confirmados no chat. A reexecução de produção verificou identidade binária; o EPUB entregue conserva o mesmo SHA256 e o PDF foi conferido também após preparação do canal de entrega nas 92 páginas. Próxima ação somente se houver feedback, aceite separado do proprietário ou nova direção autenticada no PR; sem merge ou publicação pública.
