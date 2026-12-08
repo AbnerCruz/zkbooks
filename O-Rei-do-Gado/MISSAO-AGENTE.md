@@ -26,3 +26,6 @@ Aplicar imediatamente [D011](D011-REVISAO-EDITORIAL-INDEPENDENTE.md) e [protocol
 
 ## D012 — escrever o livro real
 Executar [D012](D012-PRODUCAO-DA-OBRA.md) agora: estudo aplicado, arquitetura dramática única, reescrita integral orientada a interesse, personagem e conhecimento; revisão editorial independente; PDF/EPUB de publicação sem protótipos enviados nem anotações de rodapé. Preservar pesquisa, continuidade e escopo, não a redação anterior por obrigação.
+
+## D013 — missão editorial vigente (síntese cumulativa)
+Executar [D013](D013-EDICAO-CAUSAL-E-SEM-REGRESSOES.md) e [auditoria](D013-AUDITORIA-CAUSALIDADE-E-REGRESSOES.md): cotejo de todo diretório, causalidade e agência, controle de regressões entre D011/D012, crivo independente do original final. D007–D012 são critérios simultâneos; prazos históricos não governam esta revisão. WeBook/Eco é destino futuro de publicação, não dependência nem autorização de publicar. Priorizar correção no corpo e preservar ganhos.
