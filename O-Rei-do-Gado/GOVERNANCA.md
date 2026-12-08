@@ -35,3 +35,6 @@ A [D010](D010-EDICAO-UNITARIA.md) rege a integração global e a entrega da prim
 
 ## D011 — Editora independente
 A [Editora ZK Books](../Editora/README.md) é etapa final obrigatória; [D011](D011-REVISAO-EDITORIAL-INDEPENDENTE.md) reabre a edição de R8 por falhas de inteligibilidade relatadas na leitura. Leitura ingênua isolada, edição estrutural e de texto, cânone, regressão e revisão de prova independentes. Sem G9–G11 aprovados antes de parecer editorial e critérios prévios.
+
+## D012 — produção e envolvimento literário
+A [D012](D012-PRODUCAO-DA-OBRA.md) autoriza reconstrução literária integral e produção da edição real em volume único. A Editora avalia compreensão e envolvimento, mantendo D007–D011. Bastidores e notas de trabalho ficam fora da leitura; nenhum rodapé de anotação. Aceite somente com prova de qualidade, não por rótulo.
