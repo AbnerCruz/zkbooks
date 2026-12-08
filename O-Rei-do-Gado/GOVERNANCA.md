@@ -32,3 +32,6 @@ A [D009](D009-QUALIDADE-LITERARIA.md) é vinculante: revisão integral da voz, d
 
 ## D010 — edição unitária
 A [D010](D010-EDICAO-UNITARIA.md) rege a integração global e a entrega da primeira edição em volume único em 07/12/2026. Um editor responsável pelo todo; revisar, fundir e reordenar quando necessário; leitura linear e auditoria de conjunto antes do aceite. Preservar histórico e critérios D007–D009.
+
+## D011 — Editora independente
+A [Editora ZK Books](../Editora/README.md) é etapa final obrigatória; [D011](D011-REVISAO-EDITORIAL-INDEPENDENTE.md) reabre a edição de R8 por falhas de inteligibilidade relatadas na leitura. Leitura ingênua isolada, edição estrutural e de texto, cânone, regressão e revisão de prova independentes. Sem G9–G11 aprovados antes de parecer editorial e critérios prévios.
