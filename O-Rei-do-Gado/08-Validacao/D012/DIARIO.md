@@ -31,3 +31,7 @@
 - Próxima ação: reconstruir PDF A5 e EPUB a partir dos seis arquivos deste SHA, reabrir os formatos, conferir as larguras estreitas, sumário e paridade integral. Não publicá-los antes da aprovação do arquivo real. A limitação de leitura humana permanece no relatório, não em uma nota de rodapé do livro.
 
 - A última passagem de E5 nomeou a rodeada dos fardos entre as passagens que mais esfriavam o interesse, a mesma reação da leitura anterior. Condensei esse trecho sem mudar o destino dos seis fardos, a janela de Ivo, o erro de Lia, a diária ou o custo do trajeto: só o que leva à opção das duas pessoas permanece em cena. Corrigidos os créditos de Cavalcante e Forster conforme as publicações originais.
+
+## 08/12 — prova de publicação aprovada pela Editora
+
+E5, E6 e E8 fecharam seus escopos; conteúdo da consulta conferido e cotejo editorial terminado. E7 reconstruiu e reabriu ambos os formatos; a reexecução é byte a byte. [Provas, versão congelada e roteiro de reprodução](../../08-Edicao/D012/README.md). Arquivos privados salvos e verificados; resta a entrega no chat e, depois, só o aceite separado do proprietário e eventual nova direção autenticada no PR.
