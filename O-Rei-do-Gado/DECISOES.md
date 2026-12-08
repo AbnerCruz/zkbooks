@@ -12,3 +12,5 @@
 - D008 — 2026-12-07 — Orientação editorial da fiscalização: a prudência deve servir à competência e à ação; o encerramento atual é marco preparatório, não final da obra. Estender a jornada ficcional até patrimônio maduro, sem promessas de riqueza nem fatos inventados sobre casos reais. Preservar prosa, método e D007. Ver D008-ARCO-DE-FORMACAO.md.
 
 - D009 — 2026-12-07 — Qualidade literária como critério permanente de aceite: revisão integral, contrastes funcionais, voz e causalidade, pesquisa comparativa brasileira, preservação do conhecimento e crivo independente. Ver D009-QUALIDADE-LITERARIA.md.
+
+- D010 — 2026-12-07 — Proprietário exige primeira edição em volume único hoje e fiscalização da coerência global. Corrigir arquitetura incremental mediante mapa narrativo integral, editor único, reescrita/integração e leitura linear; preservar trabalho no histórico e critérios científicos. Ver D010-EDICAO-UNITARIA.md.
