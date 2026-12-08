@@ -74,7 +74,7 @@ Na primeira tentativa, Lia marcou a de trinta meses. Para ela, a palavra *vaca* 
 
 Lia passou o clipe para a segunda ficha. A data estava ali, sem depender de quanto a fêmea pesava, de como parecia ou de que palavra recebera na outra tabela. Na primeira, o espaço em branco não dizia se ela tinha parido.
 
-Cida devolveu a Lia as fichas de treino. No rascunho que levaria para casa, Lia já tinha posto uma pergunta para a próxima visita: como comparar o primeiro parto das duas? A primeira ficha já mostrava por que a pergunta não servia. Antes de estudar os registros do grupo que Raul acompanhara meses antes, ela precisaria saber o que estava escrito sobre cada vaca. Riscou a pergunta e escreveu embaixo: *perguntar a que grupo se refere a folha e em quais animais o parto foi registrado*.
+Lia voltou a olhar as fichas de treino. No rascunho que levaria para casa, Lia já tinha posto uma pergunta para a próxima visita: como comparar o primeiro parto das duas? A primeira ficha já mostrava por que a pergunta não servia. Antes de estudar os registros do grupo que Raul acompanhara meses antes, ela precisaria saber o que estava escrito sobre cada vaca. Riscou a pergunta e escreveu embaixo: *perguntar a que grupo se refere a folha e em quais animais o parto foi registrado*.
 
 Raul apareceu na porta com a chave. Olhou para as fichas, depois para o relógio. Dava tempo de levar Lia até o ponto, como tinham combinado. Cida prendeu os cartões com o clipe. Antes de os devolver, perguntou se Lia queria que escrevesse a resposta certa no verso. Lia disse que não. Preferia guardar a primeira marca, a que fizera quando não sabia ainda o que a palavra escondia.
 
@@ -154,7 +154,7 @@ Lia quis saber o que poderia procurar nos registros durante a espera. Cida pôs 
 
 — E dessas crias, você já contaria alguma como substituta? — perguntou Cida.
 
-Lia voltou aos três números. Os dois vínculos com a mãe continuavam legíveis. O que faltava agora estava em outra coluna.
+Lia voltou às três linhas das desmamadas na folha de treino. Os dois vínculos com a mãe continuavam legíveis. O que faltava agora estava em outra coluna.
 
 — Do jeito que a gente inventou, eu não contaria nenhuma como reposição pronta. E não diria que vão ficar quatro. Deixaria as duas possibilidades na folha. Se as saídas se confirmarem, ficar menor por um tempo ainda é uma opção. Para pensar em ficar com uma cria, falta saber quem teria condição de cuidar dela até lá.
 
