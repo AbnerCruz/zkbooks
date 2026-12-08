@@ -28,27 +28,27 @@ Lia tinha acabado de escrever *casco*. Apertou a caneta com força e fez um risc
 
 — Depois eu perdi de vista.
 
-Raul pegou o próprio caderno e localizou o registro do dia anterior. Ele não se lembrava de ter visto a vaca andar daquela maneira. O papel também não dizia que ela andava bem. Naquele horário, do ponto em que tinham ficado sob a chuvinha, ninguém escrevera nada sobre a marcha dos animais. Havia, portanto, uma diferença entre uma coisa que aparecia pela primeira vez e uma coisa que começara naquela manhã. Lia escreveu as duas frases em linhas diferentes. A segunda não se encaixava mais no que sabia, e ela a riscou.
+Raul pegou o próprio caderno e localizou o registro do dia anterior. Não se lembrava de ter visto a vaca andar daquele jeito. Naquele horário, do ponto em que tinham ficado sob a chuvinha, ninguém anotara nada sobre a marcha dos animais. Lia escreveu duas linhas: *primeira vez que vimos*; *começou hoje*. Riscou a segunda.
 
 O telefone de Raul tocou. Era sobre um serviço que ele tinha marcado para a tarde, num lugar de onde não voltaria depressa. Ele ouviu, olhou o relógio e disse que precisaria remarcar. Podia ter pedido a Lia que ficasse mais tempo, pensou ela. Por um instante, até quis que pedisse. Depois reparou que ele nem fez a pergunta. Ela estava ali por causa de um convite, com hora de voltar, e o fato de ter visto primeiro não a tornava a pessoa capaz de assumir o resto.
 
-Na varanda, Cida tirou a folha de Lia debaixo de um copo d'água. Pediu que repetisse o que tinha visto, sem ler o primeiro risco. Enquanto Lia falava, Raul procurou no telefone o contato da veterinária que já atendia a propriedade. Descreveu a mudança e combinou o atendimento com ela. Terminada a ligação, escreveu o compromisso na agenda que carregava no bolso. Não fez de conta que telefonar encerrava o assunto.
+Na varanda, Cida tirou a folha de Lia debaixo de um copo d'água. Pediu que repetisse o que tinha visto, sem ler o primeiro risco. Enquanto Lia falava, Raul procurou no telefone o contato da veterinária que já atendia a propriedade. Descreveu a mudança e combinou o atendimento com ela. Terminada a ligação, escreveu o compromisso na agenda que carregava no bolso.
 
 — Ponho o nome de quem viu? — perguntou Lia.
 
-Cida confirmou e acrescentou o horário aproximado. Na linha seguinte, anotou o que Raul tinha feito. Usava o mesmo caderno para marcar coisas muito diferentes, e por isso tinha o cuidado de não emendar uma à outra como se fossem simultâneas. Lia olhou para a própria folha. Tinha sobrado um pedaço da frase que ela andara treinando na cabeça desde que começara a visitar a propriedade: *eu saberia o que fazer*. Dobrou a folha antes que o vento a levasse.
+Cida confirmou e acrescentou o horário aproximado à observação. Na linha seguinte, anotou o que Raul tinha feito. Lia olhou para a própria folha. Tinha sobrado um pedaço da frase que ela andara treinando na cabeça desde que começara a visitar a propriedade: *eu saberia o que fazer*. Dobrou a folha antes que o vento a levasse.
 
 — Você vai querer que eu te avise como ficou? — perguntou Raul.
 
-Lia quis. Não quis que prometesse mandar na mesma hora nem que comunicasse a ela algo que ainda não pudesse dizer. Combinaram falar na visita seguinte, se conseguissem acertar outra data. Cida ficou com o registro da operação. Lia levou o seu rascunho. Quando Raul a deixou no ponto combinado, ela ainda tinha algum tempo antes do trabalho. Sentou-se num banco e abriu a folha de novo. Desta vez, ao lado de *casco*, escreveu o que tinha deixado o caso em aberto: *vi uma mudança; não vi a causa*.
+Lia quis. Deixaram a conversa para a visita seguinte, se conseguissem acertar outra data. Cida ficou com o registro da operação. Lia levou o seu rascunho. Quando Raul a deixou no ponto combinado, ela ainda tinha algum tempo antes do trabalho. Sentou-se num banco e abriu a folha de novo. Ao lado de *casco*, escreveu: *vi uma mudança; não vi a causa*.
 
 Na bolsa, Lia pôs o papel com as datas possíveis para a próxima conversa por cima do orçamento. Precisaria combinar a próxima folga antes de contar com ela.
 
 ## 6A. Antes de dizer que serve
 
-No ponto onde Raul a deixara, Lia tirou da bolsa o papel com as datas possíveis. Queria ver se conseguia encaixar uma delas entre o trabalho e o dia em que prometera ajudar em casa. Debaixo da folha vieram duas fichas menores, presas uma à outra por um clipe. Cida as tinha posto ali um pouco antes, na varanda, enquanto Raul guardava a agenda no bolso e ia buscar a chave do carro.
+No ponto, Lia tirou da bolsa o papel com as datas possíveis. Queria encaixar uma delas entre o trabalho e o dia em que prometera ajudar em casa. Vieram junto duas fichas menores, presas por um clipe.
 
-Mais cedo, ainda na varanda, Lia estava incomodada com a palavra que riscara no caderno. Tinha visto a vaca erguer a pata e se adiantara ao que de fato sabia. Cida não voltou àquele animal. Puxou do fundo de uma gaveta um desenho de bovino feito num pedaço de papelão. O contorno tinha sido remendado com fita. A mão de quem o desenhara apertara tanto o lápis que era possível sentir, pelo lado de trás, a curva comprida da barriga.
+Pouco antes, na varanda, Lia ainda estava incomodada com a palavra riscada no caderno. Tinha visto a vaca erguer a pata e se adiantara ao que de fato sabia. Cida puxou do fundo de uma gaveta um desenho de bovino feito num pedaço de papelão. O contorno tinha sido remendado com fita. A mão de quem o desenhara apertara tanto o lápis que era possível sentir, pelo lado de trás, a curva comprida da barriga.
 
 — Eu achava que eram quatro estômagos — disse Lia.
 
@@ -74,15 +74,15 @@ Na primeira tentativa, Lia marcou a de trinta meses. Para ela, a palavra *vaca* 
 
 — O nome deste lado foi dado para contar por idade. Se você quiser saber se ela pariu, qual dos campos te conta isso?
 
-Lia passou o clipe para a segunda ficha. A data estava ali, sem depender de quanto a fêmea pesava, de como parecia ou de que palavra recebera na outra tabela. Na primeira, o que faltava era uma informação. O espaço vazio não dizia que ela nunca tinha parido. Menos ainda que alguma coisa estivesse errada.
+Lia passou o clipe para a segunda ficha. A data estava ali, sem depender de quanto a fêmea pesava, de como parecia ou de que palavra recebera na outra tabela. Na primeira, o espaço em branco não dizia se ela tinha parido.
 
-Cida tornou a empurrar para o lado dela o papel de treino, em que Lia já tinha feito uma lista rápida. Uma linha dizia que ela podia comparar o primeiro parto das duas. Era uma proposta para a visita seguinte: quando voltasse, queria aprender a ler os registros do grupo que Raul havia acompanhado meses antes. Lia riscou a frase e escreveu por cima: *perguntar a que grupo se refere a folha e em quais animais o parto foi registrado*. Em vez de duas fêmeas prontas para comparar, lhe sobraram uma data e um dado por conferir. Era menos do que achara que tinha no começo, mas ao menos não precisaria mudar a pergunta outra vez só porque o papel mudara de nome.
+Cida devolveu a Lia o papel de treino. Uma linha dizia que ela podia comparar o primeiro parto das duas. Era uma proposta para a visita seguinte: quando voltasse, queria aprender a ler os registros do grupo que Raul havia acompanhado meses antes. Lia riscou a frase e escreveu por cima: *perguntar a que grupo se refere a folha e em quais animais o parto foi registrado*.
 
 Raul apareceu na porta com a chave. Olhou para as fichas, depois para o relógio. Dava tempo de levar Lia até o ponto, como tinham combinado. Cida prendeu os cartões com o clipe. Antes de os devolver, perguntou se Lia queria que escrevesse a resposta certa no verso. Lia disse que não. Preferia guardar a primeira marca, a que fizera quando não sabia ainda o que a palavra escondia.
 
 No banco do ponto, com os papéis abertos no colo, ela examinou de novo aquela marca. Na primeira ficha ainda era vaca para a tabela que contava por idade. Na segunda, o primeiro parto continuava registrado, fosse qual fosse a palavra de outra planilha. Lia achou um canto onde anotar mais uma pergunta para Cida: *quando a gente abrir o caderno de verdade, que história esse campo foi feito para guardar?*
 
-Dobrou as fichas junto com as datas. Para a próxima visita, ainda teria de conseguir folga, confirmar a ida e a volta e ouvir dos dois o que poderia fazer ali. A folha tinha ficado mais útil sem lhe conceder nada disso.
+Dobrou as fichas junto com as datas. Para a próxima visita, ainda teria de conseguir folga, confirmar a ida e a volta e ouvir dos dois o que poderia fazer ali.
 
 ## 7. Do nascimento ao desmame
 
@@ -102,7 +102,7 @@ Cida levantou um dedo. Foi até o armário da cozinha, pegou duas canecas e deix
 
 — Se eu não sei de duas, não consigo chamar de quatro que não.
 
-Lia refez a linha. Quando terminou, parecia estranha de tão comprida para caber em dois números. Tinham observado seis prenhezes entre oito fêmeas com avaliação registrada. Tinham registros de oito entre as dez que entraram no grupo. Uma frase não substituía a outra. Cida podia dizer o que acontecera com as fichas sem decidir o que acontecera com os animais que não conseguia encontrar nelas.
+Lia refez a linha: seis prenhezes entre oito fêmeas com avaliação registrada. Logo abaixo, deixou outra: oito avaliações entre as dez que entraram no grupo. A primeira quase não coube no espaço que tinha deixado para o número.
 
 Raul entrou, tirou o boné e ficou de pé ao lado da cadeira, examinando uma anotação que tinha trazido do bolso. Era sobre um nascimento recente. Ele conseguia identificar a mãe, havia visto a cria viva e lembrava a data. Lia anotou os três fatos no papel de treino. Deixou espaço para outro campo. Já tinha visto gente escrever *garantido* numa lista de trabalho para algo que nem saíra do lugar de origem. Ali seria ainda mais estranho dar por concluído o que mal começara.
 
@@ -124,13 +124,13 @@ Numa visita, já com o calor mais brando, a folha de acompanhamento veio com uma
 
 Cida não tirou o nascimento da conta para deixar o total mais fácil. Também não fez daquele segundo papel, o sem identificação legível, outra morte, outro nascimento ou outra cria desaparecida. Lia escreveu *sem vínculo comprovado*. Viu que a morte, uma vez registrada, ocupava tão pouco espaço na folha quanto um risco de caneta. Demorou mais para conseguir continuar lendo do que para fazer o risco.
 
-Quando finalmente voltaram aos registros de desmame daquele grupo, várias folhas tinham sido viradas no calendário da cozinha. O bezerro que Lia vira deitar perto da mãe já tinha passado por meses de acompanhamento. Havia registro dele vivo no ponto em que deixou de mamar. Uma das crias que ela só conhecia pelo número ainda tinha informação a conferir. A folha não permitia fechar todas as linhas num único resultado, e ninguém apertou as duas pontas para que coubessem.
+Quando voltaram aos registros de desmame daquele grupo, já se tinham passado meses. Havia registro de que o bezerro que Lia vira deitar perto da mãe estava vivo quando deixou de mamar. De uma das crias que ela só conhecia pelo número, ainda faltava conferir a informação. O total ficou em aberto.
 
 Cida afastou o caderno da cria e trouxe o registro da venda de um lote anterior, que já tinha saído da propriedade. Era outro lote, não aquele que vinham acompanhando. O registro ainda mostrava um saldo em aberto. Dali não dava para confirmar se o dinheiro tinha entrado. Lia já tinha a boca aberta para perguntar quanto a venda rendera. Reconheceu a pergunta que vinha antes.
 
 — O que aconteceu até aqui?
 
-Raul puxou uma cadeira. Cida deixou ao lado do papel uma página em branco. Do lado de fora, ainda havia animais sob o cuidado de Raul, qualquer que fosse a resposta. Lia virou o caderno para uma folha nova.
+Raul puxou uma cadeira. Cida deixou ao lado do papel uma página em branco. Do lado de fora, ainda havia animais sob o cuidado de Raul.
 
 ## 7A. A linha que ficava
 
@@ -142,7 +142,7 @@ Lia olhou para o caderno da cria. Tinha acabado de aprender a esperar por um des
 
 — Vamos inventar uma conta antes de mexer numa de verdade.
 
-Na metade da folha, marcou seis riscos. Eram seis fêmeas que já tinham parido, de um rebanho que só existiria naquele papel. Duas poderiam sair no ciclo seguinte. A folha didática também trazia registros de três fêmeas desmamadas. Em duas delas, dava para conferir tanto o número da cria quanto o da mãe. Na terceira, faltava a ligação com a mãe. Nenhuma das três tinha uma avaliação que permitisse tratá-la como pronta para repor as mais velhas. Cida disse tudo isso enquanto fazia as marcas, para Lia não levar a folha para casa e confundi-la, depois, com uma página da fazenda.
+Na metade da folha, Cida marcou seis riscos. Eram seis fêmeas que já tinham parido, de um rebanho que só existiria naquele papel. Duas poderiam sair no ciclo seguinte. A folha de treino também trazia registros de três fêmeas desmamadas. Em duas delas, dava para conferir tanto o número da cria quanto o da mãe. Na terceira, faltava a ligação com a mãe. Nenhuma tinha avaliação que permitisse tratá-la como pronta para repor as mais velhas.
 
 Lia pôs aquelas duas crias no lugar das duas saídas e tornou a contar seis. Só viu que tinha feito uma troca quando Raul pegou a caneca e, ao erguê-la, deixou à mostra os dois riscos que ela havia tapado com o polegar.
 
@@ -150,7 +150,7 @@ Lia pôs aquelas duas crias no lugar das duas saídas e tornou a contar seis. S�
 
 Quatro. Lia escreveu a resposta embaixo, sem apagar o seis. As duas saídas, afinal, ainda eram só uma possibilidade. Se nenhuma acontecesse, continuariam seis entre aquelas mesmas fêmeas, com tudo o mais igual. E mesmo que decidisse manter duas crias mais novas na conta inventada, elas ainda estariam crescendo. Guardar duas a mais não repunha duas de imediato. Até que o papel pudesse mudar de coluna, alguém teria de cuidar de todas elas.
 
-Ela dobrou a folha ao meio, de modo a comparar as metades sem perder de vista os riscos. No lado em que mantinha alguma cria para possível reposição, escreveu *quem cuida quando aperta?* Não havia resposta sobre o período mais difícil, nem confirmação de espaço e alimento para manter as mais novas até que se pudesse avaliar o futuro delas. Do outro lado, deixou a possibilidade de o grupo ficar menor se as saídas se realizassem. Era uma opção, não uma ordem para tirar animal algum, e também não eliminava o trabalho com os que já estavam sob cuidado. A diferença custava mais do que cabia na subtração.
+Ela dobrou a folha ao meio, de modo a comparar as metades sem perder de vista os riscos. No lado em que mantinha alguma cria para possível reposição, escreveu *quem cuida quando aperta?* Não havia resposta sobre o período mais difícil, nem confirmação de espaço e alimento para manter as mais novas até que se pudesse avaliar o futuro delas. Do outro lado, deixou a possibilidade de o grupo ficar menor se as saídas se realizassem. Ainda teria de prever o cuidado das fêmeas que ficassem.
 
 Do meio das folhas de treino, Cida tirou dois recortes que usava como exemplo. Na mesma edição da mesma avaliação, a coluna de peso ao sobreano, uma medida de crescimento de animais jovens definida naquela avaliação, trazia dois números: mais quatro quilos para um reprodutor, mais um para outro. No título, Lia encontrou as letras DEP: diferença esperada na progênie. Progênie queria dizer descendentes. Leu primeiro os números, depois o resto. A coluna era uma estimativa de diferença esperada na média das crias, naquela característica e naquela base de comparação. Lia já ia escrever que cada cria do primeiro teria três quilos a mais. Em vez disso, anotou que a diferença *entre as estimativas* era de três quilos. Não era peso garantido para cria alguma. Nem os papéis diziam se haveria cria, nem aquele número respondia quem cuidaria de uma fêmea a mais quando o alimento apertasse.
 
@@ -160,4 +160,4 @@ Lia ouviu a pergunta como se fosse mais uma linha para acertar. Só depois perce
 
 — Do jeito que a gente inventou, eu não contaria nenhuma como reposição pronta. E não diria que vão ficar quatro. Deixaria as duas possibilidades na folha. Se as saídas se confirmarem, ficar menor por um tempo ainda é uma opção. Para pensar em ficar com uma cria, falta saber quem teria condição de cuidar dela até lá.
 
-Ela não passou nada para os registros de Cida. Na dobra, marcando o fim do exercício, escreveu *possível não é feito*. À esquerda ainda estava o papel da venda antiga, o que só comprovava até onde o registro chegava. Ao olhar para ele de novo, Lia notou a mesma tentação: completar com o futuro uma linha que, por enquanto, só podia contar o passado.
+Lia escreveu na dobra: *confirmar as duas saídas*. Guardou o exercício à parte dos registros de Cida. À esquerda, o papel da venda antiga ainda não dizia se o dinheiro entrara.
