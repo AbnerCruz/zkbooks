@@ -18,7 +18,7 @@ Cida procurou entre os papéis. Não encontrou o registro que precisava.
 
 — Eu sei que saiu. O dinheiro eu ainda não consegui conferir.
 
-Raul ergueu o telefone de novo. Tinha escrito uma resposta ao comprador para a manhã seguinte. Não apertara enviar.
+Raul ergueu o telefone de novo. Tinha escrito ao comprador que podia mandar buscar os animais na manhã seguinte. Ainda não enviara a mensagem.
 
 Lia sabia o bastante para não chamar aquele risco de dívida. Também não era dinheiro que ela pudesse ver. Em seu próprio caderno, na folha que levava para a fazenda e trazia de volta para casa, anotou apenas a data da conversa. Antes de escrever “venda”, parou.
 
@@ -56,7 +56,7 @@ Lia chegou na hora combinada para olhar os cadernos, depois de organizar o deslo
 
 Lia procurou a curva marcada pela água. No desenho, a distância até ela cabia no espaço entre duas unhas. Quando o caminho ficara ruim, aquela distância ocupara quase uma manhã na vida de Raul. Ela não podia dizer como seria da próxima vez.
 
-Cida trouxe dois cadernos. Um era o de anotar o que havia. O outro, o que entrava e saía do caixa. Raul começou pelo primeiro. Disse que a cria retida valia alguma coisa, ainda que ele não tivesse decidido vendê-la. Cida concordou. Depois abriu o segundo. Lia viu os lugares onde já havia pagamento feito e os lugares onde ainda não havia confirmação. O risco na folha antiga não desaparecera só porque agora falavam de aumento.
+Cida trouxe dois cadernos. Um era o de anotar o que havia. O outro, o que entrava e saía do caixa. Raul começou pelo primeiro. Disse que a cria retida valia alguma coisa, ainda que ele não tivesse decidido vendê-la. Cida concordou. Cida abriu o segundo e, ali à mesa, mostrou a Lia onde marcava pagamento feito e onde deixava em aberto o que ainda não tinha conferido. O risco na folha antiga não desaparecera só porque agora falavam de aumento.
 
 — O que entra aqui, se ela continuar onde está? — Lia perguntou.
 
@@ -94,7 +94,7 @@ Nas duas colunas Lia começou com cento e oitenta no caixa. No dia oito venciam 
 
 Cida pousou o dedo no dia doze. Lia voltou ao vencimento do dia oito. Na proposta que pagava mais tarde, sobravam trinta depois da primeira conta. No dia doze teria de pagar cento e trinta. Faltavam cem antes de qualquer dinheiro da venda chegar. Raul bateu de leve no bolso onde vinha guardando o desenho do lugar a mais. Só voltaria a olhá-lo quando tivesse com quem contar no período ruim e dinheiro antes da nova despesa.
 
-Lia deixou o quadrado do dia vinte e quatro em branco. Fechar a conta, naquele dia, seria confirmar que o dinheiro aparecera e que pertencia ao lote anotado. No caderno de Raul, a marca da venda antiga continuava no mesmo lugar.
+Lia manteve o dia vinte e quatro na previsão, mas deixou vazio o quadrinho do recebimento. Se fosse uma venda de verdade, só o preencheria depois de conferir a entrada e de saber a que lote ela pertencia. No caderno de Raul, a marca da venda antiga continuava no mesmo lugar.
 
 [As duas propostas e o calendário completo](APENDICE-CENAS-DE-CALCULO.md#duas-propostas-em-datas-diferentes)
 
@@ -106,7 +106,7 @@ Cida estava lendo em voz baixa um trecho escrito por Raul. Ele pusera ali, ao la
 
 — A de amanhã ficou sem resposta — disse Cida.
 
-Raul olhou a anotação. Ainda não tinha quem o cobrisse. Pegou o telefone para avisar que podia deixar a visita para outro dia. Lia viu qual mensagem escolheu mandar primeiro.
+Raul olhou a anotação. Ainda não tinha quem o cobrisse. Pegou o telefone para adiar o compromisso que tinha fora da fazenda na manhã seguinte. Lia viu Raul enviar o recado antes de voltar à lista dos animais.
 
 Cida aceitou ficar com as folhas na mesa e anotar as respostas que chegassem. Quando Raul mencionou que assim ela poderia dar por resolvida a manhã, Cida fechou o caderno devagar.
 
@@ -116,7 +116,7 @@ Raul ficou com a boca entreaberta. Tinha contado com mais. No caderno, a manhã 
 
 Lia desdobrou a folha que tinha trazido de casa. No espaço destinado ao lugar não havia endereço. Naquele reservado a quem pudesse cobrir sua ausência, não havia nome.
 
-Na folha do primeiro animal, escreveu onde antes deixara só traços: não ia assumir a guarda naquele prazo. A decisão a entristeceu mais do que esperava. Havia manhãs em que ela só suportara a volta do trabalho porque, na janela do ônibus, vira os terrenos clareando e conseguira pensar que algum dia atravessaria uma porteira sem pedir a ninguém. Queria isso ainda.
+Na folha do primeiro animal, escreveu onde antes deixara só traços: não ia assumir a guarda de um animal sem lugar e sem alguém que pudesse substituí-la. A decisão a entristeceu mais do que esperava. Havia manhãs em que ela só suportara a volta do trabalho porque, na janela do ônibus, vira os terrenos clareando e conseguira pensar que algum dia atravessaria uma porteira sem pedir a ninguém. Queria isso ainda.
 
 Raul voltou do terreiro. Tinha adiado a própria saída. Continuaria responsável pelos animais e procuraria nova combinação antes de se ausentar. Cida pôs a resposta dele, com suas próprias palavras, no caderno. Quando Lia lhe mostrou a frase escrita na folha antiga, Raul demorou a ler. Depois devolveu a folha sem dobrá-la.
 
@@ -135,4 +135,4 @@ Abriu o caderno da fazenda. Riscou “amanhã” no recado e copiou da margem a 
 
 Cida leu de novo e abriu o caderno na página indicada. Prendeu o recado ali, com a fita que já marcava o lugar. Lia esperou que ela erguesse os olhos. Cida fez que sim, ainda com o dedo em cima do dia.
 
-Lia guardou a folha antiga no próprio caderno. No ponto, tirou-a outra vez. No verso escreveu o nome da associação. De manhã cedo, no sábado, sabia onde encontrar as pessoas que acertavam entregas.
+Lia guardou a folha antiga no próprio caderno. No ponto, tirou-a outra vez. No verso escreveu o nome da associação. No pátio, aos sábados, via gente combinar o recebimento de cargas. Já sabia organizar pedidos na fábrica. Queria perguntar se alguma criação precisava desse tipo de ajuda.

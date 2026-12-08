@@ -108,7 +108,7 @@ Cida se dispôs a olhar o exercício numa manhã em que apresentaria a Raul os r
 
 — Não acho — disse ela. — Acho que pode não ter. Ou ter e não me trazer dinheiro quando eu precisar.
 
-Raul fez que sim, já de pé. A ideia lhe pareceu menos absurda depois que ele saiu sem responder que tudo ficaria bem.
+Raul fez que sim, já de pé. Lia tinha esperado que ele dissesse que tudo acabaria dando certo. Ele saiu sem dizer, e ela voltou à folha.
 
 Cida olhou o mês que vinha depois da suposta compra. Lia deixara em branco uma tarde que havia marcado, na própria agenda, como descanso. As duas coisas não pareciam relacionadas até Cida perguntar quem faria a cobertura nesse dia. Lia disse que faria, já que não estaria trabalhando.
 

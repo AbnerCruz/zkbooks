@@ -4,7 +4,7 @@
 
 ## 6. O que mudou hoje
 
-Da última vez que olhara para o caderno, Lia tinha conseguido fazer a conta fechar. Bastara pôr um número na casa das entradas, no mês em que imaginava vender a cria. Quando riscou esse número, ficaram a despesa e a pergunta sobre quem estaria lá no dia em que ela não pudesse ir. Na visita combinada com Raul, levou as duas versões. Dobrou a mais bonita para dentro.
+Num dos rascunhos da conta, Lia tinha conseguido fazer o mês fechar. Bastara pôr um número na casa das entradas, no mês em que imaginava vender a cria. Quando riscou esse número, ficaram a despesa e a pergunta sobre quem estaria lá no dia em que ela não pudesse ir. Na visita combinada com Raul, levou as duas versões. Dobrou a mais bonita para dentro.
 
 Na véspera, Raul oferecera uma carona em vez da ida a pé que Lia tinha conferido. Ela só mudou o combinado quando os dois acertaram o ponto e a volta antes do horário de trabalho. De manhã, ele a esperava lá. No banco de trás havia um casaco de chuva e uma caixa vazia. Ele afastou a caixa com o cotovelo para ela pôr a bolsa.
 
@@ -64,7 +64,7 @@ Cida ficou com o dedo no papelão.
 
 — Você sabe que o viu mastigar naquele intervalo. Eu posso te mostrar o que acontece neste desenho. Não posso usar o desenho para dizer o que aconteceu dentro daquele animal.
 
-Lia tentou escrever a pergunta de outro jeito. Queria comparar o pasto que o lote encontrava em duas épocas, mas a anotação que tinha feito vinha de uma observação só. Pôs data, lugar e duração aproximada na primeira linha. Na de baixo, escreveu: *o que teria de observar em outro dia para comparar?* Deixou a resposta em branco. Não precisaria levar mais nada da varanda além da folha.
+Lia baixou os olhos para a própria folha. Também tinha escrito que o pasto estava diferente, embora só o tivesse observado daquele ponto, naquela manhã. Para comparar duas épocas, teria de voltar. Pôs data, lugar e duração aproximada na primeira linha. Na de baixo, escreveu: *o que teria de observar em outro dia para comparar?* Deixou a resposta em branco. O desenho podia ficar com Cida.
 
 Foi quando Cida pegou as duas fichas. Avisou que tinha inventado ambas para fazer uma demonstração. Não correspondiam à fêmea da mancha no focinho, nem a qualquer animal da propriedade. Na primeira, a fêmea tinha trinta meses. Um campo de uma tabela de abate classificava-a como vaca pela idade. O registro de parto, na outra metade da mesma folha, estava vazio. Na segunda, a fêmea era mais nova e já havia uma data de primeiro parto registrada. A pergunta impressa abaixo das duas histórias era simples: *de qual delas você consegue afirmar que houve um primeiro parto?*
 
@@ -74,7 +74,7 @@ Na primeira tentativa, Lia marcou a de trinta meses. Para ela, a palavra *vaca* 
 
 Lia passou o clipe para a segunda ficha. A data estava ali, sem depender de quanto a fêmea pesava, de como parecia ou de que palavra recebera na outra tabela. Na primeira, o espaço em branco não dizia se ela tinha parido.
 
-Cida devolveu a Lia o papel de treino. Uma linha dizia que ela podia comparar o primeiro parto das duas. Era uma proposta para a visita seguinte: quando voltasse, queria aprender a ler os registros do grupo que Raul havia acompanhado meses antes. Lia riscou a frase e escreveu por cima: *perguntar a que grupo se refere a folha e em quais animais o parto foi registrado*.
+Cida devolveu a Lia as fichas de treino. No rascunho que levaria para casa, Lia já tinha posto uma pergunta para a próxima visita: como comparar o primeiro parto das duas? A primeira ficha já mostrava por que a pergunta não servia. Antes de estudar os registros do grupo que Raul acompanhara meses antes, ela precisaria saber o que estava escrito sobre cada vaca. Riscou a pergunta e escreveu embaixo: *perguntar a que grupo se refere a folha e em quais animais o parto foi registrado*.
 
 Raul apareceu na porta com a chave. Olhou para as fichas, depois para o relógio. Dava tempo de levar Lia até o ponto, como tinham combinado. Cida prendeu os cartões com o clipe. Antes de os devolver, perguntou se Lia queria que escrevesse a resposta certa no verso. Lia disse que não. Preferia guardar a primeira marca, a que fizera quando não sabia ainda o que a palavra escondia.
 
@@ -142,7 +142,7 @@ Lia olhou para o caderno da cria. Tinha acabado de aprender a esperar por um des
 
 Na metade da folha, Cida marcou seis riscos. Eram seis fêmeas que já tinham parido, de um rebanho que só existiria naquele papel. Duas poderiam sair no ciclo seguinte. A folha de treino também trazia registros de três fêmeas desmamadas. Em duas delas, dava para conferir tanto o número da cria quanto o da mãe. Na terceira, faltava a ligação com a mãe. Nenhuma tinha avaliação que permitisse tratá-la como pronta para repor as mais velhas.
 
-Lia pôs aquelas duas crias no lugar das duas saídas e tornou a contar seis. Só viu que tinha feito uma troca quando Raul pegou a caneca e, ao erguê-la, deixou à mostra os dois riscos que ela havia tapado com o polegar.
+Lia pôs aquelas duas crias no lugar das duas saídas e tornou a contar seis. Raul apontou os dois riscos que Lia tinha coberto com o polegar. Ela afastou a mão e viu que tinha trocado duas fêmeas de hoje por duas que ainda estavam crescendo.
 
 — Se as duas saírem e nenhuma reposição acontecer ainda, quantas das seis de hoje ficam? — ele perguntou.
 
@@ -150,11 +150,11 @@ Quatro. Lia escreveu a resposta embaixo, sem apagar o seis. As duas saídas, afi
 
 Ela dobrou a folha ao meio, de modo a comparar as metades sem perder de vista os riscos. No lado em que mantinha alguma cria para possível reposição, escreveu *quem cuida quando aperta?* Não havia resposta sobre o período mais difícil, nem confirmação de espaço e alimento para manter as mais novas até que se pudesse avaliar o futuro delas. Do outro lado, deixou a possibilidade de o grupo ficar menor se as saídas se realizassem. Ainda teria de prever o cuidado das fêmeas que ficassem.
 
-Do meio das folhas de treino, Cida tirou dois recortes que usava como exemplo. Na mesma edição da mesma avaliação, a coluna de peso ao sobreano, uma medida de crescimento de animais jovens definida naquela avaliação, trazia dois números: mais quatro quilos para um reprodutor, mais um para outro. No título, Lia encontrou as letras DEP: diferença esperada na progênie. Progênie queria dizer descendentes. Leu primeiro os números, depois o resto. A coluna era uma estimativa de diferença esperada na média das crias, naquela característica e naquela base de comparação. Lia já ia escrever que cada cria do primeiro teria três quilos a mais. Em vez disso, anotou que a diferença *entre as estimativas* era de três quilos. Não era peso garantido para cria alguma. Nem os papéis diziam se haveria cria, nem aquele número respondia quem cuidaria de uma fêmea a mais quando o alimento apertasse.
+Lia quis saber o que poderia procurar nos registros durante a espera. Cida pôs na mesa dois recortes de avaliação de reprodutores. Na mesma edição da mesma avaliação, a coluna de peso ao sobreano, uma medida de crescimento de animais jovens definida naquela avaliação, trazia dois números: mais quatro quilos para um reprodutor, mais um para outro. No título, Lia encontrou as letras DEP: diferença esperada na progênie. Progênie queria dizer descendentes. Leu primeiro os números, depois o resto. A coluna era uma estimativa de diferença esperada na média das crias, naquela característica e naquela base de comparação. Lia já ia escrever que cada cria do primeiro teria três quilos a mais. Em vez disso, anotou que a diferença *entre as estimativas* era de três quilos. Não era peso garantido para cria alguma. Nem os papéis diziam se haveria cria, nem aquele número respondia quem cuidaria de uma fêmea a mais quando o alimento apertasse.
 
-— Então você não escolheria nenhuma? — perguntou Cida.
+— E dessas crias, você já contaria alguma como substituta? — perguntou Cida.
 
-Lia ouviu a pergunta como se fosse mais uma linha para acertar. Só depois percebeu que Cida queria saber se ela esperaria pelos dados ou se já tinha escolhido um dos caminhos.
+Lia voltou aos três números. Os dois vínculos com a mãe continuavam legíveis. O que faltava agora estava em outra coluna.
 
 — Do jeito que a gente inventou, eu não contaria nenhuma como reposição pronta. E não diria que vão ficar quatro. Deixaria as duas possibilidades na folha. Se as saídas se confirmarem, ficar menor por um tempo ainda é uma opção. Para pensar em ficar com uma cria, falta saber quem teria condição de cuidar dela até lá.
 

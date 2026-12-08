@@ -664,3 +664,7 @@ A narrativa de 28 capítulos não foi estendida. Atualizamos os doze domínios n
 ## 2026-12-08, Brasília — D011, volta da revisão editorial
 
 [E8 leu a narrativa integral e E6 refez 28 contas, registro do crivo](08-Validacao/D011/MAPA-E-REVISAO-DE-CORPO.md#primeiro-crivo-da-edição-integrada). Corrigidos sujeito do pagamento na cena com Doralice, turno atual de Lia e futura mudança de setor, relação do irmão, localização do aviso de cancelamento e sequência de frete/crédito no fecho. Leitura isolada linear ainda parcial. Manter a conferência de corpo, Consulta e navegação antes da exportação; não exportar automaticamente após uma checagem de mesa.
+
+## 2026-12-08, Brasília — D011, primeira leitura inteira sem pistas
+
+[Leitura sequencial e retorno ao corpo](08-Validacao/D011/LEITURA-LINEAR-E-EMENDAS.md), com escopo de 28 capítulos, cinco interpostos, guia e exercício de papel resolvido sem respostas. Emendas de clareza aplicadas à continuação; preservados cálculos, marcos principais e final. O novo texto precisa de novo leitor e última conferência técnica. [Caminho das provas](08-Validacao/D011/PREPARACAO-DAS-PROVAS.md) verificado até a montagem do Markdown: sem PDF/EPUB ou aceite editorial ainda.
