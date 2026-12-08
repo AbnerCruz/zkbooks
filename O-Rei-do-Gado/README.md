@@ -1,5 +1,10 @@
 # O Rei do Gado — fundação aprovada
 
+## Estado editorial vigente — D013
+
+D012 foi entregue para leitura e preservada. A aceitação foi reaberta. A [diretriz D013](D013-EDICAO-CAUSAL-E-SEM-REGRESSOES.md) e o [protocolo editorial](../Editora/PROTOCOLO-EDITORIAL.md) governam a revisão. Consulte o [diário](08-Validacao/D013/DIARIO.md) e a [matriz atual](08-Validacao/D013/MATRIZ-E-RAZAO.md) antes de usar qualquer registro anterior. O restante deste arquivo preserva o contexto histórico. O destino previsto é WeBook, sem publicação autorizada.
+
+
 Aprovado pelo leitor em 2026-12-07. Título provisório. Obra humanista de formação pecuária, econômica, social e intelectual, do zero absoluto à capacidade de administrar e perpetuar um grande patrimônio. Não promete enriquecimento nem substitui experiência prática ou profissionais habilitados.
 
 ## Princípio soberano: a cozinha, não o livro de receitas
@@ -40,4 +45,4 @@ Literatura 120; pedagogia 100; histórias pecuárias 200; ciência agropecuária
 Git não representa diretórios vazios; materializar cada área quando houver conteúdo útil. Preservar todo conteúdo anterior do repositório. Não publicar dados pessoais ou financeiros do leitor: repositório público. Registrar por sessão fontes, consultas, resultados, limites, pendências e próximo passo. O GitHub é a memória externa verificável, não prova automática de veracidade.
 
 ## Estado
-Fundação iniciada; pesquisa literária inicial em curso. Nenhum capítulo escrito; nenhuma conclusão definitiva. Não há execução autônoma contínua implícita.
+**R8 integral, devolvida à Editora após a leitura do proprietário.** A [prova D011 de 315 páginas e EPUB](08-Edicao/D011/README.md) está em revisão, com leitura linear independente e verificações de formato. O trabalho começou pela [abertura reescrita e leituras sem contexto prévio](08-Validacao/D011/ABERTURA-E-LEITURAS.md). **Prova histórica de 28 capítulos:** [manuscrito](07-Manuscrito/00-COMO-LER.md), [prova da edição de 314 páginas/EPUB](08-Edicao/D010/README.md#r8--primeira-edição-completa-em-revisão-consolidada) e [parecer focal R6](08-Validacao/R6-PARECER-FOCAL-DA-CANDIDATA.md). A R8 incorpora os seis reparos R6/R7 à consulta, no mesmo volume. A [matriz](MATRIZ-D007-COBERTURA.md) separa testes, evidência e limites; o [acervo unificado](04-Acervo/INDICE-CANONICO-D007.md#ingressos-r10) tem 167 identidades catalogadas, não são leituras completas nem meta atingida. A integração atual é no [PR de pesquisa #3](https://github.com/AbnerCruz/zkbooks/pull/3); G1–G8 têm aceite no recorte inicial e G9–G11 integrais não estão aprovados. Revisão de mesa e leitura em aplicativo de laboratório não são validação com leitores, em celular físico ou no campo.

@@ -1,0 +1,39 @@
+# D007 | Ampliação candidata da mesma edição
+**Recorte preparatório registrado.** A decisão de Lia não adquirir vale ao fim de C10, não no fim da edição integral: [D008 em execução](ARQUITETURA-D008-EM-EXECUCAO.md).
+
+**Em avaliação**, não altera fatos do manuscrito, não aprova G8 integral, não fecha G9–G11. Preservar Lia, Raul, Cida, a guarda de Raul e a decisão de Lia ainda não adquirir. A expansão ensina conceitos/aplicações e escala sem dar ao iniciante patrimônio por elipse. A folha refeita em C2, o anúncio que não conferia acesso em C3 e a diferença entre os lotes de C8 reaparecem como registros; a sequência não vira aulas isoladas.
+
+## Três patamares e pelo menos duas alternativas
+- **P1, uma cabeça em ensaio, capítulos 1–5 e candidato 4A.** Lia ainda está no zero; compara leitura/observação possível e adiar, ou só considerar guarda se terra, tempo, caixa e retaguarda forem demonstrados. Um ciclo sem cria continua em papel, não atribuído à experiência dela. 4A retoma C4, mostra que passagem e água/forragem podem falhar em épocas diferentes e deixa as obrigações no calendário de C5. Croqui e regra de fonte **não** validam o terreno anunciado.
+- **P2, pequeno rebanho que já existe, capítulos 6–8 e candidato 6A.** Raul/Cida abrem fichas autorizadas, sem tornar Lia tratadora. 6A recebe a diferença entre observar e diagnosticar e entrega a C7 categorias, identificação, período e diferenças de registro. C7 dá passagem suficiente entre registros reprodutivos e desmame; outras coortes só entram como históricos identificados. Rotas: manter com cobertura e avaliar retenção, ou mudar fase/reduzir novos compromissos preservando dever. C8 pode conciliar venda ou deixar pendência datada; não confundir o lote em negociação com o anterior.
+- **P3, operação madura como contraste documentado e ensaio, capítulos 9–10 e candidato 9A.** A decisão atual de Raul tem consequência em outro fechamento; registros anteriores tornam sazonalidade, compromisso e reinvestimento visíveis. O cenário maduro usa dados fictícios marcados para comparar capacidade incremental, autoridade, capital de giro e escolha de sucessão. Não é salto patrimonial do pequeno lote. Rotas: manter e melhorar cobertura, expandir em etapas verificáveis, ou reduzir/encerrar um compromisso com destino e cuidado preservados. C10 recebe papéis e aceites; mudança na gestão não transfere propriedade.
+
+## Encaixes por competência
+Cada linha precisa de cena/decisão e ficha que ensine certa ação segura, verificação e contraexemplo. Fonte em recorte não é capacidade ensinada, bancada interna não é leitor.
+
+| # | Encaixe e exercício nesta edição | Fonte e condição ainda aberta |
+|---|---|---|
+| 1 | C1–3/C10, perguntar, ouvir recusa e distinguir ajuda de incumbência. Cartão sem transporte/sem canal. | [A](../03-Investigacao-Pecuaria/D007-A-INGRESSO-RELACOES-CAPITAL.md) e [práticas 01](../03-Investigacao-Pecuaria/D007-PRATICAS-DE-MESA-01.md); acesso efetivo de iniciante e risco de exploração a aprofundar. |
+| 2 | C5, orçamento pessoal por datas e alternativas: aula sem taxa, trabalho extra realmente disponível, adiar, ou proposta com custo e liberação verificáveis. | [A](../03-Investigacao-Pecuaria/D007-A-INGRESSO-RELACOES-CAPITAL.md); modalidades oficiais e contraste de recusa/liberação ainda exigem recortes. |
+| 3 | C3/C4/4A, comparar croquis e origem do uso; água, cercas, solo, sombra, erosão, responsável por cada condição. | [B](../03-Investigacao-Pecuaria/D007-B-TERRA-ESTRUTURA-NUTRICAO.md), [E](../03-Investigacao-Pecuaria/D007-E-BRASIL-SC-REGISTROS-E-HISTORIAS.md); conservação e estruturas por contexto sem dimensão universal. |
+| 4 | C6/6A, figura funcional, registro e avaliação acompanhada. Caso de observação autorizada que não concede manejo. | [C](../03-Investigacao-Pecuaria/D007-C-BIOLOGIA-REPRODUCAO-GENETICA.md), [práticas 02](../03-Investigacao-Pecuaria/D007-PRATICAS-DE-MESA-02.md); anatomia locomotora/reprodutiva e adaptação/seleção ainda incompletas. |
+| 5 | 4A/C7, calcular massa seca e orçamento pela janela, contrastar qualidade e água. | [B](../03-Investigacao-Pecuaria/D007-B-TERRA-ESTRUTURA-NUTRICAO.md); exigência por fase, categorias e minerais/forragem local sem prescrição ainda faltam. |
+| 6 | C7, reconstruir dados de exposição/cria e ler comparação de genética dentro da base; contrastar manter/repor/adiar com assistência. | [C](../03-Investigacao-Pecuaria/D007-C-BIOLOGIA-REPRODUCAO-GENETICA.md) e [perdas](../03-Investigacao-Pecuaria/CICLO-016-PERDAS-ENTRE-NASCIMENTO-E-DESMAME.md); ciclo/aptidão, opções e colostro/desmama precisam de evidência focal; sem intervenção de leigo. |
+| 7 | 6A/C7, registro preventivo com origem/data/responsáveis; contrastar nova guarda indeterminada com dever anterior que continua. | [práticas 02](../03-Investigacao-Pecuaria/D007-PRATICAS-DE-MESA-02.md); variabilidade de programas, parasitas/urgências e validação aplicada por profissional permanecem abertas. |
+| 8 | C5/C8/9A, custo, operação distinta por fase, equilíbrio por unidade vendida e lacuna antes do dia de pagamento. | [D](../03-Investigacao-Pecuaria/D007-D-ECONOMIA-MERCADO-ESCALA.md), [intramês](../03-Investigacao-Pecuaria/D007-D-CAIXA-DENTRO-DO-MES.md); custos por fase/estoque e capital de giro com fonte e gabarito a completar. |
+| 9 | C8, duas ofertas com bases/prazos, identificação/deduções e conciliação; outro caso troca comprador/destino sem inventar posse. | [intramês](../03-Investigacao-Pecuaria/D007-D-CAIXA-DENTRO-DO-MES.md) e [mercado](../03-Investigacao-Pecuaria/CICLO-014-REGISTRO-MERCADO-CONTINUIDADE.md); evidência atual de canais e verificação por contexto. |
+| 10 | C9/9A/C10, limitações de escala, operação antes do patrimônio, substituir sem transferir título, concentração/compradores e contingência. | [práticas 02](../03-Investigacao-Pecuaria/D007-PRATICAS-DE-MESA-02.md), [D](../03-Investigacao-Pecuaria/D007-D-ECONOMIA-MERCADO-ESCALA.md); faltam contrapontos atuais de diversificação, proteção legítima e sucessão. |
+| 11 | C3/4A/6A/C8, caso misto: documento fiscal, condição sanitária/trânsito, poder de ceder, água, ambiente e finalidade. | [E](../03-Investigacao-Pecuaria/D007-E-BRASIL-SC-REGISTROS-E-HISTORIAS.md); regras e datas por operação ainda em conferência. |
+| 12 | Apêndice e cenas contrastantes C2/C7/C9–10: cronologia, autonomia, ajuda e resultado distinguido de intenção. | [E](../03-Investigacao-Pecuaria/D007-E-BRASIL-SC-REGISTROS-E-HISTORIAS.md) e [transições](../03-Investigacao-Pecuaria/CICLO-015-TRANSICOES-E-FORMACAO.md); não fabricar início sem recursos ou fim de todo negócio, buscar alternativas com fontes independentes. |
+
+Calendário: semanas de ingresso e caixa não são o relógio reprodutivo; manter identificação, meses e cortes de registros explícitos. Um período de expansão exige mais de um fechamento, não um diálogo de transformação automática. 4A termina com datas/croqui, não com licença; 6A termina com registro e pergunta, não com diagnóstico; 9A termina com dados e papéis pendentes, não com enriquecimento. Critérios de [revisão](CRITERIOS-DA-REVISAO.md) valem; adequações externas não realizadas não podem ser alegadas. Estado dos materiais e limites no [mapa D007](../MATRIZ-D007-COBERTURA.md).
+
+## Revisão delimitada desta rodada
+
+| Cena incorporada após revisão independente | Bloqueio para a competência integral |
+|---|---|
+| 4A — alternativas de acesso, ponto de água e época crítica | Estrutura e conservação por contexto; exigências e manejo do pasto. |
+| 6A — anatomia digestiva inicial, categoria e histórico de parto | Anatomia locomotora e reprodutiva, seleção acompanhada e prevenção por situação. |
+| 9A — unidade, caixa por datas e dever antes da entrega | Contrapontos documentados de escala, sucessão e riscos; regimes atuais por operação. |
+
+Aceite editorial apenas dessas três inserções, não G8 integral nem validação aplicada.

@@ -1,0 +1,42 @@
+# D009 — Cobertura editorial
+
+Diretriz vinculante: [texto na main](https://github.com/AbnerCruz/zkbooks/blob/660b4782bbefdbdff43decf07c0dbaf3517b3297/O-Rei-do-Gado/D009-QUALIDADE-LITERARIA.md) e [comentário do proprietário](https://github.com/AbnerCruz/zkbooks/pull/3#issuecomment-7500376721). A revisão amostral D008 permanece como antecedente, sem equivalência à revisão integral.
+
+| Corpo | Leitura contextual D009 | Exemplos e decisão | Crivo independente |
+|---|---|---|---|
+| C1–C5, C2A e C4A | Leitura contextual integral, desde C1 até a entrada de C6 | Primeira intervenção integrada; ver rodada 1 | Sol alto independente confirmou em `f77f281`; observações abaixo |
+| C6–C10, C6A, C7A e C9A | Leitura contextual integral e emendas C5→C6, C10→C11 | 33 parágrafos revisados; ver memorial C06–C10 | Sol alto não autor conferiu a candidata; duas precisões integradas |
+| C11–C14 | Leitura contextual integral com emendas externas | Ver D009-CRIVO-C11-C14.md e versão aplicada; abertura C11 segue D010 | Sol alto independente conferiu as mudanças |
+| C15–C18 | Leitura contextual integral, do fecho de C14 ao final de C18 | Primeira intervenção integrada; ver rodada 2 | Feito na base pré-cortes; pendente em versão pós-cortes |
+| C19 em diante | Aplicar a cada capítulo | Redação continua, sem pular transições da D008 | Pendente |
+| Obra em conjunto | Pendente: aberturas, encerramentos, transições, blocos interpostos e balanço entre fio narrativo e ensino | Pendente | Condição para G11 |
+
+A cada rodada registrar: capítulos e transições lidos na íntegra, referência comparativa com localizador e limite, cortes e preservações com efeito, conferência de fatos/âncoras/razão e parecer independente Sol alto. Não substituir análise por detector ou lista de palavras proibidas. Não declarar teste humano inexistente. G10/G11 permanecem em aberto.
+
+## Rodada 1 — C1–C5, incluindo C2A e C4A
+
+Leitura Sol alto no ponto `eadabc36`, cena por cena, mais entrada de C6. C1 preservado, inclusive abertura aprovada, distinção entre proprietário e guarda e fecho da torneira. C2: o trecho “não fez festa” anunciava uma reação que o desapontamento posterior já entrega; “Cida leu. Disse que agora sabia o que precisava conferir.” Preservados três bichos, dois números, marca invertida, dúvida anotada e data da outra observação. Na transição C2A, ficam o mural, fita e nome desconhecido, sai a máxima sobre papel. C3: depois da resposta sobre a chave, ficam o olhar da chave à caixa e o nome em branco; saem duas glosas que atribuíam intenção. C4: a estrada e a água em lados opostos do papel já mostram que cada condição tem falha distinta; sai a explicação da comparação, não os limites de acesso/cobertura. No interposto C4A ficam a responsabilidade de Raul, as datas, o envelope, os dois intervalos e a diferença água disponível/consumo visto. C5: a terceira tarde exige faltar ao trabalho; condensado o contraste redundante. Permanecem a margem, a falha da cobertura e as versões guardadas; o papel se desdobra em C6 na diferença entre plano bonito e aceito. Transições C1→C2, C2→C2A, C2A→C3, C3→C4, C4A→C5 e C5→C6 conferidas na primeira leitura. Nenhum número ou quantidade do trecho foi alterado.
+
+Referências novas: Graciliano Ramos, [“Contas” em *Vidas seccas*](https://pt.wikisource.org/wiki/Vidas_seccas/Contas), ed. 1938, pp. 139–149, contas com sementes, divergência seguida da ameaça do patrão: a contagem muda a posição entre personagens. Maria Firmina dos Reis, [“A escrava”](https://mariafirmina.org.br/wp-content/uploads/2021/04/A-Escrava-The-Slave-Woman-%E2%80%93-Maria-Firmina-dos-Reis-Traduzida-por-Cristina-Pinto-Bailey_257-281.pdf#page=10), pp. 263–264, testemunho de Joana sobre o papel sem assinatura e data: o efeito do objeto depende de quem sabe ler e quem detém poder. Comparação de mecanismo para a chave de C3, sem equiparação histórica, temática ou imitação. Rodrigues, Pinheiro e Sturm, [estudo em iScience](https://doi.org/10.1016/j.isci.2026.114976), métodos e análise linguística de notícias em português europeu: diferenças agregadas de corpus e gênero não servem como teste de autoria ou qualidade de ficção brasileira.
+
+## Rodada 2 — C15–C18
+
+Leitura Sol alto integral no ponto `eadabc36`, desde a transição de C14, confrontada com o razão. C15: retira-se a frase “a primeira pessoa disponível nem sempre seria ela”; preservam-se a vontade de ver Estrela beber, a saída para pegar o ônibus, o turno de Ivo e os 45 pagos à parte. Na conversa veterinária ficam critério biológico e avaliação naquele dia; a porta aberta inteira encerra a ação. C16: a entrega passa a ser conferida pela equipe, não recebida pela Lia; preservados 14→8 dias, cobertura de um único trajeto, as diferenças efetivamente recebidas, a contingência e os marcos de serviço/prenhez. C17: “A porteira era de Adélia” elimina confusão de posse sem alterar quem pagou a oficina; mantém quem encontrou a cria, a ausência de testemunho do parto/primeira mamada e a foto. C18: a veterinária pergunta pelo destino da cria em vez de recapitular observações; o fim do acordo, a alternativa de venda e a confirmação após a chuva continuam verificáveis. A oferta de duas vagas, 525 antes do depósito e 670 finais com 200 dentro permaneceram iguais. Pediu-se confirmação por outro leitor sobre a versão editada.
+
+Itamar Vieira Junior, [*Torto arado*, excerto da editora](https://todavialivros.com.br/livros/torto-arado), seção “Trecho do livro”, da travessia de Donana pelo terreiro até a voz vinda da cozinha: posição, som e cheiro alteram quando as irmãs podem agir. O ônibus, a chave e a mensagem foram testados pela mesma pergunta de função, sem transferir dicção ou dilema, e sem alegar leitura integral do romance.
+
+## C19 — crivo em paralelo à redação
+
+Leitura integral de `01351e2` por Sol alto não autor, transição de C18 e parcelas rastreadas. A orelha reaparece sem exposição de retrospecto; a primeira tentativa não funciona e o turno de Adélia muda o que é possível. Após o parecer, “arranjo da tarde naquele recorte” virou a conversa de Adélia com Ivo, o dinheiro entrou como diferença da fábrica, o saldo livre ficou claro. Fontes pecuárias sustentam a pergunta sobre acesso em contexto, não que dois cochos ou outro horário garantam ingestão, ganho ou aptidão reprodutiva. Alterações pontuais integradas; nenhuma leitura de conjunto ou gate final presumidos.
+
+### Conferências pós-cortes
+
+C1–C5, C2A e C4A: Sol alto independente leu integralmente `f77f281` e comparou com o pai e entrada de C6. Conferiu contagem por extenso, quadro das duas estações e 70/98 contra 80/80, o limite de tempo em C5, quem tem chave e quem pode autorizar. Não identificou quebra pelo corte. Duas precisões anteriores ao corte: C5 passa a dizer “nome riscado do homem da chave”, sem sugerir que foi consultado; em C1, verificar a ordem dos sábados sem mexer na abertura aprovada. C15–C18: diff `f77f281`→`d6ee42c` e razão conferidos por Sol alto. O leitor escreveu versões-base de C15/C17; confirma os cortes de outro autor, não substitui parecer integral independente sobre a prosa-base (feito por outro leitor antes dos cortes). C16/C18 não são de sua autoria. C19: transição separa explicitamente o retorno de Lia, sem misturar as duas visitas; mantém o relato de Adélia e a observação de Lia como origens diferentes.
+
+## Rodada 3 — C6–C10 e interpostos
+
+[Memorial de C6–C10](D009-REVISAO-C06-C10.md) conserva as decisões por capítulo e o confronto de fontes. Sol alto independente leu candidatas III/IV de `61ba476` por inteiro e comparou todos os parágrafos mudados com `eadabc36` e emendas C5/C11. Conferiu identidades, cobertura, diferenças de peso/carcaça e os vencimentos do C9A: 900 líquidos da venda, falta 100 no dia 12, saldo final 800 sob pagamento de todos os vencimentos e resultado econômico 270. C6 distingue ver hoje de provar começo hoje; C10 especifica que é a saída de Raul a adiada. Nenhum valor, ativo ou compromisso alterado. Parecer não equivale a leitura da obra inteira ou fechamento de gate.
+
+### C11–C14 após integração
+
+Leitura integral e propostas em [crivo C11–14](D009-CRIVO-C11-C14.md). Aplicação isolada `695d6902`: vinte parágrafos; outro Sol alto comparou a candidata e conferiu as duas fileiras que Lia refez, entregas de quatro fardos, reserva 40 e 6+6+8 meses de renda descontada até 3.400. Conservadas compra 2.360, transporte e mensalidade 140 cada, 760 remanescentes com 200 dentro. Aplicação preserva abertura de C11 na edição D010 e toda a sequência pós-C14. Não é leitura de conjunto.

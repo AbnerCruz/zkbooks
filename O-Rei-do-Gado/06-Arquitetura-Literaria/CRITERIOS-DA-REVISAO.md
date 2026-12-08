@@ -1,0 +1,9 @@
+# Pré-condições da revisão da primeira edição
+Não confundir boa revisão interna, coerência sintética, piloto de leitores ou campo. Esta é uma pauta; não há manuscrito revisado nem participante testado.
+
+- Para cada capítulo: quadro `trecho → princípio → ficção/fato/hipótese → fonte/localizador → condição e limite → cenário novo`. Exatidão integral para afirmações centrais/jurídicas/sanitárias/financeiras; só amostrar baixo risco.
+- Leitor iniciante: definir vocabulário antes do primeiro uso material; nenhuma habilidade, transporte, acesso, rede, dinheiro ou função aparece do nada. Separar a cena da ficha, e o caso do seu gabarito.
+- Decisão: registrar restrição, decisão plausível, contraprova e alternativa segura. Usar novos casos sem pista específica, com caso em que a analogia não se aplica e resposta “aguardar dado necessário” possível. Medir compreensão/recordação/decisão e falsa aplicação separadamente; não alegar efeito.
+- Continuidade: um revisor deve conseguir identificar quem decide, por quê e o que sabe naquele momento; checar trânsito do tempo, posse/autoridade, caixa versus ativos, dever de cuidado, contingência e consequência depois do conflito. Recursos precisam de evento/aceite, não de elipse.
+- Erro crítico: dado inventado, ficção vendida como fato, ato potencialmente perigoso a leigo, abandono de guarda, promessa de lucro, cadastro confundido com autorização ou capítulo que esconde pré-condição para sustentar suspense. Não aceitar qualquer erro crítico só porque o texto é envolvente. Reportar seção, base, reparo e conferência da correção.
+- Verificação externa futura: piloto autorizado de leitores para decisões em simulação e teste retardado separado; verificação de prática apenas em condição segura com profissional habilitado. Sem chamar revisão interna de validação externa. Retenção e impacto de longo prazo permanecem não medidos.

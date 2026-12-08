@@ -1,0 +1,7 @@
+# Ciclo 016 | Opinar, decidir e assumir a operação não são a mesma coisa
+
+[Nottar & Favretto, 2021](https://doi.org/10.21527/2237-6453.2021.55.11597), métodos pp.345–346 e Tabelas 7–9 p.351. Entrevistas com 215 jovens de Santa Catarina, 2016–2018, seleção por conveniência em instituições de ensino e grupos de extensão. Distingue perceber acolhimento de opinião, ser consultado, desejar participação e autodeclarar aptidão/intenção. Não é registro pareado de decisões de pais e filhos nem de sucessão realizada. O texto agrupa ou rotula de maneira imprecisa a intenção de conduzir logo e mais tarde na Tabela 8; não publicar porcentagem individual do rótulo sem esclarecer essa distinção.
+
+**Contraste de comportamento:** [Campo Florido e Reprotec](CICLO-014-CASOS-DE-CONTINUIDADE-E-SAIDA.md) descrevem sociedade que se desfez, mudança de fase e continuidade operativa, em relatos de origem diferente. Não combiná-los com a amostra catarinense como se fossem observações do mesmo evento. Vontade é pergunta diferente de conseguir reconstruir o cuidado, os registros e a autoridade de decisão durante uma ausência.
+
+**Pergunta auditável de liderança.** Se quem conduz não estiver disponível, a alternativa sabe o que existe, o que não pode decidir, a quem encaminhar, quais obrigações continuam e onde registrar? Um documento pode distribuir papel, mas o aceite, a competência e a execução são verificações separadas. Não equivale a partilha jurídica ou sucessão comprovada.

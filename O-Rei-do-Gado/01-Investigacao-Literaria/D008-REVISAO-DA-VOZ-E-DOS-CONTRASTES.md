@@ -1,0 +1,31 @@
+# D008 | Revisão da voz: quando o contraste trabalha na cena
+
+Leitura motivada pelo [apontamento do proprietário](https://github.com/AbnerCruz/zkbooks/pull/3#issuecomment-7500200508). Sol alto independente examinou as Partes I–V até C15 em `0d349307` e a coordenação cotejou trechos e aplicou os cortes em contexto. C16 também teve crivo de continuidade e de prosa. Esta é a primeira intervenção verificada, não certificação de estilo nem conclusão da revisão integral.
+
+## O que a pesquisa permite dizer
+
+| Fonte original consultada | Como informa a leitura e onde não vale |
+| --- | --- |
+| [Graphite, AI Tells, corpus e seção de corrective framing](https://graphite.io/research/ai-tells) | 10 mil artigos humanos e 90 mil gerados sobre os mesmos tópicos, nove modelos. A distribuição de enquadramentos retificadores varia entre modelos. Estudo próprio com artigos predominantemente em inglês, não ficção em português nem teste desta edição. |
+| [Russell et al., StoryScope v6, resumo e estudo de caso](https://arxiv.org/abs/2604.03136v6) | O corpus reúne 61.608 histórias a partir de 10.272 propostas. Os autores relatam explicitação temática e linearidade mais frequentes em parte das histórias geradas; a classificação depende do corpus e das tarefas, não mede mérito da prosa de Lia. |
+| [Kirilloff et al., HDSR, resumo e introdução](https://doi.org/10.1162/99608f92.6d5fb5ef) | Compara 6.000 parágrafos gerados em pedidos de imitação de dez autores anglófonos do século XIX com textos autênticos. Ajuda a tratar voz como propriedade de contexto e forma, não a impor um vocabulário ou modelo brasileiro. |
+| [Reinhart et al., PNAS, artigo e métodos](https://doi.org/10.1073/pnas.2422455122) | Compara variações gramaticais e retóricas entre modelos e gêneros em textos em inglês. As frequências não saem do corpus como norma para português. |
+
+Em ficção brasileira de acesso legítimo: em [*Pai contra mãe* (Machado, 1906, Edições Relíquias e corpus BYU)](https://machado.byu.edu/text/pai-contra-mae/), o contraste sobre para onde Cândido segue depois da gratificação altera o destino, não enfeita a decisão. Em [*Trezentas onças* (Simões Lopes Neto, 1912, pp.13–23)](https://pt.wikisource.org/wiki/Contos_gauchescos_(1912)/Trezentas_on%C3%A7as), o peso que falta e o cão voltando pelo rastro revelam a perda e alteram o que o narrador faz; a correção sobre estar doente responde a uma pergunta que alguém fez. Em [*Triste fim de Policarpo Quaresma*, II/I, “No Sossego”](https://pt.wikisource.org/wiki/Triste_Fim_de_Policarpo_Quaresma/II/I), a oposição à ambição de fortuna remete ao projeto patriótico dramatizado; os cálculos no papel ganham tensão quando encontram um trabalhador, terra e rotina. São três funções diferentes, não modelos de dicção, ortografia, voz ou enredo a copiar.
+
+## Intervenções aplicadas
+
+| Cena anterior | Alteração e motivo |
+| --- | --- |
+| C1 inventava dinheiro esquecido para logo negar e informar que Lia fez a conta por vontade de fazer. | “Lia separou as contas do mês.” Os gastos, o dinheiro para o projeto e as perguntas que ficaram sem resposta já dão consequência. O desejo anterior de dizer *meu* fica, porque inicia um conflito. |
+| C3 anotava que o recado não era exatamente uma recusa e que não dava para comprar esperando; C6 explicava que o papel não era a mesma coisa que voltar sem nada. | C3 deixa em branco o nome de quem poderia garantir o uso. C6 guarda o papel com datas por cima do orçamento. Ambos retêm o que falta e o que mudou sem narrar a interpretação pela segunda vez. |
+| C8 negava golpe que ninguém acusou; C9 dizia que Raul não dobrou para esconder; C10 fechava com objetos e ações que Lia não levava e uma distinção abstrata sobre passagem. | C8 fica com a resposta, o cancelamento e Raul assumindo o efeito. C9 fica com a lista escrita no verso. C10 fica com folha própria e som do trinco; o recado continua afixado na fazenda. O adiamento de guarda já foi dito em cena. |
+| C11 pressupunha que Lia quisesse provar competência pecuária; C12 dizia outra vez por que a entrega funcionara. | Lia quer contar a Cida sobre a fileira que Adélia usou; quatro fardos entregues, dois aguardando outro turno, contam a segunda virada. |
+| C13 fechava repetindo que os dois problemas não tinham a mesma resposta. C14 explicava que a renda não era sorte. C15 refazia em metáfora o que a pergunta sobre o início do ciclo revelava. | Manter rotas e consequências diferentes; manter comprovantes, interrupções e valor guardado; partir da avaliação datada para a pergunta de Lia. O contraste concepção/compra é preservado porque corrige uma inferência levantada pela personagem. |
+| C16 transformava seis marcas riscadas numa sentença sobre sossego e antecipava que os 200 possibilitariam fechar a mudança. | Ivo efetivamente faz uma viagem, recebe o complemento e refaz a previsão com Adélia. O dinheiro fica separado; falta confirmar custo/rota e não há destino após duas semanas. |
+
+Uma triagem local em quatro partes, sem headings, contou 14.068 unidades separadas por espaço no head examinado. Uma expressão mais aberta marcou possíveis casos em todas as Partes I, II ou IV, mas nenhum em III; a leitura levantou uma repetição em III mesmo assim. Frequências e falsos negativos servem para procurar, não aprovar ou identificar autoria. A próxima leitura amostral checa que os cortes não destruíram interioridade, transferência técnica ou continuidade. Nenhum gate integral.
+
+## Releitura independente após os cortes
+
+Sol alto (não autor da alteração) comparou `f90cf72` com `753296c`, nos 13 parágrafos alterados em II–V. Conferiu nome em branco de quem pode autorizar (II L31–49), observação sem causa e próxima folga ainda condicional (III L35–45), cancelamento da retirada e cuidado mantido (IV L31–45), papéis diferentes no fim de C10 (IV L147–178), prestação de trabalho e horários (V C11–12), duas rotas com falhas distintas, sequência de 6+6+8 meses e relógio M16 ainda não inferível no C15. A única nuance assinalada: a expectativa privada de Lia sobre a gestação perdeu uma frase explícita, mas a pergunta dela à veterinária conserva o elo causal. Recomendou preservar os cortes, sem estender o parecer a capítulos que não comparou. O acervo conserva os trabalhos de pesquisa separados da prosa, sem classificação automática.

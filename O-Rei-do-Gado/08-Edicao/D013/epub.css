@@ -1,0 +1,18 @@
+body { font-family: serif; line-height: 1.55; color: inherit; overflow-wrap: break-word; }
+h1,h2,h3,h4 { line-height: 1.2; break-after: avoid; }
+h1 { font-size: 1.68em; margin: 1.1em 0 .75em; }
+h2 { font-size: 1.37em; margin: 1.1em 0 .68em; }
+h3 { font-size: 1.16em; margin: 1.0em 0 .52em; }
+p { margin: 0 0 .7em; orphans: 2; widows: 2; }
+blockquote { border-inline-start: .16em solid currentColor; margin: .85em .5em; padding-inline-start: .7em; }
+hr { border: 0; border-top: .1em solid currentColor; width: 15%; margin: 1.2em auto; }
+a { color: inherit; text-decoration: underline; }
+nav ol { padding-inline-start: 1.2em; }
+table { width: 100%; table-layout: fixed; border-collapse: collapse; font-size: .91em; }
+td,th { vertical-align: top; border-bottom: 1px solid currentColor; text-align: start; padding: .35em .3em; max-width: 100%; overflow-wrap: anywhere; }
+img { max-width: 100%; height: auto; }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+.quadro-leitura { margin: 1em 0; }
+.linha-quadro { margin: .8em 0; border-top: 1px solid currentColor; padding-top: .55em; }
+.linha-quadro dt { font-weight: bold; break-after: avoid; }
+.linha-quadro dd { margin: 0 0 .4em .65em; }

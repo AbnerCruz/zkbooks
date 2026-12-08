@@ -1,0 +1,304 @@
+{
+  "pipeline": "2",
+  "sha_git": "dd4944c4eb13663c95208c2d32db7603820a9b6e",
+  "data": "2026-12-08",
+  "sha_original_com_colofao": "403e30b650fe3d28b2c5dd7ec0541ffed0728d39f87fea5f7c7843f51426a8b0",
+  "fontes": [
+    {
+      "nome": "NARRATIVA.md",
+      "sha256": "0c4f305a31314cbd7480785fe91e10227560c210e6b545a76590e9b31266428a"
+    },
+    {
+      "nome": "CONSULTA-ACESSO.md",
+      "sha256": "b3b41c78785fd9a61e6a10fc89725a27a694e699816d9e2a75fb2c93e22a8a58"
+    },
+    {
+      "nome": "CONSULTA-ANIMAIS.md",
+      "sha256": "81b09815586bc19c9b232189ed20260d5a52fecac439a3f728ae77a68b9b8ea3"
+    },
+    {
+      "nome": "CONSULTA-OPERACAO.md",
+      "sha256": "ec92865d1423ceac6ce4e91ce13f15d57c02f447c8767b248ead2b7906278a9d"
+    },
+    {
+      "nome": "CONSULTA-EXERCICIOS.md",
+      "sha256": "1893b325eea505d5f6d1002397235bc212e6c4334554cc3bed03386556d1ea1c"
+    },
+    {
+      "nome": "REFERENCIAS.md",
+      "sha256": "62c248c220d05c3be6d8c710cbea1191106a73fefebb7490d810d29b6c8ae0f8"
+    }
+  ],
+  "titulos": [
+    {
+      "label": "Colofão",
+      "anchor": "colofao",
+      "level": 1
+    },
+    {
+      "label": "I. A parte de fora",
+      "anchor": "i.-a-parte-de-fora",
+      "level": 1
+    },
+    {
+      "label": "1. O sábado de Lia",
+      "anchor": "o-sábado-de-lia",
+      "level": 2
+    },
+    {
+      "label": "2. O avesso do brinco",
+      "anchor": "o-avesso-do-brinco",
+      "level": 2
+    },
+    {
+      "label": "3. A chave verde",
+      "anchor": "a-chave-verde",
+      "level": 2
+    },
+    {
+      "label": "4. O lado dos rótulos",
+      "anchor": "o-lado-dos-rótulos",
+      "level": 2
+    },
+    {
+      "label": "5. A água entre as cercas",
+      "anchor": "a-água-entre-as-cercas",
+      "level": 2
+    },
+    {
+      "label": "II. A parte de dentro",
+      "anchor": "ii.-a-parte-de-dentro",
+      "level": 1
+    },
+    {
+      "label": "6. O pão com manteiga",
+      "anchor": "o-pão-com-manteiga",
+      "level": 2
+    },
+    {
+      "label": "7. O que cabia na quinta",
+      "anchor": "o-que-cabia-na-quinta",
+      "level": 2
+    },
+    {
+      "label": "8. Para duas",
+      "anchor": "para-duas",
+      "level": 2
+    },
+    {
+      "label": "9. Onde ela fica",
+      "anchor": "onde-ela-fica",
+      "level": 2
+    },
+    {
+      "label": "10. Qualquer ponta",
+      "anchor": "qualquer-ponta",
+      "level": 2
+    },
+    {
+      "label": "11. O lugar do macho",
+      "anchor": "o-lugar-do-macho",
+      "level": 2
+    },
+    {
+      "label": "III. O chão de cada um",
+      "anchor": "iii.-o-chão-de-cada-um",
+      "level": 1
+    },
+    {
+      "label": "12. A curva de Nadir",
+      "anchor": "a-curva-de-nadir",
+      "level": 2
+    },
+    {
+      "label": "13. Um lugar para o caminhão",
+      "anchor": "um-lugar-para-o-caminhão",
+      "level": 2
+    },
+    {
+      "label": "14. A hora em que Sueli ia embora",
+      "anchor": "a-hora-em-que-sueli-ia-embora",
+      "level": 2
+    },
+    {
+      "label": "15. A água do vizinho",
+      "anchor": "a-água-do-vizinho",
+      "level": 2
+    },
+    {
+      "label": "16. O último uniforme",
+      "anchor": "o-último-uniforme",
+      "level": 2
+    },
+    {
+      "label": "IV. A manhã inteira",
+      "anchor": "iv.-a-manhã-inteira",
+      "level": 1
+    },
+    {
+      "label": "17. Os bilhetes da volta",
+      "anchor": "os-bilhetes-da-volta",
+      "level": 2
+    },
+    {
+      "label": "18. Antes de fechar",
+      "anchor": "antes-de-fechar",
+      "level": 2
+    },
+    {
+      "label": "Começar, ter acesso, manter",
+      "anchor": "começar-ter-acesso-manter",
+      "level": 1
+    },
+    {
+      "label": "Antes do primeiro compromisso",
+      "anchor": "antes-do-primeiro-compromisso",
+      "level": 2
+    },
+    {
+      "label": "O lugar pode existir sem estar disponível",
+      "anchor": "o-lugar-pode-existir-sem-estar-disponível",
+      "level": 2
+    },
+    {
+      "label": "Primeiro descubra qual parte falha",
+      "anchor": "primeiro-descubra-qual-parte-falha",
+      "level": 2
+    },
+    {
+      "label": "Conhecer o animal antes de decidir",
+      "anchor": "conhecer-o-animal-antes-de-decidir",
+      "level": 2
+    },
+    {
+      "label": "O corpo em movimento",
+      "anchor": "o-corpo-em-movimento",
+      "level": 3
+    },
+    {
+      "label": "Da forragem à comida que chega",
+      "anchor": "da-forragem-à-comida-que-chega",
+      "level": 3
+    },
+    {
+      "label": "Do cio à desmama",
+      "anchor": "do-cio-à-desmama",
+      "level": 3
+    },
+    {
+      "label": "O que os dados de seleção dizem",
+      "anchor": "o-que-os-dados-de-seleção-dizem",
+      "level": 3
+    },
+    {
+      "label": "Prevenir, receber e encaminhar",
+      "anchor": "prevenir-receber-e-encaminhar",
+      "level": 3
+    },
+    {
+      "label": "O que o dinheiro compra, e quando",
+      "anchor": "o-que-o-dinheiro-compra-e-quando",
+      "level": 2
+    },
+    {
+      "label": "Uma conta no calendário",
+      "anchor": "uma-conta-no-calendário",
+      "level": 3
+    },
+    {
+      "label": "Da primeira matriz ao resultado do rebanho",
+      "anchor": "da-primeira-matriz-ao-resultado-do-rebanho",
+      "level": 2
+    },
+    {
+      "label": "Uma oferta não é dinheiro no caixa",
+      "anchor": "uma-oferta-não-é-dinheiro-no-caixa",
+      "level": 2
+    },
+    {
+      "label": "Crescer sem virar o único que sabe",
+      "anchor": "crescer-sem-virar-o-único-que-sabe",
+      "level": 2
+    },
+    {
+      "label": "A qual balcão pertence a pergunta?",
+      "anchor": "a-qual-balcão-pertence-a-pergunta",
+      "level": 2
+    },
+    {
+      "label": "O que uma história real permite dizer",
+      "anchor": "o-que-uma-história-real-permite-dizer",
+      "level": 2
+    },
+    {
+      "label": "Decisões no papel",
+      "anchor": "decisões-no-papel",
+      "level": 1
+    },
+    {
+      "label": "1. A tarde que só cabe uma vez",
+      "anchor": "a-tarde-que-só-cabe-uma-vez",
+      "level": 2
+    },
+    {
+      "label": "2. Saco no galpão, água na outra ponta",
+      "anchor": "saco-no-galpão-água-na-outra-ponta",
+      "level": 2
+    },
+    {
+      "label": "3. O que o número não contou",
+      "anchor": "o-que-o-número-não-contou",
+      "level": 2
+    },
+    {
+      "label": "4. O estoque que andou, a sobra que não veio",
+      "anchor": "o-estoque-que-andou-a-sobra-que-não-veio",
+      "level": 2
+    },
+    {
+      "label": "5. Dois nomes, uma substituição",
+      "anchor": "dois-nomes-uma-substituição",
+      "level": 2
+    },
+    {
+      "label": "6. Duas operações, duas histórias",
+      "anchor": "duas-operações-duas-histórias",
+      "level": 2
+    },
+    {
+      "label": "Para conferir suas respostas",
+      "anchor": "para-conferir-suas-respostas",
+      "level": 2
+    },
+    {
+      "label": "Referências",
+      "anchor": "referências",
+      "level": 1
+    },
+    {
+      "label": "Rebanho, cuidado e ambiente",
+      "anchor": "rebanho-cuidado-e-ambiente",
+      "level": 2
+    },
+    {
+      "label": "Operação, patrimônio e casos",
+      "anchor": "operação-patrimônio-e-casos",
+      "level": 2
+    },
+    {
+      "label": "Fontes institucionais",
+      "anchor": "fontes-institucionais",
+      "level": 2
+    }
+  ],
+  "artefatos": {
+    "O-Rei-do-Gado.pdf": {
+      "bytes": 331662,
+      "sha256": "65af7a1a3b8abd42ff01fdea629e2fac4e1f376407da04a16acd511798e7542b"
+    },
+    "O-Rei-do-Gado.epub": {
+      "bytes": 109460,
+      "sha256": "abbb5ef828c778854dda1d17b252d04774ea785572b444eb9bf732e6c4a212f6"
+    }
+  }
+}

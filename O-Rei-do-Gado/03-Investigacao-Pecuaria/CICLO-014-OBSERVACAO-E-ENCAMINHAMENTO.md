@@ -1,0 +1,10 @@
+# Ciclo 014 C | Observar, registrar, encaminhar
+O [Código Terrestre OMSA, cap. 7.9, arts. 7.9.1–5](https://www.woah.org/fileadmin/Home/eng/Health_standards/tahc/current/en_chapitre_aw_beef_cattle.htm) distingue sistemas e observações do animal e do ambiente. É referência internacional, não regra local nem instrumento de diagnóstico. O [manual Embrapa BPA](https://www.infoteca.cnptia.embrapa.br/handle/doc/1150571) contextualiza bem-estar e estrutura. [Portal Cidasc](https://www.cidasc.sc.gov.br/defesasanitariaanimal/vigilancia-epidemiologica-notificacao/) e [MAPA/Saúde Animal](https://www.gov.br/agricultura/pt-br/assuntos/defesa-agropecuaria/animal/planejamento-saude-animal/sistema-de-informacao-em-saude-animal) são fontes institucionais de encaminhamento; não substituem conferência aplicada da regra e da autoridade.
+
+| Situação de estudo | Informação que deve ficar distinta |
+|---|---|
+| Mudança de comportamento/aparência | O que foi observado, quando e quantos; qual era o padrão e o que mudou no ambiente. Registrar fato sem inferir a causa. |
+| Mudança sazonal e acesso | Disponibilidade de água, possibilidade de acesso e padrão anterior são coisas diferentes; cobertura humana pode falhar antes de qualquer interpretação clínica. |
+| Vários animais afetados ou perda inexplicada | Diferenciar observação, assistência veterinária e autoridade oficial para suspeitas abrangidas por regras; identificação do responsável e local de consulta, sem inventar lista ou prazo. |
+
+[Romero et al. 2023, estudo de viabilidade](https://www.mdpi.com/2076-2615/13/23/3659), Métodos e Discussão: observou gado zebuíno em terminação a pasto na Colômbia. Foram 24 fazendas comerciais e 788 animais; a dispersão dificultou indicadores, e reprodutibilidade entre visitas/avaliadores ficou para validação futura. Evidência sobre viabilidade de medidas em outro contexto não informa sensibilidade diagnóstica, acurácia de iniciantes nem resultado em vacas de cria catarinenses. Perguntas de preparo, não instrução clínica. Cenários acionáveis de urgência requerem revisão veterinária local, cognição e condições seguras, não simples inferência a partir destes recortes.
