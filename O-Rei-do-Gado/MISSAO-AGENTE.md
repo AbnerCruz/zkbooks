@@ -20,3 +20,6 @@ Aplicar [D009](D009-QUALIDADE-LITERARIA.md) na redação e revisão contínuas. 
 
 ## D010 — concluir o volume
 Executar [D010](D010-EDICAO-UNITARIA.md) imediatamente: mapa único começo–meio–fim, reorganização do texto anterior, arcos restantes em paralelo sob coordenação editorial única, integração e leitura de conjunto, exportação em volume único hoje. Não acumular peças soltas, não esconder lacunas ou declarar aprovação inexistente.
+
+## D011 — executar a missão da Editora
+Aplicar imediatamente [D011](D011-REVISAO-EDITORIAL-INDEPENDENTE.md) e [protocolo](../Editora/PROTOCOLO-EDITORIAL.md). Coordenação designa funções Sol alto quando disponíveis; original separado de contexto autoral, leitura ingênua, edição do corpo completo, revalidação independente e exportação única após aceite. Priorizar reparar compreensão em vez de anexar novos conteúdos.
