@@ -44,3 +44,16 @@ Chuva:   encosta coberta e chão batido acima da baixada
 *Base: [solo, estrutura e caminhos que se separam](../03-Investigacao-Pecuaria/D007-B-SOLO-E-ESTRUTURA.md) e [pressão de pastejo, oferta e recuperação](../03-Investigacao-Pecuaria/D007-B-PRESSAO-PASTEJO.md). Os casos são de papel e não autorizam obra, manejo ou cálculo de lotação.*
 
 Revisão independente focal de clareza, evidência e limites concluída; sem teste com leitores, avaliação da área ou autorização real.
+
+## Variante | Mesmo campo, três propostas
+
+No croqui inventado, são oito hectares ao todo: três na parte alta, dois na baixa, dois em repouso e um de pátio e passagem. No seco, a equipe confirma caminho e água no ponto de uso das duas primeiras faixas. Depois da chuva, só confirma essas condições na alta. A sombra da baixa e a condição do chão no desvio não foram avaliadas. São recortes de acesso: nenhum número é uma medida de capacidade de suporte.
+
+Chegam três propostas para esse mesmo lugar: **A**, uso temporário por valor fixo; **B**, uso com divisão de resultados, mas sem esclarecer quem assume as perdas; **C**, compra do imóvel inteiro, ainda sem conferir a titularidade e o acesso. Em nenhuma delas o nome no anúncio confirma quem pode assumir a continuidade do cuidado. Qual área você consegue contar nos dois recortes? Que pergunta sobre as condições de cada proposta faria antes de gastar?
+
+### Resposta | Separe o mapa do acordo
+
+- **No mapa:** cinco hectares com acesso e água confirmados no seco, três depois da chuva. Repouso e pátio não entram. A alta ainda precisa ser avaliada quanto a forragem, sombra, solo e estrutura para o grupo concreto. Não há motivo para voltar a contar a baixa só porque ela está dentro da cerca.
+- **No acordo:** em A, confirme quem pode ceder o uso, o que o valor cobre, quem mantém a passagem e a água e como se encerra o uso sem interromper o cuidado. Em B, peça que expliquem a partilha de resultados e riscos, inclusive se a chuva impedir o uso; “parceria” no anúncio não preenche essas lacunas. Em C, verifique com profissional habilitado quem pode vender, o imóvel abrangido, o acesso e o registro do título; pagar não comprova por si a transferência. Em todas, separe o que é direito já demonstrado do que é condição física ou cobertura de trabalho ainda faltante.
+
+*Referências para conferir a distinção, não para classificar um negócio concreto: [Decreto 59.566/1966, arts. 3º–4º](https://www.planalto.gov.br/ccivil_03/decreto/antigos/d59566.htm), [Estatuto da Terra, art. 96, § 1º](https://www.planalto.gov.br/ccivil_03/leis/l4504compilada.htm#art96) e [Código Civil, art. 1.245](https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm#art1245). Croqui, condições e propostas inventados; não são dimensionamento, contrato nem teste com leitores.*

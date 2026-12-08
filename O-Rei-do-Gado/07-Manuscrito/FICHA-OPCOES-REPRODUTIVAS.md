@@ -29,3 +29,24 @@ Tudo neste caderno é inventado. Há **12 fêmeas** identificadas para uma event
 *Base e limite: [investigação C6 de opções, versão revisada](https://github.com/AbnerCruz/zkbooks/blob/514bde76dc09c329de6e490fd04c000af09fa7b1/O-Rei-do-Gado/03-Investigacao-Pecuaria/D007-C-OPCOES-REPRODUTIVAS.md). Um estudo acompanhou matrizes já selecionadas e comparou monta a uma combinação que incluía inseminação e monta; o outro analisou registros de descendentes de seis fazendas. Eles ajudam a distinguir perguntas, não a escolher a via para as 12 fêmeas deste exercício. Ficha de papel, sem validação com leitores ou animais.*
 
 Revisão editorial focal concluída. Confirmar equipe e retaguarda não substitui avaliação veterinária nem verificação da origem do material. Sem validação aplicada ou com leitores.
+
+## Variante | O que muda quando a meta muda?
+
+Um rebanho fictício quer melhorar crescimento ao sobreano sem escolher só pelo maior peso ao nascer. Na **mesma edição e base de avaliação**, aparecem duas diferenças esperadas na progênie (DEP):
+
+| Reprodutor | Peso ao sobreano | Peso ao nascer |
+|---|---:|---:|
+| A | +4 kg | +2 kg |
+| B | +1 kg | 0 kg |
+
+As duas opções estão no papel. No grupo que produziria futuras fêmeas de reposição, ainda não se confirmou alimento nem quem cobre a estação difícil. Uma pessoa diz que A dará “mais três quilos em cada cria” e que a herdabilidade permite separar na balança o que veio só do pai.
+
+**Sua vez.** Que diferença você pode comparar, e que pergunta continua aberta se o objetivo for manter futuras matrizes, em vez de olhar só o crescimento?
+
+### Resposta | Uma estimativa não escolhe pelo rebanho
+
+Na mesma base, **A tem 3 kg a mais de DEP ao sobreano e 2 kg a mais de DEP ao nascer**. São diferenças esperadas **entre médias dos descendentes**, em condições comparáveis de avaliação e com grupos de matrizes de potencial genético comparável; não são previsão para cada cria nem registro de que nascerá. O peso ao nascer não decide sozinho a facilidade de parto. Herdabilidade descreve, numa população e condições estudadas, a parcela da variação associada a diferenças genéticas aditivas; não divide o peso de um animal no que veio do pai e no que veio do ambiente.
+
+Leve os dois resultados e a meta de reposição à avaliação profissional. Pergunte quais registros de desempenho, adaptação e cuidado sustentam a comparação para esse grupo. Sem alimento e cobertura confirmados, a opção de adiar continua de pé; uma DEP não supre o cuidado até a futura matriz estar apta. Nada foi reservado ou executado neste exercício.
+
+*Referências: [Embrapa, Avaliação de Touros Jovens, definição de DEP](https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/325622/1/Avaliacaodetourosjovens.pdf#page=20) e [Lopes et al. (2008), Métodos e Resultados](https://doi.org/10.1590/S1516-35982008000100007), que analisam características de peso e relatam mudanças de classificação entre ambientes em recortes de Nelore. Os números deste exercício não vieram das fontes. Sem recomendação de cruzamento, intervenção ou validação com leitores.*
