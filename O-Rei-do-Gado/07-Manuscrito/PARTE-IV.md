@@ -4,11 +4,11 @@
 
 ## 8. O sim do comprador
 
-Naquele sábado, o primeiro a chegar à mesa foi um ruído. O telefone de Raul, largado de costas sobre a madeira, vibrou e arrastou consigo o canto de uma nota antiga. Ele o virou com dois dedos. Na tela havia a fotografia dos animais que mostrara ao comprador e, embaixo, uma resposta curta.
+Naquele sábado, o telefone de Raul vibrou sobre a mesa e arrastou o canto de uma nota antiga. Ele o virou com dois dedos. Na tela havia a fotografia dos animais que mostrara ao comprador e, embaixo, uma resposta curta.
 
 — Ele fica com o lote.
 
-Raul disse aquilo olhando para o pátio, como se a frase já tivesse aberto espaço lá fora. Lia o acompanhou com os olhos. Do lugar onde estava, via a lateral do galpão, a sombra curta da calha e um bezerro que ainda levava uns segundos para achar a mãe quando ela passava atrás de outro animal. A notícia não tinha mudado nada naquele quadro. Mas, na voz de Raul, havia mudado o sábado inteiro.
+Raul disse aquilo olhando para o pátio, como se a frase já tivesse aberto espaço lá fora. Lia o acompanhou com os olhos. Do lugar onde estava, via a lateral do galpão, a sombra curta da calha e um bezerro que ainda levava uns segundos para achar a mãe quando ela passava atrás de outro animal.
 
 Cida puxou a nota que o telefone deslocara e alisou o papel com a mão. O movimento deixou à mostra o caderno aberto. Numa linha antiga estava a saída de um lote anterior, que não era o da mensagem de Raul. A nota na mão de Cida era a ficha de um dos animais daquele lote, que já tinha deixado a fazenda. No caderno, na casa do recebimento do lote anterior, restava um risco a lápis. Lia se lembrava dele. Fazia tempo que passava por aquela página e imaginava que o risco fosse só um jeito de Cida marcar o que já estava resolvido.
 
@@ -36,13 +36,13 @@ Raul apagou o texto em que marcava a hora. Perguntou ao comprador quem cuidaria 
 
 — Às vezes ele desiste — disse, sem dirigir a frase a ninguém.
 
-A perda possível não era imaginária. Raul queria a venda. Na véspera, tinha deixado de acertar outro trabalho para conservar aquela manhã disponível. Agora não recuperaria o dia inteiro só porque apagara uma mensagem. A quem ficasse no pátio, porém, a pressa dele não acrescentaria alimento nem mudaria quem tinha de responder pelos animais.
+Raul queria a venda. Na véspera, tinha deixado de acertar outro trabalho para conservar aquela manhã disponível. Agora não recuperaria o dia inteiro só porque apagara uma mensagem.
 
 Ele foi ver o que ainda precisava ser feito naquela tarde. A guarda continuava com ele. Cida ficou na mesa, procurando na pasta o registro da venda anterior. Lia não sabia ajudar naquela procura: não tinha acesso às contas nem entendia os papéis o suficiente para concluir que eram todos do mesmo negócio. Cida pediu que deixasse a pasta onde estava. Lia deixou.
 
 O comprador respondeu antes que Raul voltasse. A pessoa que faria a retirada também dependia de uma confirmação e não tinha como dar a informação naquele dia. Raul voltou enxugando as mãos na própria camisa. Leu, ficou irritado um instante e saiu para avisar que não haveria retirada pela manhã. Foi ele quem precisou explicar por que desfazia, tão depressa, uma previsão que já dera por certa.
 
-Na mesa, Lia escreveu “interesse confirmado; saída não marcada”. Fez isso no seu papel, não no registro de Cida. Quando ergueu os olhos, viu Raul alcançar a entrada do pátio sem tirar o telefone do bolso. Esperava o retorno, ela sabia. Mesmo assim ele não parou junto ao portão, como se já tivesse alguém do outro lado. Continuou pelo caminho que teria de fazer com venda ou sem venda.
+Na mesa, Lia escreveu “interesse confirmado; saída não marcada”. Fez isso no seu papel, não no registro de Cida. Sabia que Raul ainda esperava uma resposta. Quando ergueu os olhos, viu-o seguir pelo pátio sem tirar o telefone do bolso.
 
 ## 9. Mais não é automaticamente melhor
 
@@ -54,7 +54,7 @@ Lia chegou na hora combinada para olhar os cadernos, depois de organizar o deslo
 
 — Aí eu consigo ficar com mais alguns.
 
-Lia procurou a curva marcada pela água. No desenho, a distância até ela cabia no espaço entre duas unhas. Quando o caminho ficara ruim, aquela distância ocupara quase uma manhã na vida de Raul. Ela não podia dizer como seria da próxima vez. Tinha visto o suficiente para saber que uma linha bem traçada não encurtava uma curva que alguém precisaria percorrer.
+Lia procurou a curva marcada pela água. No desenho, a distância até ela cabia no espaço entre duas unhas. Quando o caminho ficara ruim, aquela distância ocupara quase uma manhã na vida de Raul. Ela não podia dizer como seria da próxima vez.
 
 Cida trouxe dois cadernos. Um era o de anotar o que havia. O outro, o que entrava e saía do caixa. Raul começou pelo primeiro. Disse que a cria retida valia alguma coisa, ainda que ele não tivesse decidido vendê-la. Cida concordou. Depois abriu o segundo. Lia viu os lugares onde já havia pagamento feito e os lugares onde ainda não havia confirmação. O risco na folha antiga não desaparecera só porque agora falavam de aumento.
 
@@ -82,11 +82,11 @@ Raul entrou, ouviu a última parte e riu.
 
 Ele riu de novo, mas menos. Pôs o recibo do conserto da porteira velha no caderno do caixa. Estava pago. No verso do desenho, ao lado da medida da velha, anotou: *troca, falta separar o dinheiro*. Passou o dedo na linha da dobra e guardou a folha sem rasgá-la. A abertura continuaria no desenho. Não chamaria ninguém para começar a mexer no lugar, nem ia contar com um lote maior naquela estação. Pediu a Cida que deixasse o caderno da rotina e o de entradas disponíveis para o que de fato combinassem sobre o trabalho de amanhã.
 
-Quando Lia se levantou para ir, viu pelo vão da janela o mesmo terreno que Raul desenhara. Nada impedia que ele voltasse ao papel mais tarde. Mas, naquele dia, desistir de iniciar os trabalhos significava que o que já existia não teria de pagar o preço de uma promessa que ninguém havia aceitado.
+Lia se levantou para ir. Pela janela, viu o mesmo terreno que Raul desenhara.
 
 ## 9A. Do outro lado do caderno
 
-Lia já tinha a mão na alça da bolsa quando Cida viu que ela ainda olhava para a folha dobrada no bolso de Raul. Não era a abertura no desenho que a prendia. Era a facilidade com que, ao pensar no que um dia poderia vender, Lia deixava o dinheiro aparecer na mesma hora em que aparecia a vontade de vendê-lo. Fazia isso até quando desenhava para si, no papel, uma vida em que ainda não tinha o primeiro animal.
+Lia já tinha a mão na alça da bolsa quando Cida viu que ela ainda olhava para a folha dobrada no bolso de Raul. Nas contas de Lia, o dinheiro aparecia assim que ela imaginava a venda. Fazia isso até com a cria de um animal que ainda não tinha.
 
 — Ainda dá tempo de uma conta? — perguntou Cida.
 
@@ -104,13 +104,13 @@ Depois Cida virou a folha.
 
 Em ambas as versões, havia cento e oitenta guardados no primeiro dia. Uma despesa de cento e cinquenta vencia no dia oito; outra, de cento e trinta, no dia doze. Trezentos e cinquenta já tinham saído antes de abrir aquele calendário. Eram parte do custo da história, não uma saída nova. Lia pôs os dois vencimentos debaixo das duas colunas. No dia quatro alguém com poder para decidir aceitava a proposta, em cada versão. Não era alguém que só recebera a notícia, nem alguém que se oferecera para carregar o animal. Nesse ponto, as colunas ainda podiam ser a mesma.
 
-Na primeira versão, o dinheiro entrava no dia cinco. Só no papel havia comprovante suficiente para conferir que os novecentos estavam na conta e estavam disponíveis. A entrega ficava para o dia nove, se a pessoa autorizada e o destino tivessem sido realmente confirmados e as condições para a saída estivessem em ordem. Cida fez Lia escrever ao lado daquele cinco o que continuava de pé: ainda havia animal sob guarda; ainda havia o que cumprir, ou o que resolver se a entrega não acontecesse. Lia achava que depois de receber ficaria mais à vontade. Era verdade. Não era verdade que teria menos obrigações.
+Na primeira versão, o dinheiro entrava no dia cinco. Só no papel havia comprovante suficiente para conferir que os novecentos estavam na conta e estavam disponíveis. A entrega ficava para o dia nove, se a pessoa autorizada e o destino tivessem sido realmente confirmados e as condições para a saída estivessem em ordem. Cida fez Lia escrever ao lado daquele cinco o que continuava de pé: ainda havia animal sob guarda; ainda havia o que cumprir, ou o que resolver se a entrega não acontecesse. Lia achava que depois de receber ficaria mais à vontade.
 
 Na segunda versão, a entrega ficava no mesmo dia nove, sujeita às mesmas verificações, e o dinheiro só entrava no dia vinte e quatro. Lia escreveu oitocentos nas duas pontas. Levou a folha um pouco para longe, satisfeita com a simetria, até que Cida pousou o dedo no doze.
 
 — Aqui, não lá embaixo.
 
-Lia voltou ao dia oito da segunda coluna. Sobravam trinta. No doze, faltariam cem para honrar o que vencia. O traço que ela tinha feito por baixo dos oitocentos perdeu a graça. Aquela falta não era uma conta que alguém já pagara com dinheiro invisível. Se não houvesse outra cobertura confirmada e os cento e trinta ficassem inteiramente sem pagar, ainda haveria trinta no caixa e cento e trinta em aberto. Ainda que os novecentos chegassem mais tarde, não chegariam a tempo de voltar ao dia doze.
+Lia voltou ao dia oito da segunda coluna. Sobravam trinta. No doze, faltariam cem para honrar o que vencia. O traço que ela tinha feito por baixo dos oitocentos perdeu a graça. Se não houvesse outra cobertura confirmada e os cento e trinta ficassem inteiramente sem pagar, ainda haveria trinta no caixa e cento e trinta em aberto. Ainda que os novecentos chegassem mais tarde, não chegariam a tempo de voltar ao dia doze.
 
 Raul passou o dedo pela borda do papel sem puxá-lo para si. Quinze minutos antes, a pergunta que lhe interessava era quanto um espaço a mais acrescentaria ao que tinha. Na conta de Cida, não havia diferença nem nos duzentos e setenta que sobravam depois dos custos inventados, quando tudo era cumprido, nem no saldo do último dia, se todo o caminho fosse financiável. Tinha sido suficiente trocar o dia de receber para que a segunda estrada deixasse de caber no papel.
 
@@ -122,31 +122,31 @@ Raul bateu de leve no próprio bolso, onde guardara a folha do desenho.
 
 Parecia uma frase simples até Cida perguntar de que trabalho ele falava. Com uma única matriz, Lia pensou primeiro no dia em que talvez não houvesse cria: alguém ainda teria de responder pelo animal, e dinheiro de cria inexistente não entraria. Num rebanho pequeno, Cida imaginou uma pessoa que já dava conta do serviço, mas começaria a faltar se as novas tarefas passassem por cima do horário que ela aceitara. Numa operação com vários lotes, estoque e gente para se revezar, Raul imaginou a venda crescendo e a conta apertando, porque abrir mais espaço exigiria gastos antes de os compradores pagarem. A mesma ajuda não crescia só porque a folha ganhava uma coluna.
 
-Cida perguntou o que faria Raul reabrir o desenho. Ele não disse que esperaria até o dinheiro da venda resolver tudo. Falou de uma cobertura que alguém de fato aceitasse no período ruim, e de dinheiro disponível antes das novas despesas, sem tomar do cuidado que já devia. Se conseguisse uma coisa sem a outra, a linha continuaria no bolso. Lia percebeu que essa também era uma resposta para quem preferisse não crescer, mesmo quando pudesse. O espaço não se ofendia por ficar em branco.
+Cida perguntou o que faria Raul reabrir o desenho. Ele falou de uma cobertura que alguém de fato aceitasse no período ruim, e de dinheiro disponível antes das novas despesas, sem tomar do cuidado que já devia. Se conseguisse uma coisa sem a outra, a linha continuaria no bolso. Lia percebeu que essa também era uma resposta para quem preferisse não crescer, mesmo quando pudesse.
 
 Havia tempo só para guardar o papel. Antes de dobrá-lo, Lia fez um quadrado no dia vinte e quatro e deixou o interior branco. Ao lado escreveu que, na versão com prazo, o exercício só se fecharia conferindo no dia combinado se o valor aparecera e se dizia respeito àquele lote. Se aparecesse no mês seguinte, a linha mudaria de mês, não de nome. Cida concordou em marcar a conferência no próprio papel do exercício, sem marcar encontro, nem fingir que qualquer depósito da fazenda seria delas para conferir juntas.
 
-A bolsa enfim subiu do banco. No caderno de verdade da fazenda, nada tinha entrado por causa daquela conta. O risco antigo continuava no mesmo lugar. Mas a folha inventada saiu com Lia: agora, quando imaginava uma venda, havia um dia em que o dinheiro ainda não estava ali, e uma pessoa que teria de responder pelo que vencia enquanto ele não chegasse.
+Cida voltou ao caderno da fazenda. O risco do recebimento antigo continuava no mesmo lugar. Lia guardou o exercício com o quadrado ainda em branco.
 
 ## 10. Quem chega amanhã
 
-Aquele encontro não começou cedo. Raul tivera uma manhã ocupada na fazenda e Cida deixara o caderno longe da janela, para que a umidade da noite não envergasse mais folhas. Lia chegara no horário que de fato conseguira combinar. Na porta, antes de entrar, esperou que um deles a visse. O costume de visitar não tinha transformado a casa numa passagem livre.
+Quando Lia chegou à hora combinada, Raul já tinha trabalhado a manhã na fazenda. Cida deixara o caderno longe da janela, para que a umidade da noite não envergasse mais folhas. Na porta, antes de entrar, Lia esperou que um deles a visse.
 
 Cida estava lendo em voz baixa um trecho escrito por Raul. Ele pusera ali, ao lado de cada tarefa que não podia ficar sem alguém, o nome que imaginava chamar. Alguns já estavam riscados. Num canto, numa letra mais apertada, havia um comentário: “aguarda resposta”. Raul morava com aquela rotina havia tanto tempo que conhecia o que faltava antes de se dar conta de que outra pessoa não teria como saber. Agora precisava descobrir o que deixaria numa página útil mesmo se não pudesse ser consultado.
 
 — A de amanhã ficou sem resposta — disse Cida.
 
-Raul olhou a anotação. O que procurava saber era se alguém poderia cobrir uma ausência que ele planejava para breve. Não havia pedido ainda aceito. Ele pegou o telefone para avisar que poderia marcar sua saída em outra data. Havia uma diferença entre poder adiar a visita que queria fazer e poder deixar sem atenção o que já dependia dele. Não a disse em voz alta. Lia viu o modo como ele escolheu qual mensagem mandar primeiro.
+Raul olhou a anotação. Ainda não tinha quem o cobrisse. Pegou o telefone para avisar que podia deixar a visita para outro dia. Lia viu qual mensagem escolheu mandar primeiro.
 
 Cida aceitou ficar com as folhas na mesa e anotar as respostas que chegassem. Quando Raul mencionou que assim ela poderia dar por resolvida a manhã, Cida fechou o caderno devagar.
 
 — Eu posso deixar escrito o que a pessoa respondeu. Não posso responder por ela.
 
-Ele ficou com a boca entreaberta. Pensara que aquela ajuda fosse um pouco maior. Não acusou Cida de má vontade; retirou do comentário o que supusera e colocou a informação no lugar certo. Continuavam sendo duas pessoas com tarefas diferentes, mesmo quando sentavam à mesma mesa e queriam que a fazenda desse certo.
+Raul ficou com a boca entreaberta. Tinha contado com mais. No caderno, a manhã continuou sem resposta.
 
-Lia tinha trazido consigo a folha em que anotara, no princípio, o que lhe parecia indispensável para conseguir o primeiro animal. Passou alguns minutos relendo os espaços que deixara em branco. Antes, tinha vergonha deles. Em casa, chegara a escrevê-los de novo numa folha limpa para que ficassem alinhados, como se alguém pudesse julgar o desejo dela por causa da letra. Agora havia marcas suficientes para saber por que um espaço não podia ser preenchido. Não tinha encontrado um local cujo uso estivesse demonstrado; seu horário ainda mudava; ninguém havia aceitado cobrir uma ausência. A lista já não acusava ninguém.
+Lia tinha trazido consigo a folha em que anotara, no princípio, o que lhe parecia indispensável para conseguir o primeiro animal. Passou alguns minutos relendo os espaços que deixara em branco. Antes, tinha vergonha deles. Em casa, chegara a escrevê-los de novo numa folha limpa para que ficassem alinhados, como se alguém pudesse julgar o desejo dela por causa da letra. Agora havia marcas suficientes para saber por que um espaço não podia ser preenchido. Não tinha encontrado um local cujo uso estivesse demonstrado; seu horário ainda mudava; ninguém havia aceitado cobrir uma ausência.
 
-Na mesa, Cida perguntou se Lia queria mais uma visita. Não prometeu prática nem disse que estaria lá sempre. Poderiam, se Raul confirmasse um dia de que dispusesse e Lia pudesse chegar e voltar, retomar juntos o exercício de registro. Seria uma folha fictícia outra vez, embora agora pudessem fazê-la mais difícil. Cida tinha pensado em trazer duas fichas com informações que parecessem se completar; só uma pertenceria ao conjunto de animais imaginados.
+Na mesa, Cida perguntou se Lia queria mais uma visita de exercício. Precisavam confirmar um dia que desse para Raul e em que Lia pudesse chegar e voltar. Seria outra folha fictícia. Cida tinha pensado em trazer duas fichas com informações que parecessem se completar; só uma pertenceria ao conjunto de animais imaginados.
 
 Lia abriu a boca para dizer que sim ao próximo sábado. Lembrou que ainda não tinha visto a escala do trabalho.
 
@@ -156,9 +156,9 @@ Cida sorriu sem levantar os olhos.
 
 — Combinado. Depois me pergunta.
 
-Não era um convite aceito para uma manhã determinada. Lia fechou o caderno sem acrescentar data. Na folha do primeiro animal, porém, escreveu uma frase inteira onde antes deixara só traços: não ia assumir a guarda no tempo que tinha imaginado. A decisão a entristeceu mais do que esperava. Havia manhãs em que ela só suportara a volta do trabalho porque, na janela do ônibus, vira os terrenos clareando e conseguira pensar que algum dia atravessaria uma porteira sem pedir a ninguém. Queria isso ainda. Escrever o adiamento não apagava a paisagem da janela nem a fazia menos sua.
+Lia fechou o caderno sem acrescentar data. Na folha do primeiro animal, porém, escreveu uma frase inteira onde antes deixara só traços: não ia assumir a guarda no tempo que tinha imaginado. A decisão a entristeceu mais do que esperava. Havia manhãs em que ela só suportara a volta do trabalho porque, na janela do ônibus, vira os terrenos clareando e conseguira pensar que algum dia atravessaria uma porteira sem pedir a ninguém. Queria isso ainda.
 
-Raul retornou do terreiro. Não tinha prometido a saída; deixara seu compromisso para outro dia. Continuaria responsável pelos animais e procuraria nova combinação antes de se ausentar. Cida pôs a resposta dele, com suas próprias palavras, no caderno. Quando Lia lhe mostrou a frase escrita na folha antiga, Raul demorou a ler. Talvez procurasse onde aquilo deixava espaço para o sonho. Depois devolveu a folha sem dobrá-la.
+Raul voltou do terreiro. Tinha deixado a visita para outro dia. Continuaria responsável pelos animais e procuraria nova combinação antes de se ausentar. Cida pôs a resposta dele, com suas próprias palavras, no caderno. Quando Lia lhe mostrou a frase escrita na folha antiga, Raul demorou a ler. Depois devolveu a folha sem dobrá-la.
 
 — Se quiser trazer as perguntas na próxima, traga.
 
