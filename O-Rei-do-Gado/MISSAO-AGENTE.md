@@ -23,3 +23,6 @@ Executar [D010](D010-EDICAO-UNITARIA.md) imediatamente: mapa único começo–me
 
 ## D011 — executar a missão da Editora
 Aplicar imediatamente [D011](D011-REVISAO-EDITORIAL-INDEPENDENTE.md) e [protocolo](../Editora/PROTOCOLO-EDITORIAL.md). Coordenação designa funções Sol alto quando disponíveis; original separado de contexto autoral, leitura ingênua, edição do corpo completo, revalidação independente e exportação única após aceite. Priorizar reparar compreensão em vez de anexar novos conteúdos.
+
+## D012 — escrever o livro real
+Executar [D012](D012-PRODUCAO-DA-OBRA.md) agora: estudo aplicado, arquitetura dramática única, reescrita integral orientada a interesse, personagem e conhecimento; revisão editorial independente; PDF/EPUB de publicação sem protótipos enviados nem anotações de rodapé. Preservar pesquisa, continuidade e escopo, não a redação anterior por obrigação.
