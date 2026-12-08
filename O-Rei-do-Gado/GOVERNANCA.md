@@ -29,3 +29,6 @@ A [D008](D008-ARCO-DE-FORMACAO.md) vincula a narrativa principal ao arco do zero
 
 ## D009 — qualidade literária
 A [D009](D009-QUALIDADE-LITERARIA.md) é vinculante: revisão integral da voz, dos capítulos e das transições, crivo independente e preservação de evidências e continuidade. G10/G11 exigem comprovação de qualidade literária, não detecção de IA.
+
+## D010 — edição unitária
+A [D010](D010-EDICAO-UNITARIA.md) rege a integração global e a entrega da primeira edição em volume único em 07/12/2026. Um editor responsável pelo todo; revisar, fundir e reordenar quando necessário; leitura linear e auditoria de conjunto antes do aceite. Preservar histórico e critérios D007–D009.
