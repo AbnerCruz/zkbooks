@@ -38,9 +38,9 @@ Em casa, Lia tirou da bolsa a folha da fábrica. A palavra *bezerro* continuava 
 
 ## 2. Ver não é saber fazer
 
-No sábado seguinte, a placa estava no mesmo lugar. Atrás dela, um cachorro ocupava metade da passagem, deitado com o focinho para fora da sombra. Lia esperou junto ao portão até Cida vir buscá-la. Ao atravessar o pátio, o cheiro chegou de uma vez, quente onde já batia sol. Lia tentou identificar nele aquilo que conhecia da cidade. Havia alguma coisa de roupa úmida esquecida num balde, outra que não soube nomear. Na varanda, Raul trazia terra no vinco do polegar. Tinha mudado um serviço daquela manhã para abrir espaço para a visita, mas ainda deu duas olhadas para a estrada, esperando a pessoa que tinha aceitado cobri-lo.
+No sábado marcado, Lia refez a pé o caminho que tinha experimentado com a sacola do mercado. Atrás do portão com a placa, um cachorro ocupava metade da passagem, deitado com o focinho para fora da sombra. Ela esperou Cida vir buscá-la. Ao atravessar o pátio, sentiu um cheiro de roupa úmida esquecida num balde, misturado a outro que não soube nomear. Na varanda, Cida apresentou Raul. Ele tinha terra no vinco do polegar e, enquanto cumprimentava os visitantes, olhou duas vezes para a estrada. Ainda esperava a pessoa que vinha cobrir o serviço dele.
 
-Da varanda dava para ver o corredor por onde andavam os funcionários e, além da cerca, parte do terreno. Cida mostrou onde os visitantes ficariam. Lia só percebeu quanto havia entendido errado o tamanho do lugar quando dois animais que pareciam lado a lado se separaram: um estava muito mais longe, perto de um barranco. O mais próximo viu os rostos na varanda, levantou a cabeça por um instante e continuou mastigando.
+Cida mostrou, da varanda, até onde os visitantes podiam ir pelo corredor de fora. Dali viam os funcionários passar e, além da cerca, parte do terreno. Lia só percebeu quanto havia entendido errado o tamanho do lugar quando dois animais que pareciam lado a lado se separaram: um estava muito mais longe, perto de um barranco. O mais próximo viu os rostos na varanda, levantou a cabeça por um instante e continuou mastigando.
 
 — Qual deles é seu? — perguntou Lia.
 
@@ -48,7 +48,7 @@ Raul levou um momento para entender que ela falava com ele. Disse que respondia 
 
 — E começar o quê?
 
-Lia não sabia o que dizer sem que soasse infantil. Raul também não esperou uma resposta. A pessoa que ia assumir o serviço apareceu à porta do pátio e ele foi conversar com ela. Cida ficou onde estava. Tinha levado um caderno grosso para anotar um recado, mas não o abriu para mostrar aos visitantes. Primeiro falou com Raul quando ele passou de volta, conferindo se ambos ainda esperavam a mesma coisa daquela manhã. Ele tinha combinado entregar a ela um registro; referia-se ao fim do dia. Ela o esperava antes do almoço. Em poucas palavras acertaram qual informação Cida de fato precisava mais cedo. Raul saiu com uma anotação no bolso e deixou de parecer, aos olhos de Lia, a pessoa da casa que vinha com todas as respostas prontas.
+Lia não sabia o que dizer sem que soasse infantil. Antes que respondesse, chegou a pessoa que vinha cobrir Raul. Ele foi falar com ela no pátio. Cida ficou na varanda com o caderno em que organizava os registros da criação. Quando Raul passou de volta, ela perguntou pelo registro que esperava antes do almoço. Ele tinha entendido que podia entregar no fim do dia. Acertaram qual informação ele podia dar mais cedo; o papel ficava para depois. Raul saiu com uma anotação no bolso.
 
 Perto do fim, Cida perguntou se Lia queria ficar mais um pouco para experimentar uma anotação. Não era para passar a limpo nada da propriedade. Cida trouxera dois desenhos esquemáticos, toscos, feitos com régua, e folhas com a palavra *ensaio* na margem. Pôs um lápis na mesa. Lia tinha curiosidade de pegar o outro caderno, o verdadeiro. Aceitou assim mesmo.
 
@@ -72,17 +72,17 @@ Lia ficou um pouco desapontada. Gostaria de sair dali com uma habilidade que pud
 
 — Outra visita tem de ser combinada outra vez. Hoje a gente pôde — disse Cida, olhando a hora. — Não sei como vai ser no mês que vem.
 
-Lia agradeceu. Raul já estava no outro lado do pátio; o dia dele não acabara com a saída dos visitantes. Ela esperou na placa até ouvir o trinco encaixar atrás de si, e refez o caminho a pé. No mural do bairro havia um papel novo: *Área disponível para criação*. Embaixo, uma direção abreviada e um nome. A primeira reação de Lia foi procurar algo que dissesse o tamanho do terreno. Não dizia. Antes, ela talvez tivesse copiado a direção e começado a imaginar para onde levar o animal. Abriu a folha do ensaio contra a madeira. No verso escreveu o que o anúncio permitia dizer, sem completar pelo que lembrava da paisagem: *alguém colocou um aviso sobre uma área*. Deixou espaço para a pergunta que faria primeiro.
+Lia agradeceu. Raul já estava no outro lado do pátio; o dia dele não acabara com a saída dos visitantes. Ela esperou na placa até ouvir o trinco encaixar atrás de si, e refez o caminho a pé. Na volta, parou no mural da associação. Havia um papel novo: *Área disponível para criação*. Embaixo, uma direção abreviada e um nome. A primeira reação de Lia foi procurar algo que dissesse o tamanho do terreno. Não dizia. Antes, ela talvez tivesse copiado a direção e começado a imaginar para onde levar o animal. Abriu a folha do ensaio contra a madeira. No verso escreveu o que o anúncio permitia dizer, sem completar pelo que lembrava da paisagem: *alguém colocou um aviso sobre uma área*. Deixou espaço para a pergunta que faria primeiro.
 
 ## 2A. Antes de soltar o papel
 
 *Ficção didática.*
 
-A ponta do aviso escapou debaixo do polegar de Lia. Ela estendeu a mão para pegá-la e quase derrubou a própria folha no vão entre o mural e a parede.
+A ponta do aviso escapou debaixo do polegar de Lia. Ela estendeu a mão para pegá-la e quase derrubou a folha do ensaio no vão entre o mural e a parede.
 
 — Não puxa por aí — disse Cida, atrás dela. — Essa fita leva os dois.
 
-Cida vinha pelo mesmo passeio com a pasta e o caderno encostados ao peito. O anúncio da área estava preso por uma tira que também pegava o papel de baixo. Eram da mesma cor, de tanto sol, mas o de baixo era o aviso da visita de que as duas acabavam de voltar. Cida o reconheceu pela letra. Cida tinha posto aquele aviso ali e combinado com Raul que o tiraria depois da visita. Pousou o caderno fechado no banco.
+Cida tinha vindo a pé da fazenda pelo mesmo caminho, com a pasta e o caderno encostados ao peito. A fita que segurava o aviso da área pegava também o de baixo: era o aviso da visita, que Cida tinha colocado ali e combinado com Raul que tiraria depois. Ela pousou o caderno no banco ao lado da porta da associação.
 
 — Seguro o de cima pra você tirar o seu — disse Lia. — Depois me mostra como você deixaria lugar naquela linha do ensaio pra completar o número quando der pra ler?
 

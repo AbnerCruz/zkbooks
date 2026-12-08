@@ -40,15 +40,13 @@ Cida confirmou e acrescentou o horário aproximado à observação. Na linha seg
 
 — Você vai querer que eu te avise como ficou? — perguntou Raul.
 
-Lia quis. Deixaram a conversa para a visita seguinte, se conseguissem acertar outra data. Cida ficou com o registro da operação. Lia levou o seu rascunho. Quando Raul a deixou no ponto combinado, ela ainda tinha algum tempo antes do trabalho. Sentou-se num banco e abriu a folha de novo. Ao lado de *casco*, escreveu: *vi uma mudança; não vi a causa*.
-
-Na bolsa, Lia pôs o papel com as datas possíveis para a próxima conversa por cima do orçamento. Precisaria combinar a próxima folga antes de contar com ela.
+Lia quis. Deixaram a conversa para a próxima visita, se encontrassem uma data. Cida ficou com o registro da fazenda; Lia pôs o rascunho na bolsa.
 
 ## 6A. Antes de dizer que serve
 
-No ponto, Lia tirou da bolsa o papel com as datas possíveis. Queria encaixar uma delas entre o trabalho e o dia em que prometera ajudar em casa. Vieram junto duas fichas menores, presas por um clipe.
+Ainda na varanda, à espera de Raul, Lia tirou o rascunho da bolsa. A palavra riscada ainda se lia. Tinha visto a vaca erguer a pata e se adiantara ao que sabia.
 
-Pouco antes, na varanda, Lia ainda estava incomodada com a palavra riscada no caderno. Tinha visto a vaca erguer a pata e se adiantara ao que de fato sabia. Cida puxou do fundo de uma gaveta um desenho de bovino feito num pedaço de papelão. O contorno tinha sido remendado com fita. A mão de quem o desenhara apertara tanto o lápis que era possível sentir, pelo lado de trás, a curva comprida da barriga.
+Cida puxou do fundo de uma gaveta um desenho de bovino feito num pedaço de papelão. O contorno tinha sido remendado com fita. A mão de quem o desenhara apertara tanto o lápis que era possível sentir, pelo lado de trás, a curva comprida da barriga.
 
 — Eu achava que eram quatro estômagos — disse Lia.
 
@@ -80,15 +78,15 @@ Cida devolveu a Lia o papel de treino. Uma linha dizia que ela podia comparar o 
 
 Raul apareceu na porta com a chave. Olhou para as fichas, depois para o relógio. Dava tempo de levar Lia até o ponto, como tinham combinado. Cida prendeu os cartões com o clipe. Antes de os devolver, perguntou se Lia queria que escrevesse a resposta certa no verso. Lia disse que não. Preferia guardar a primeira marca, a que fizera quando não sabia ainda o que a palavra escondia.
 
-No banco do ponto, com os papéis abertos no colo, ela examinou de novo aquela marca. Na primeira ficha ainda era vaca para a tabela que contava por idade. Na segunda, o primeiro parto continuava registrado, fosse qual fosse a palavra de outra planilha. Lia achou um canto onde anotar mais uma pergunta para Cida: *quando a gente abrir o caderno de verdade, que história esse campo foi feito para guardar?*
+Raul a deixou no ponto combinado. No banco, Lia abriu primeiro o rascunho e escreveu ao lado de *casco*: *vi uma mudança; não vi a causa*. Depois tornou a olhar a marca na ficha. Na primeira ficha ainda era vaca para a tabela que contava por idade. Na segunda, o primeiro parto continuava registrado, fosse qual fosse a palavra de outra planilha. Lia achou um canto onde anotar mais uma pergunta para Cida: *quando a gente abrir o caderno de verdade, que história esse campo foi feito para guardar?*
 
-Dobrou as fichas junto com as datas. Para a próxima visita, ainda teria de conseguir folga, confirmar a ida e a volta e ouvir dos dois o que poderia fazer ali.
+Dobrou as fichas junto com as datas que podiam servir para outra visita. Ainda precisava encaixar uma delas entre o trabalho e o dia em que prometera ajudar em casa, confirmar a ida e a volta e ouvir dos dois o que poderia fazer ali.
 
 ## 7. Do nascimento ao desmame
 
-A conversa aconteceu na mesa da cozinha, quase um mês depois. A veterinária tinha avaliado a vaca da mancha, disse Raul. O acompanhamento continuava a cargo dele, e Cida tinha anotado a avaliação no lugar reservado às orientações da profissional. Lia não recebeu a tarefa de interpretar aquele registro. Naquele dia tinham aberto outro caderno, o do lote que passara pelo período de reprodução meses antes da primeira visita dela.
+Quase um mês depois, Lia voltou à fazenda. Da porta da cozinha, Raul contou que a veterinária tinha avaliado a vaca da mancha no focinho. Ele continuava responsável pelo acompanhamento. Cida anotara a avaliação no caderno em que guardava as orientações da veterinária. Lia não ia mexer nesse caderno. Depois que Raul saiu, Cida trouxe o de outro grupo de animais, um lote que passara pelo período de reprodução meses antes da primeira visita de Lia.
 
-Cida o trouxe porque uma parte de suas anotações precisava ser passada a limpo. Pôs à esquerda os registros mais antigos e, à direita, as folhas das visitas recentes. Lia conhecia aquele jeito de organizar coisas: quando chegava ao trabalho depois de uma folga, gostava que as pendências a esperassem separadas do que já estava resolvido. Não gostava de ser a pessoa que descobria, no meio da tarde, que o papel mais limpo era o menos confiável.
+Cida precisava passar a limpo parte das anotações. Pôs à esquerda os registros mais antigos e, à direita, as folhas das visitas recentes. Lia conhecia aquele jeito de organizar coisas: quando chegava ao trabalho depois de uma folga, gostava que as pendências a esperassem separadas do que já estava resolvido. Não gostava de ser a pessoa que descobria, no meio da tarde, que o papel mais limpo era o menos confiável.
 
 Na lista antiga havia dez fêmeas que tinham entrado no grupo de reprodução. Na data daquela lista, duas ainda não tinham parido e estavam anotadas como novilhas. Entre as outras, a lista registrava vacas que já tinham parido mais de uma vez e uma que já tivera seu primeiro bezerro. Lia apontou para dez marcas no alto da folha, ao lado dos números dos animais.
 
@@ -104,9 +102,9 @@ Cida levantou um dedo. Foi até o armário da cozinha, pegou duas canecas e deix
 
 Lia refez a linha: seis prenhezes entre oito fêmeas com avaliação registrada. Logo abaixo, deixou outra: oito avaliações entre as dez que entraram no grupo. A primeira quase não coube no espaço que tinha deixado para o número.
 
-Raul entrou, tirou o boné e ficou de pé ao lado da cadeira, examinando uma anotação que tinha trazido do bolso. Era sobre um nascimento recente. Ele conseguia identificar a mãe, havia visto a cria viva e lembrava a data. Lia anotou os três fatos no papel de treino. Deixou espaço para outro campo. Já tinha visto gente escrever *garantido* numa lista de trabalho para algo que nem saíra do lugar de origem. Ali seria ainda mais estranho dar por concluído o que mal começara.
+Raul voltou à cozinha, tirou o boné e ficou de pé ao lado da cadeira, examinando uma anotação que tinha trazido do bolso. Era sobre um nascimento recente. Ele conseguia identificar a mãe, havia visto a cria viva e lembrava a data. Lia anotou os três fatos no papel de treino. Deixou espaço para outro campo. Já tinha visto gente escrever *garantido* numa lista de trabalho para algo que nem saíra do lugar de origem. Ali seria ainda mais estranho dar por concluído o que mal começara.
 
-Naquele fim de tarde, esperaram a hora tranquila de ir até o ponto combinado do lado de fora. Raul mostrou uma fêmea que tinha acabado de ter a primeira cria. Agora ela era uma vaca de primeiro parto. O bezerro avançou uma distância curta e voltou para perto da mãe. Tinha um jeito sério de decidir para onde iria, com as pernas ainda pouco firmes. Ficaram ali até que o animal se deitasse. Na volta à mesa, Lia fez uma pergunta que antes teria vergonha de fazer:
+No fim da tarde, foram até o ponto de observação, do lado de fora da cerca. Raul apontou a mãe e o bezerro que ela acabara de ter. Era o primeiro parto daquela vaca. O bezerro avançou uma distância curta e voltou para perto da mãe. Tinha um jeito sério de decidir para onde iria, com as pernas ainda pouco firmes. Ficaram ali até que o animal se deitasse. Na volta à mesa, Lia fez uma pergunta que antes teria vergonha de fazer:
 
 — O que é que vocês chamam de desmame?
 
@@ -126,7 +124,7 @@ Cida não tirou o nascimento da conta para deixar o total mais fácil. Também n
 
 Quando voltaram aos registros de desmame daquele grupo, já se tinham passado meses. Havia registro de que o bezerro que Lia vira deitar perto da mãe estava vivo quando deixou de mamar. De uma das crias que ela só conhecia pelo número, ainda faltava conferir a informação. O total ficou em aberto.
 
-Cida afastou o caderno da cria e trouxe o registro da venda de um lote anterior, que já tinha saído da propriedade. Era outro lote, não aquele que vinham acompanhando. O registro ainda mostrava um saldo em aberto. Dali não dava para confirmar se o dinheiro tinha entrado. Lia já tinha a boca aberta para perguntar quanto a venda rendera. Reconheceu a pergunta que vinha antes.
+Cida afastou o caderno das crias e abriu outro papel. Era a venda de um lote anterior, que já tinha saído daquela fazenda. A saída estava registrada; o papel não bastava para confirmar a entrada do dinheiro. Lia tinha a boca aberta para perguntar quanto a venda rendera. Reconheceu a pergunta que vinha antes.
 
 — O que aconteceu até aqui?
 

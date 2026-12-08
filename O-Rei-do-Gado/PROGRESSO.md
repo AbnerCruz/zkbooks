@@ -656,3 +656,7 @@ A narrativa de 28 capítulos não foi estendida. Atualizamos os doze domínios n
 ## 2026-12-08, Brasília — D011, recepção da Editora e abertura
 
 [D011 na main](https://github.com/AbnerCruz/zkbooks/blob/020056c5ae6d1140209c7b5c1f8820566db05ace/O-Rei-do-Gado/D011-REVISAO-EDITORIAL-INDEPENDENTE.md) recebida. [C1 reescrito e duas leituras de contexto novo](08-Validacao/D011/ABERTURA-E-LEITURAS.md). O leitor reconhece mural, trabalho e mercado antes de depender dessas informações. Ainda restam a revisão de corpo do restante, crivo integral e provas. R8 preservada; expansão do acervo suspensa salvo necessidade editorial direta.
+
+## 2026-12-08, Brasília — D011, edição de corpo em seis partes
+
+[Mapa C1–28, decisões e provas que faltam](08-Validacao/D011/MAPA-E-REVISAO-DE-CORPO.md). C2–15: caminhos, funções, vínculo dos papéis e situações simuladas ganham contexto no corpo. C16–28: relógio desde a entrada de Estrela, relações de trabalho, áreas, chegada/saída do gado e caixa. Manter a retomada por Consulta/Caderno, leitura sem pistas, copidesque, E6 e E8 antes de exportar. Não é uma edição aprovada nem nova entrega de PDF.

@@ -4,13 +4,13 @@
 
 ## 8. O sim do comprador
 
-Naquele sábado, o telefone de Raul vibrou sobre a mesa e arrastou o canto de uma nota antiga. Ele o virou com dois dedos. Na tela havia a fotografia dos animais que mostrara ao comprador e, embaixo, uma resposta curta.
+Num sábado, Lia estava com Cida e Raul à mesa da cozinha da fazenda. O telefone de Raul vibrou e arrastou o canto de uma ficha antiga. Ele o virou com dois dedos. Na tela havia a fotografia dos animais que mostrara ao comprador e, embaixo, uma resposta curta.
 
 — Ele fica com o lote.
 
 Raul disse aquilo olhando para o pátio, como se a frase já tivesse aberto espaço lá fora. Lia o acompanhou com os olhos. Do lugar onde estava, via a lateral do galpão, a sombra curta da calha e um bezerro que ainda levava uns segundos para achar a mãe quando ela passava atrás de outro animal.
 
-Cida puxou a nota que o telefone deslocara e alisou o papel com a mão. O movimento deixou à mostra o caderno aberto. Numa linha antiga estava a saída de um lote anterior, que não era o da mensagem de Raul. A nota na mão de Cida era a ficha de um dos animais daquele lote, que já tinha deixado a fazenda. No caderno, na casa do recebimento do lote anterior, restava um risco a lápis. Lia se lembrava dele. Fazia tempo que passava por aquela página e imaginava que o risco fosse só um jeito de Cida marcar o que já estava resolvido.
+Cida puxou a ficha que o telefone deslocara. Era de um dos animais do lote antigo que ela e Lia tinham visto no caderno. Esse lote já tinha saído da fazenda. Os da foto ainda estavam ali. Na coluna do recebimento da venda antiga restava um risco a lápis. Lia se lembrava dele. Até então, tinha tomado aquele risco por marca de conta resolvida.
 
 — E esse daqui? — perguntou.
 
@@ -36,9 +36,9 @@ Raul apagou o texto em que marcava a hora. Perguntou ao comprador quem cuidaria 
 
 — Às vezes ele desiste — disse, sem dirigir a frase a ninguém.
 
-Raul queria a venda. Na véspera, tinha deixado de acertar outro trabalho para conservar aquela manhã disponível. Agora não recuperaria o dia inteiro só porque apagara uma mensagem.
+Raul queria a venda. Na véspera, tinha deixado de acertar outro trabalho para conservar a manhã seguinte livre. Agora não recuperaria o dia inteiro só porque apagara uma mensagem.
 
-Ele foi ver o que ainda precisava ser feito naquela tarde. A guarda continuava com ele. Cida ficou na mesa, procurando na pasta o registro da venda anterior. Lia não sabia ajudar naquela procura: não tinha acesso às contas nem entendia os papéis o suficiente para concluir que eram todos do mesmo negócio. Cida pediu que deixasse a pasta onde estava. Lia deixou.
+Ele foi ver o que ainda precisava ser feito naquela tarde. Os animais ainda estavam ali, sob a responsabilidade dele. Cida ficou na mesa, procurando na pasta o registro da venda anterior. Lia não sabia ajudar naquela procura: não tinha acesso às contas nem entendia os papéis o suficiente para concluir que eram todos do mesmo negócio. Cida pediu que deixasse a pasta onde estava. Lia deixou.
 
 O comprador respondeu antes que Raul voltasse. A pessoa que faria a retirada também dependia de uma confirmação e não tinha como dar a informação naquele dia. Raul voltou enxugando as mãos na própria camisa. Leu, ficou irritado um instante e saiu para avisar que não haveria retirada pela manhã. Foi ele quem precisou explicar por que desfazia, tão depressa, uma previsão que já dera por certa.
 
@@ -86,11 +86,13 @@ Lia se levantou para ir. Pela janela, viu o mesmo terreno que Raul desenhara.
 
 ## 9A. Do outro lado do caderno
 
-Lia já tinha a mão na alça da bolsa quando Cida perguntou se ainda cabia uma conta. No exercício, um comprador oferecia por cabeça e o outro por quilo vivo. Raul apontou a seta de Lia: se o canal pagasse por carcaça, a pesagem ali não bastaria. As duas propostas deixariam novecentos depois dos descontos previstos. Cida virou a folha.
+Lia já tinha a mão na alça da bolsa quando Cida perguntou se ainda cabia uma conta inventada. Numa opção, o comprador pagava pelo animal inteiro; na outra, por quilo com o animal vivo. Raul apontou a seta que Lia tinha traçado do peso ao preço: se a oferta fosse pelo peso depois do abate, aquela pesagem não bastaria. Descontado o que cada proposta cobrava, as duas deixavam novecentos. Cida virou a folha.
 
 — Agora, os dias.
 
-Lia tinha posto oitocentos no fim de ambas as colunas. Cida pousou o dedo no dia doze. Lia voltou ao primeiro pagamento: ficavam trinta na coluna que só receberia no dia vinte e quatro. No segundo vencimento faltariam cem. A condição de entrega era a mesma nas duas. Raul bateu de leve no bolso onde vinha guardando o desenho do lugar a mais. Disse que só voltaria a olhá-lo quando tivesse com quem contar no período ruim e dinheiro antes da nova despesa.
+Nas duas colunas Lia começou com cento e oitenta no caixa. No dia oito venciam cento e cinquenta; no doze, cento e trinta. O animal sairia no dia nove nas duas propostas, se a retirada estivesse confirmada. Numa, o dinheiro entrava no dia cinco. Na outra, só no vinte e quatro. Lia escreveu oitocentos no fim das duas colunas.
+
+Cida pousou o dedo no dia doze. Lia voltou ao vencimento do dia oito. Na proposta que pagava mais tarde, sobravam trinta depois da primeira conta. No dia doze teria de pagar cento e trinta. Faltavam cem antes de qualquer dinheiro da venda chegar. Raul bateu de leve no bolso onde vinha guardando o desenho do lugar a mais. Só voltaria a olhá-lo quando tivesse com quem contar no período ruim e dinheiro antes da nova despesa.
 
 Lia deixou o quadrado do dia vinte e quatro em branco. Fechar a conta, naquele dia, seria confirmar que o dinheiro aparecera e que pertencia ao lote anotado. No caderno de Raul, a marca da venda antiga continuava no mesmo lugar.
 
@@ -98,7 +100,7 @@ Lia deixou o quadrado do dia vinte e quatro em branco. Fechar a conta, naquele d
 
 ## 10. Quem chega amanhã
 
-Quando Lia chegou à hora combinada, Raul já tinha trabalhado a manhã na fazenda. Cida deixara o caderno longe da janela, para que a umidade da noite não envergasse mais folhas. Na porta, antes de entrar, Lia esperou que um deles a visse.
+Em outra visita, Lia chegou à fazenda na hora combinada. Raul já tinha trabalhado a manhã toda. Na cozinha, Cida deixara o caderno longe da janela, para que a umidade da noite não envergasse mais folhas. Na porta, antes de entrar, Lia esperou que um deles a visse.
 
 Cida estava lendo em voz baixa um trecho escrito por Raul. Ele pusera ali, ao lado de cada tarefa que não podia ficar sem alguém, o nome que imaginava chamar. Alguns já estavam riscados. Num canto, numa letra mais apertada, havia um comentário: “aguarda resposta”. Raul morava com aquela rotina havia tanto tempo que conhecia o que faltava antes de se dar conta de que outra pessoa não teria como saber. Agora precisava descobrir o que deixaria numa página útil mesmo se não pudesse ser consultado.
 
