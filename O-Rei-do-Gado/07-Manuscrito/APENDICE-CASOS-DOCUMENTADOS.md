@@ -1,5 +1,5 @@
 # Casos documentados | O que aconteceu e o que não sabemos
-Estes são recortes de fontes, não biografias completas. Não há diálogos remontados, idades pessoais ou valores atribuídos a entrevistados por suposição.
+Estes são recortes de fontes, não biografias completas. **Nenhum caso deste apêndice comprova uma jornada inteira do zero absoluto até a administração de um patrimônio maduro.** Alguns começam com terra, animais, trabalho ou rede; outros só observam uma fase. Juntar o início de uma família ao resultado de outra não preenche essa lacuna. Lia percorre uma trajetória fictícia; não é a biografia de uma pessoa estudada. Não há diálogos remontados, idades pessoais ou valores atribuídos a entrevistados por suposição.
 
 | Caso | O que a fonte sustenta | O que seria excesso de interpretação |
 |---|---|---|
@@ -47,3 +47,14 @@ O estudo da Empresa C, uma operação familiar de gado de corte, descreve três 
 **Em Mato Grosso do Sul, pagar os desembolsos não remunerou todo o capital.** Uma única operação administrava duas fazendas. O projeto acompanhou contas e inventários e relata mudanças nas pastagens e nos registros. Nos anos observados por completo (2002–2004), o preço de referência da arroba cobria os desembolsos estimados, mas não o custo total, que também incluía o custo de usar o capital. A arroba recebeu uma parte do custo da operação pelo modo como o estudo dividiu as despesas entre os produtos; não é uma medida separada da engorda. A margem operacional ficou negativa em 2003. Isso não demonstra falta de pagamento ou encerramento, nem permite atribuir a diferença só às mudanças de manejo. [Cezar et al., Tabelas 8–10](https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/316463/1/Doc154.pdf#page=41).
 
 **Antes de comparar:** se alguém disser “deu certo em 2015”, pergunte qual coluna virou. O mesmo período pode ter margem bruta positiva e resultado negativo. Para dizer se havia dinheiro no dia de pagar uma conta ou quem ficou com o serviço adicional, seriam necessários outros registros. [Veja os métodos e os limites dos dois casos](../03-Investigacao-Pecuaria/D007-E-OPERACOES-PAREADAS.md).
+
+### Exercício | Duas fontes, duas linhas
+
+Para Ferreira e Cezar, anote separadamente **recurso prévio, período dos dados, fato registrado, explicação relatada e lacuna**. Depois compare em uma frase, sem juntar o começo de uma operação ao resultado da outra.
+
+| Fonte | Recurso prévio e tempo | Registro e relato | Lacuna |
+|---|---|---|---|
+| Ferreira, MG | Terra e rebanho de uma operação antes leiteira. Registros 2012–2018; a projeção 2018–2023 não vira dado observado por começar no ano comum. | Estoque e vendas constam dos quadros. Reduzir a dependência de mão de obra aparece como motivo da mudança. | Os quadros não mostram as horas antes/depois nem confirmam o dinheiro disponível em cada vencimento. |
+| Cezar e equipe, MS | Uma operação já usava duas propriedades. Para anos sem meses estimados, use 2002–2004; novembro e dezembro de 2005 foram estimados. | Registros mensais sustentam os cálculos; a equipe relata mudanças nas pastagens e controles. O preço de referência não é o recibo de uma venda. | O estudo não separa o efeito de cada mudança nem comprova quando cada comprador pagou. |
+
+**Compare depois:** nos dois casos, é possível separar movimento de animais, contas do período e evidência de pagamento; não é possível encadear a estrutura de uma operação com o resultado da outra, reconstruir um começo do zero ou tratar as duas como réplicas de uma mesma intervenção.
