@@ -64,7 +64,7 @@ Lia começou a apontar para a orelha. O dedo parou no risco da cerca. Levou até
 
 Lia não respondeu logo. Dava vontade de apagar o número e entregar a folha com duas linhas impecáveis. Mas aí sumia o terceiro bicho também. Passou um risco fino pelo número, que continuou legível, e escreveu ao lado: *vi três. Li dois números*. Cida pediu que guardasse a tira debaixo do desenho, em vez de amassá-la com a primeira anotação. Se quisessem voltar à suspeita depois, ainda saberiam de onde ela viera.
 
-No segundo desenho, a sombra e a cerca tinham trocado de lugar. A única anotação anterior estava datada de outro dia. Lia já ia perguntar se Cida tinha trocado os números só para enganá-la. Dessa vez viu que a marca de uma orelha estava virada para o lado oposto. Escreveu o que tinha à vista e, na linha de baixo, o que não conseguia conferir. Cida leu. Não fez festa. Disse que daquela maneira conseguiria saber o que pesquisar sem ter de adivinhar o que Lia achava que tinha visto.
+No segundo desenho, a sombra e a cerca tinham trocado de lugar. A única anotação anterior estava datada de outro dia. Lia ia perguntar a Cida por que os números tinham mudado. Dessa vez viu que a marca de uma orelha estava virada para o lado oposto. Escreveu o que tinha à vista e, na linha de baixo, o que não conseguia conferir. Cida leu. Disse que agora sabia o que precisava conferir.
 
 Lia ficou um pouco desapontada. Gostaria de sair dali com uma habilidade que pudesse anunciar quando alguém perguntasse pelo sábado. A anotação era menor do que isso. Quando Cida juntou as folhas do ensaio, Lia pediu a primeira, não a última. Já tinha dobrado o papel quando se lembrou de perguntar se podia voltar.
 
@@ -112,4 +112,4 @@ Cida fez que sim. O papel enrolado tornou a fechar sobre a própria data. Quando
 
 Lia ficou com a capa na mão, esperando a continuação. Cida já recolhia o caderno do banco. Não pediu nada. A folha entrou do jeito que estava, com a dobra antiga e o número riscado no ensaio. A capa só impedia que o canto pegasse no fecho da bolsa.
 
-Antes de seguir para casa, Lia voltou a olhar o nome sob o anúncio da área. Não conhecia aquele nome. A fita já não cobria o nome. O que faltava perguntar não estava escondido debaixo de papel nenhum.
+Antes de seguir para casa, Lia voltou a olhar o nome sob o anúncio da área. Ainda não o conhecia. A fita já não cobria as letras.

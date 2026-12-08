@@ -576,3 +576,7 @@ Minuta em PDF A5 (271 páginas, 45 unidades de leitura) e EPUB, produzida a part
 ## 2026-12-07 — D009 vinculante confirmada
 
 Leitura integral da [D009 na main](https://github.com/AbnerCruz/zkbooks/blob/660b4782bbefdbdff43decf07c0dbaf3517b3297/O-Rei-do-Gado/D009-QUALIDADE-LITERARIA.md). [Cobertura editorial](01-Investigacao-Literaria/D009-COBERTURA-EDITORIAL.md) aberta para acompanhar C1–C18, capítulos futuros e leitura de conjunto. Crivos Sol alto paralelos; nenhum grupo tratado como concluído. C19 segue em redação separada. Amostra anterior e prova 4 preservadas; nenhum aceite integral G10–G11.
+
+### Primeira rodada D009
+
+Leitura contextual integral de C1–C5 e interpostos C2A/C4A até a entrada de C6; primeiras intervenções registradas no [mapa de cobertura](01-Investigacao-Literaria/D009-COBERTURA-EDITORIAL.md). Preservadas abertura já aprovada, diferenças técnicas, números e transições. Incorporadas referências comparativas de Graciliano Ramos e Maria Firmina dos Reis. Crivo de outro revisor sobre a versão alterada ainda pendente.

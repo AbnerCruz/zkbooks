@@ -18,7 +18,7 @@ Era pequena e tinha um resto de tinta verde num dos dentes. Lia já estava pensa
 
 — Eu posso abrir o portão.
 
-Por um segundo Lia pensou que ele não tivesse ouvido. Depois percebeu que aquela era a parte que ele sabia responder. Olhou da chave para a caixa de papelão. Precisou lembrar a si mesma de que tinha vindo conversar, não recolher alguma coisa que já era sua.
+Por um segundo Lia pensou que ele não tivesse ouvido. Olhou da chave para a caixa de papelão.
 
 O homem disse que passava ali quase todos os dias. Se ela tivesse um bicho lá, podia dar uma olhada. Lia perguntou se isso valeria no dia em que ele estivesse fora. Ele encostou o braço na caixa e pensou de verdade antes de dizer que não. Tinha entregas por conta própria e às vezes dormia no destino. Não queria pegar dinheiro de ninguém por uma coisa que talvez não cumprisse.
 
@@ -72,7 +72,7 @@ Cida contou isso na semana seguinte, numa mesa que mal acomodava as duas canecas
 
 Na folha, Lia tinha anotado o homem da chave como uma possível segunda pessoa, ainda sem consulta. Riscou o nome antes de mostrar. Nem sequer sabia se ele estaria daquele lado da estrada. Ele tinha dito que passava por lá, o que em tempo seco soava como quase a mesma coisa que morar por perto.
 
-Ela virou o papel. De um lado, deixou o caminho aberto e a água incerta; do outro, deixou a estrada fechada, mesmo com a chuva enchendo as valas. Experimentou escrever o próprio nome embaixo dos dois. No primeiro lado, ainda teria de descobrir quem podia cuidar do que faltasse. No segundo, seu nome não a punha do outro lado da água. O problema não era determinar qual situação era pior. Era saber o que, em cada uma, ela teria como verificar ou garantir.
+Ela virou o papel. De um lado, deixou o caminho aberto e a água incerta; do outro, deixou a estrada fechada, mesmo com a chuva enchendo as valas. Experimentou escrever o próprio nome embaixo dos dois. No primeiro lado, ainda teria de descobrir quem podia cuidar do que faltasse. No segundo, seu nome não a punha do outro lado da água.
 
 — Raul já tinha os animais lá — disse, por fim.
 
@@ -118,7 +118,7 @@ Na sobra do papel, fizeram uma segunda invenção. Usaram a parte do alimento qu
 
 Lia olhou para o espaço entre as linhas. No primeiro intervalo, faltavam dez. Os dezoito que sobravam no segundo não podiam chegar antes só porque as contas tinham sido feitas na mesma folha. Tentaram pôr doze quilos de uma reserva separada, ainda não contada. Se estivesse de fato disponível no primeiro intervalo, a falta de dez viraria uma sobra de dois, naquelas mesmas contas. Se só aparecesse no segundo, o menos dez continuaria. Lia fez um círculo na data em que a reserva chegaria. Nenhuma das contas informava se o alimento servia àquele grupo, nem dispensava olhar a água.
 
-Cida tinha de ir. Do lado de fora, ainda precisou puxar a porta mais uma vez para que o trinco pegasse. Lia ficou com o papelão e o envelope no balcão ficou para quem o esperava. Raul continuava encarregado dos animais dele. A folha não lhe dava trabalho na operação, não devolvia a visita perdida, nem lhe dizia nada sobre o terreno do mural. Mas Lia recortou a tira com os dois intervalos e levou-a para casa. No verso, em vez de escrever um total, começou a marcar as datas em que as coisas teriam de estar lá.
+Cida tinha de ir. Do lado de fora, ainda precisou puxar a porta mais uma vez para que o trinco pegasse. Lia ficou com o papelão e o envelope no balcão ficou para quem o esperava. Raul continuava encarregado dos animais dele. Lia recortou a tira com os dois intervalos e levou-a para casa. No verso, em vez de escrever um total, começou a marcar as datas em que as coisas teriam de estar lá.
 
 ## 5. A conta que precisa fechar sem cria
 
@@ -138,7 +138,7 @@ Cida olhou o mês que vinha depois da suposta compra. Lia deixara em branco uma 
 
 — E nos outros dias?
 
-Lia contou quantas vezes trocara de horário só para uma visita. Não eram muitas. O bastante para saber que não podia trocar sempre. Tinha escrito *meu tempo* no espaço das coisas que não saíam do bolso. Era verdade que aquela linha não lhe tirava dinheiro no instante em que escrevia. Também era verdade que, se precisasse de três tardes seguidas, não teria como dar a terceira sem faltar ao trabalho. Isso não mudava porque alguém tinha contado com ela de graça. Não coube na coluna do dinheiro nem na do tempo que realmente tinha. Ela puxou a anotação para fora da borda.
+Lia contou quantas vezes trocara de horário só para uma visita. Não eram muitas. O bastante para saber que não podia trocar sempre. Tinha escrito *meu tempo* no espaço das coisas que não saíam do bolso. Se precisasse de três tardes seguidas, teria de faltar ao trabalho para dar a terceira. Isso não mudava porque alguém tinha contado com ela de graça. Não coube na coluna do dinheiro nem na do tempo que realmente tinha. Ela puxou a anotação para fora da borda.
 
 Cida mostrou um caso sem nomes nem cifras do resumo de Raul. Um equipamento que ele já possuía ia precisar de reparo. Estava lá no que a operação tinha, bem à vista, mas não estava no dinheiro de que dispunha para mandar consertá-lo. Lia lembrou de quanto tempo conservara uma máquina de costura que mal usava. Na cabeça dela, era uma espécie de reserva. No dia em que precisara pagar uma conta mais cedo, não havia dinheiro na gaveta da máquina. Ninguém tinha combinado de comprá-la, e ela mesma não sabia se queria vendê-la.
 
@@ -154,4 +154,4 @@ Saiu ainda irritada por não poder fazer caber nada ali. Comparou a sensação c
 
 Alguns dias depois, Raul apareceu no comércio para avisar que o trecho previsto para a visita cancelada estava de novo aberto; já tinha passado por lá. Ofereceu uma manhã específica, não outra folga qualquer: Cida estaria na operação e ele poderia receber Lia. Se o retorno e o horário dessem certo para ela, poderia acompanhar de uma posição segura fora da área de manejo, no lugar que ele indicaria, e anotar o que visse sob supervisão. Quem cuidava dos animais continuava sendo ele. Não esperava que ela entrasse nem interferisse.
 
-Lia conferiu de novo a escala, o mesmo trajeto e o retorno que haviam dado certo na primeira visita. Só então aceitou. Não tocou no assunto do anúncio, e Raul não tocou no assunto da compra. Em casa, tirou da pasta as folhas daquela tentativa: a primeira anotação refeita, o nome riscado da pessoa que não confirmara a cobertura, a palavra *nenhuma*. Guardou-as como estavam. Abriu uma folha limpa para aquela manhã, sem usar o branco para prometer o que viria depois.
+Lia conferiu de novo a escala, o mesmo trajeto e o retorno que haviam dado certo na primeira visita. Só então aceitou. Não tocou no assunto do anúncio, e Raul não tocou no assunto da compra. Em casa, tirou da pasta as folhas daquela tentativa: a primeira anotação refeita, o nome riscado da pessoa que não confirmara a cobertura, a palavra *nenhuma*. Guardou-as como estavam. Abriu uma folha limpa para aquela manhã.
