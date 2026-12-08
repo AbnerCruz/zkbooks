@@ -38,3 +38,6 @@ A [Editora ZK Books](../Editora/README.md) é etapa final obrigatória; [D011](D
 
 ## D012 — produção e envolvimento literário
 A [D012](D012-PRODUCAO-DA-OBRA.md) autoriza reconstrução literária integral e produção da edição real em volume único. A Editora avalia compreensão e envolvimento, mantendo D007–D011. Bastidores e notas de trabalho ficam fora da leitura; nenhum rodapé de anotação. Aceite somente com prova de qualidade, não por rótulo.
+
+## D013 — aceite cumulativo e destino WeBook
+[D013](D013-EDICAO-CAUSAL-E-SEM-REGRESSOES.md) governa a revisão atual: manter clareza, interesse, voz, causalidade, ensino e continuidade simultaneamente; cotejo entre versões, edição integrada e leitura independente do texto congelado. Feedback D012 reabre aceite. O Rei do Gado destina-se ao WeBook do Eco, apenas edição completa e autorizada; zkbooks permanece oficina e repositório editorial. G9–G11 não aprovados.
