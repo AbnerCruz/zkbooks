@@ -10,3 +10,5 @@
 - D007 — 2026-12-07 — Correção de escopo autorizada pelo leitor. Os dez capítulos do G8 são espinha dorsal da minuta; restabelecer formação integral, ampliação do acervo e auditoria por competência. Preservar trabalho e D006; ver D007-ESCOPO-INTEGRAL.md. Aceites prévios delimitados, não equivalem à conclusão da missão.
 
 - D008 — 2026-12-07 — Orientação editorial da fiscalização: a prudência deve servir à competência e à ação; o encerramento atual é marco preparatório, não final da obra. Estender a jornada ficcional até patrimônio maduro, sem promessas de riqueza nem fatos inventados sobre casos reais. Preservar prosa, método e D007. Ver D008-ARCO-DE-FORMACAO.md.
+
+- D009 — 2026-12-07 — Qualidade literária como critério permanente de aceite: revisão integral, contrastes funcionais, voz e causalidade, pesquisa comparativa brasileira, preservação do conhecimento e crivo independente. Ver D009-QUALIDADE-LITERARIA.md.
