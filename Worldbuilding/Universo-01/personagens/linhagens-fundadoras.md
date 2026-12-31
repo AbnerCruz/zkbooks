@@ -41,6 +41,10 @@ Anos após voltar seu ódio para as injustiças, o antagonista encontra uma mulh
 
 Em algum momento, a linhagem que transmite memórias une-se a uma família dotada de um reservatório imensurável de mana. O herói pertence a essa união excepcional. Ele é moralmente bom, embora sua família não o seja necessariamente. A expansão familiar se desenvolve ao longo de milênios. Não existe uma barreira artificial destinada a impedir que a família acumule domínio; isso não significa que a expansão seja fácil ou imediata. Não há como identificar um imortal pela condição em si. Nomes, genealogia exata, época, natureza do reservatório e posição do herói na família permanecem em aberto.
 
+### A vontade herdada
+
+O herói emerge como alguém que o soberano tenta apagar a todo custo, mas que sempre retorna. Essa continuidade não ocorre pela reencarnação literal nem depende da lembrança de seus predecessores: é sustentada por algo maior, uma tradição e uma vontade herdada. A forma concreta dessa continuidade e sua relação com a linhagem de memórias e a reserva de mana ainda serão definidas.
+
 ## Referências internas
 
 - [Condições e Despertar](../magia/condicoes-de-imortalidade.md)
