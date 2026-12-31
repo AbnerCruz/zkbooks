@@ -33,6 +33,10 @@ Amou o irmão mais novo; não correspondeu à obsessão do mais velho. Sobrevive
 
 Primeiro portador da condição hereditária por estar presente no ritual ainda no ventre. Sua herança é de memórias, não de uma alma reencarnada. Os descendentes possuem vontade e personalidade próprias; apenas alguns herdam a condição. Muitos descendentes se unirão ao antagonista.
 
+## A portadora leal
+
+Em determinado momento de sua existência, o antagonista encontra uma mulher extremamente leal a ele. Ela é uma descendente do irmão mais novo, portadora da condição hereditária de memórias, e não uma reencarnante. Sua lealdade pertence à sua própria identidade, não é um efeito obrigatório da condição. Nome, época, motivo da lealdade e papel no domínio insular ainda não definidos.
+
 ## Linhagem do herói
 
 Em algum momento, a linhagem que transmite memórias une-se a uma família dotada de um reservatório imensurável de mana. O herói pertence a essa união excepcional. Ele é moralmente bom, embora sua família não o seja necessariamente. A expansão familiar se desenvolve ao longo de milênios. Não existe uma barreira artificial destinada a impedir que a família acumule domínio; isso não significa que a expansão seja fácil ou imediata. Não há como identificar um imortal pela condição em si. Nomes, genealogia exata, época, natureza do reservatório e posição do herói na família permanecem em aberto.
