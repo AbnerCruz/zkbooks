@@ -14,6 +14,8 @@ A ilha torna-se o coração permanente de seu domínio. A decisão de dominar o 
 
 Em sua fase posterior de expansão, o antagonista procura fazer todos acreditarem que a verdadeira liberdade e a felicidade consistem na submissão ao seu domínio. Considera-se o juiz, o correto e o redimido; julga ter superado a própria humanidade e o ego, sendo superior aos demais e sabendo precisamente o que é bom e o que não é. A doutrina nasce de sua própria evolução filosófica, do combate às injustiças ao desprezo pelo ego, mas ele é cego quanto ao próprio ego.
 
+Todos os seus súditos concordam com o ditador. O alcance dessa concordância (autoridade e doutrina ou também decisões práticas) ainda está em discussão.
+
 ## A portadora leal
 
 O antagonista encontra, em certo momento, uma descendente do irmão mais novo, portadora da herança de memórias e extremamente leal. A participação dela na continuidade institucional da ilha é uma possibilidade a investigar; suas atribuições concretas ainda não foram definidas.
