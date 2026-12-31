@@ -15,8 +15,11 @@ A ocorrência de armas espirituais acompanha o nível do conjurador:
 | 4 | Acima do limiar em que se tornam comuns; frequência específica não definida. |
 | 5 | Extremamente comuns. |
 
+### Despertar da arma espiritual
+
+O conjurador deve despertar sua arma espiritual. Isso acontece normalmente em momentos de emoções extremas, sejam elas quais forem.
+
 ### Em aberto
 
 - Critérios que distinguem os cinco níveis.
-- Circunstâncias da primeira manifestação de uma arma espiritual.
 - Propriedades e funcionamento das armas forjadas.
