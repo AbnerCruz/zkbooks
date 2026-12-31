@@ -9,7 +9,7 @@ Este arquivo separa hipóteses daquilo que já é verdade estabelecida no univer
 - **Reversibilidade:** a proposta inicial de romper a condição sacrificando aquilo que o portador mais ama, mediante magia reversa, foi anterior à revisão da origem. Precisamos determinar se e como ainda se aplica às duas condições. A relação entre o antagonista e seu amor por si mesmo é uma hipótese importante.
 - **Guerra original:** contexto político, povos, território, objetivos, identidade dos soldados e repercussões.
 - **Primeiro renascimento:** investigar a possibilidade de o antagonista encontrar a mulher e o sobrinho após o primeiro Despertar. Como ambos os homens pertencem aproximadamente à mesma geração, suas identidades e percepções podem gerar conflitos. Nenhum encontro específico está estabelecido.
-- **Família do herói:** natureza do reservatório de mana, transmissão, política interna e motivos dos descendentes que aderem ao antagonista.
+- **Família do herói:** natureza do reservatório de mana, transmissão, política interna, expansão durante os milênios e motivos dos descendentes que aderem ao antagonista. Examinar como o poder é acumulado sem um meio de identificar imortais.
 - **Antagonista:** definir os acontecimentos ao longo das eras que converterão sua inveja, trauma e ausência de propósito em uma convicção de autoridade absoluta.
 
 ## Método
