@@ -43,7 +43,7 @@ Em algum momento, a linhagem que transmite memórias une-se a uma família dotad
 
 ### A vontade herdada
 
-O herói emerge como alguém que o soberano tenta apagar a todo custo, mas que sempre retorna. Essa continuidade não ocorre pela reencarnação literal nem depende da lembrança de seus predecessores: é sustentada por algo maior, uma tradição e uma vontade herdada. A forma concreta dessa continuidade e sua relação com a linhagem de memórias e a reserva de mana ainda serão definidas.
+O herói emerge como alguém que o soberano tenta apagar a todo custo, mas que sempre retorna. Essa continuidade não ocorre pela reencarnação literal nem depende da lembrança de seus predecessores: é sustentada por algo maior, uma tradição e uma vontade herdada. Essa vontade manifesta-se como uma crença profundamente forte e genuína que membros de uma linhagem específica passam aos próprios filhos. Nem todos os membros a possuem, mas sempre existe alguém dessa linhagem que a manifesta, à maneira de um escolhido. A identificação dessa linhagem com a linhagem odiada é uma possibilidade em discussão. Sua relação exata com a herança de memórias e com a reserva de mana ainda será definida.
 
 ## Referências internas
 
