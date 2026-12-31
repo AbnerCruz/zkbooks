@@ -1,34 +1,31 @@
 # Olhos da Noite
 
-> **Rascunho em revisão.** O autor ainda não aprovou a descrição completa; este verbete não integra o cânone confirmado.
-
-O nome verdadeiro, ainda a definir no idioma do universo, significa **Olhos da Noite**. Ao vê-lo recém-nascido, seus pais descreveram seus olhos como negros como a noite.
-
-## Conceito
-
-- Elemento: fogo.
-- Manifestação: chamas negras, uma particularidade inata de sua natureza mágica, sem causa conhecida.
-- Armamento: punhais com guarda de soqueira.
-- Habilidade especial: consegue tornar-se intangível a ataques não mágicos.
+*Nome provisório, até desenvolvermos o idioma de sua região.*
 
 ## Aparência
 
-Homem de pele morena, corpo magro e altura média. Cabelos curtos nas laterais e ondulados no topo. Íris de um negro noturno; o restante dos olhos não é negro. Usa um longo manto negro estilizado como chamas e um chapéu semelhante a uma cartola. Seu visual é o de um gentleman, predominantemente em cores escuras. Veste-se assim por gosto pessoal e acredita que essa apresentação transmite confiança.
+Homem moreno, magro e de altura média. Cabelos curtos nas laterais e ondulados no topo, íris negras como a noite. Veste um longo manto negro estilizado como chamas e uma cartola elegante. Aprecia a estética de gentleman e acredita que ela inspira confiança.
+
+## Magia
+
+Conjurador de nível 3, nascido com chamas negras. Suas armas espirituais são dois punhais com soqueira. Sua habilidade especial é tornar-se intangível a ataques não mágicos.
+
+Ver [Esboço do sistema de magia](../magia/sistema-de-magia.md).
 
 ## Personalidade
 
-Malandro por prazer. Gosta de passar a perna nos outros, ainda que não precise disso. Não engana trabalhadores honestos nem pessoas pobres; também poupa freiras e certos padres em respeito à contribuição social que reconhece neles. Seus alvos prediletos são aqueles que considera exploradores dos mais pobres, incluindo membros da própria família.
+Malandro, elegante e ousado. Trapaceia por prazer, não por necessidade. Poupa pobres, trabalhadores honestos, freiras e determinados padres, respeitando suas contribuições sociais. Despreza os exploradores da alta casta. Gosta de controlar as situações e, quando perde esse controle, prefere fugir.
 
-## Origem e trajetória
+## Lore
 
-Nasceu em uma família aristocrática. Saiu de casa cedo, pois já ganhava muito dinheiro aplicando golpes e não gostava da importância atribuída à posição social. Não renunciou ao prestígio do sobrenome: aproveita-se dele quando convém, manchando a reputação familiar. A família odeia sua conduta; seu irmão mais velho o considera uma vergonha.
+Nasceu numa família aristocrática. Seus pais, impressionados com a cor dos olhos do recém-nascido, deram-lhe um nome que significa Olhos da Noite. Abandonou cedo a vida aristocrática, enriquecendo por meio de golpes. Ainda usa o prestígio de seu sobrenome quando lhe convém, para desespero de sua família, sobretudo do irmão mais velho.
 
-Atualmente é um golpista errante, que vaga de lugar em lugar e foge quando necessário.
+Certa vez, foi capturado e torturado por mafiosos. Diante do medo extremo da morte, despertou simultaneamente seus punhais espirituais e a intangibilidade, sobrevivendo ao incidente. Desde então tornou-se mais ousado, embora conserve o temor de perder o controle.
+
+Hoje vaga de lugar em lugar, aplicando golpes e fugindo quando necessário. Não deseja poder político nem glória. Sua única ambição é prejudicar a alta casta sempre que puder.
 
 ## Em aberto
 
-- Nome no idioma original, sobrenome, idade e época histórica.
-- Identidade da família e do irmão mais velho.
-- Papel na história geral e possíveis vínculos com as figuras já estabelecidas no universo.
+A idade, o sobrenome e a época histórica seguem indefinidos. O nome no idioma original também permanece em aberto.
 
-Nenhum desses detalhes é presumido como cânone.
+**Descrição aprovada pelo autor em 31/12/2026.**
