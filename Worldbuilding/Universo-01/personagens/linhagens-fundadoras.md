@@ -8,7 +8,7 @@ Excepcionalmente inteligente desde sua primeira vida. Guerreiro talentoso, mas i
 
 O ritual que deveria matar os três teve consequências involuntárias. O mais velho passou a reencarnar. Em diferentes vidas tenta amar, mas cada Despertar traz novamente o trauma original e a convicção de que não merece ser amado; afasta-se das pessoas.
 
-Durante eras, sofre por não encontrar um propósito. Guerras e calamidades sucessivas, somadas ao conhecimento acumulado, levam-no a perceber que se tornou excepcionalmente poderoso e experiente. Convencido de deter a verdade, passa a considerar sua própria liderança o melhor caminho para todos. Acredita agir em benefício dos outros e não reconhece seu narcisismo. Deseja destruir o amor da face da Terra.
+Durante eras, sofre por não encontrar um propósito. Guerras e calamidades sucessivas, somadas ao conhecimento acumulado, levam-no a perceber que se tornou excepcionalmente poderoso e experiente. Convencido de deter a verdade, passa a considerar sua própria liderança o melhor caminho para todos. Acredita agir em benefício dos outros e não reconhece seu narcisismo. Em uma fase inicial deseja destruir o amor da face da Terra. Ao longo das eras, volta seu ódio para as injustiças. Sua obsessão pelo amor arrefece até tornar-se desprezo; passa a acreditar que o problema não é o amor em si, mas o ego de quem ama. Desenvolve ódio ao ego, sem reconhecer o próprio. Essa mudança não elimina a convicção de que sua liderança é o melhor caminho.
 
 A contradição entre repúdio ao amor, autoimagem grandiosa e a crença de agir pelo bem coletivo é central à personagem. O percurso histórico e político exato permanece em aberto. Em sua expansão, transfere o patrimônio e as pessoas sob seu domínio para uma ilha, que se torna o coração de seu poder. A decisão de dominar o mundo só surge mais tarde. Ver [domínio insular](../instituicoes/dominio-insular.md).
 
@@ -35,7 +35,7 @@ Primeiro portador da condição hereditária por estar presente no ritual ainda 
 
 ## A portadora leal
 
-Em determinado momento de sua existência, o antagonista encontra uma mulher extremamente leal a ele. Ela é uma descendente do irmão mais novo, portadora da condição hereditária de memórias, e não uma reencarnante. Sua lealdade pertence à sua própria identidade, não é um efeito obrigatório da condição. Nome, época, motivo da lealdade e papel no domínio insular ainda não definidos.
+Anos após voltar seu ódio para as injustiças, o antagonista encontra uma mulher extremamente leal a ele. Ela é uma descendente do irmão mais novo, portadora da condição hereditária de memórias, e não uma reencarnante. Sua lealdade pertence à sua própria identidade, não é um efeito obrigatório da condição. Nome, época, motivo da lealdade e papel no domínio insular ainda não definidos.
 
 ## Linhagem do herói
 
