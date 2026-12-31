@@ -6,7 +6,7 @@ A mesma conjuração acidental deu origem a duas condições distintas. A primei
 
 ## Reencarnação do irmão mais velho
 
-- O antagonista é o mesmo indivíduo em todas as vidas, não um ancestral que toma posse de um descendente.
+- O antagonista é o único indivíduo que verdadeiramente reencarna. É o mesmo indivíduo em todas as vidas, não um ancestral que toma posse de um descendente.
 - Sua alma renasce aleatoriamente em algum momento do primeiro ano após a morte. Não depende de descendentes nem transmite sua condição.
 - A personalidade mantém continuidade, embora as experiências possam transformá-la. Antes do Despertar, as memórias das vidas passadas não estão acessíveis.
 - O corpo de cada vida possui suas aptidões e reservas de mana próprias. Conhecer uma magia não garante a capacidade de conjurá-la.
