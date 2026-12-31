@@ -4,7 +4,7 @@
 
 ## Irmão mais velho — o antagonista
 
-Guerreiro talentoso, mas incapaz de superar o irmão gêmeo, apesar de ambos serem uma equipe formidável. A inveja permaneceu oculta. Sua paixão por uma mulher que amava o irmão tornou-se obsessiva e o conduziu à magia negra.
+Excepcionalmente inteligente desde sua primeira vida. Guerreiro talentoso, mas incapaz de superar o irmão gêmeo, apesar de ambos serem uma equipe formidável. A inveja permaneceu oculta. Sua paixão por uma mulher que amava o irmão tornou-se obsessiva e o conduziu à magia negra.
 
 O ritual que deveria matar os três teve consequências involuntárias. O mais velho passou a reencarnar. Em diferentes vidas tenta amar, mas cada Despertar traz novamente o trauma original e a convicção de que não merece ser amado; afasta-se das pessoas.
 
@@ -18,6 +18,7 @@ A contradição entre repúdio ao amor, autoimagem grandiosa e a crença de agir
 - Aos 26 anos, fascinado pela magia, encontra uma cópia de um de seus próprios livros profanos.
 - Ao ler as palavras sobre a magia, desperta todas as memórias anteriores.
 - Sofre três dias de dor de cabeça, com febre intensa no terceiro; por volta do quarto dia começa a recuperar a normalidade e organizar as lembranças.
+- É o primeiro a descobrir a existência da imortalidade através da própria experiência. Na segunda vida dispõe dos recursos de sua família nobre, além da inteligência excepcional que já possuía.
 - Não possui inicialmente conhecimento completo da própria condição, nem da herança deixada pelo incidente.
 
 ## Irmão mais novo
