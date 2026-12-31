@@ -34,7 +34,7 @@ Primeiro portador da condição hereditária por estar presente no ritual ainda 
 
 ## Linhagem do herói
 
-Em algum momento, a linhagem que transmite memórias une-se a uma família dotada de um reservatório imensurável de mana. O herói pertence a essa união excepcional. Ele é moralmente bom, embora sua família não o seja necessariamente. Nomes, genealogia exata, época, natureza do reservatório e posição do herói na família permanecem em aberto.
+Em algum momento, a linhagem que transmite memórias une-se a uma família dotada de um reservatório imensurável de mana. O herói pertence a essa união excepcional. Ele é moralmente bom, embora sua família não o seja necessariamente. A expansão familiar se desenvolve ao longo de milênios. Não existe uma barreira artificial destinada a impedir que a família acumule domínio; isso não significa que a expansão seja fácil ou imediata. Não há como identificar um imortal pela condição em si. Nomes, genealogia exata, época, natureza do reservatório e posição do herói na família permanecem em aberto.
 
 ## Referências internas
 
