@@ -17,7 +17,7 @@ A ocorrência de armas espirituais acompanha o nível do conjurador:
 
 ### Despertar da arma espiritual
 
-O conjurador deve despertar sua arma espiritual. Isso acontece normalmente em momentos de emoções extremas, sejam elas quais forem.
+O conjurador deve despertar sua arma espiritual. Isso acontece normalmente em momentos de emoções extremas, sejam elas quais forem. Ao despertar a arma espiritual, o conjurador também desperta sua habilidade especial.
 
 ### Em aberto
 
