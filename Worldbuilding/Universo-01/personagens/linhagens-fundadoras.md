@@ -1,0 +1,42 @@
+# Personagens e linhagens fundadoras
+
+**Estado:** cânone em desenvolvimento; nomes e datas não definidos.
+
+## Irmão mais velho — o antagonista
+
+Guerreiro talentoso, mas incapaz de superar o irmão gêmeo, apesar de ambos serem uma equipe formidável. A inveja permaneceu oculta. Sua paixão por uma mulher que amava o irmão tornou-se obsessiva e o conduziu à magia negra.
+
+O ritual que deveria matar os três teve consequências involuntárias. O mais velho passou a reencarnar. Em diferentes vidas tenta amar, mas cada Despertar traz novamente o trauma original e a convicção de que não merece ser amado; afasta-se das pessoas.
+
+Durante eras, sofre por não encontrar um propósito. Guerras e calamidades sucessivas, somadas ao conhecimento acumulado, levam-no a perceber que se tornou excepcionalmente poderoso e experiente. Convencido de deter a verdade, passa a considerar sua própria liderança o melhor caminho para todos. Acredita agir em benefício dos outros e não reconhece seu narcisismo. Deseja destruir o amor da face da Terra.
+
+A contradição entre repúdio ao amor, autoimagem grandiosa e a crença de agir pelo bem coletivo é central à personagem. O percurso histórico e político exato permanece em aberto.
+
+### Primeira reencarnação
+
+- Nasce numa família nobre de alto escalão, com grandes bruxos e mestres.
+- Aos 26 anos, fascinado pela magia, encontra uma cópia de um de seus próprios livros profanos.
+- Ao ler as palavras sobre a magia, desperta todas as memórias anteriores.
+- Sofre três dias de dor de cabeça, com febre intensa no terceiro; por volta do quarto dia começa a recuperar a normalidade e organizar as lembranças.
+- Não possui inicialmente conhecimento completo da própria condição, nem da herança deixada pelo incidente.
+
+## Irmão mais novo
+
+Guerreiro de proficiência ainda superior à do gêmeo. Amado pela mulher por quem o irmão mais velho se apaixonou. Tentou salvar as vidas envolvidas no ritual; morreu definitivamente ao tentar curá-la. É o pai biológico do primeiro portador hereditário, mas não reencarna.
+
+## A mulher
+
+Amou o irmão mais novo; não correspondeu à obsessão do mais velho. Sobreviveu ao incidente, grávida. Foi encontrada respirando pelos soldados horas depois. Seus atos posteriores, sua origem e sua trajetória própria ainda não foram definidos.
+
+## O filho do irmão mais novo
+
+Primeiro portador da condição hereditária por estar presente no ritual ainda no ventre. Sua herança é de memórias, não de uma alma reencarnada. Os descendentes possuem vontade e personalidade próprias; apenas alguns herdam a condição. Muitos descendentes se unirão ao antagonista.
+
+## Linhagem do herói
+
+Em algum momento, a linhagem que transmite memórias une-se a uma família dotada de um reservatório imensurável de mana. O herói pertence a essa união excepcional. Ele é moralmente bom, embora sua família não o seja necessariamente. Nomes, genealogia exata, época, natureza do reservatório e posição do herói na família permanecem em aberto.
+
+## Referências internas
+
+- [Condições e Despertar](../magia/condicoes-de-imortalidade.md)
+- [Incidente original](../historia/o-ritual.md)
