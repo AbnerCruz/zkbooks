@@ -4,6 +4,7 @@ Universo de fantasia em construção, ainda sem nome definitivo. Este acervo é 
 
 ## Índice
 
+- [Magia — Esboço do sistema de magia](magia/sistema-de-magia.md)
 - [Magia — Condições de imortalidade e Despertar](magia/condicoes-de-imortalidade.md)
 - [História — O ritual fundador](historia/o-ritual.md)
 - [Personagens — Irmãos gêmeos, mulher, filho e linhagem do herói](personagens/linhagens-fundadoras.md)
