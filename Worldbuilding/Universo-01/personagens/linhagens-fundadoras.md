@@ -10,7 +10,7 @@ O ritual que deveria matar os três teve consequências involuntárias. O mais v
 
 Durante eras, sofre por não encontrar um propósito. Guerras e calamidades sucessivas, somadas ao conhecimento acumulado, levam-no a perceber que se tornou excepcionalmente poderoso e experiente. Convencido de deter a verdade, passa a considerar sua própria liderança o melhor caminho para todos. Acredita agir em benefício dos outros e não reconhece seu narcisismo. Deseja destruir o amor da face da Terra.
 
-A contradição entre repúdio ao amor, autoimagem grandiosa e a crença de agir pelo bem coletivo é central à personagem. O percurso histórico e político exato permanece em aberto.
+A contradição entre repúdio ao amor, autoimagem grandiosa e a crença de agir pelo bem coletivo é central à personagem. O percurso histórico e político exato permanece em aberto. Em sua expansão, transfere o patrimônio e as pessoas sob seu domínio para uma ilha, que se torna o coração de seu poder. A decisão de dominar o mundo só surge mais tarde. Ver [domínio insular](../instituicoes/dominio-insular.md).
 
 ### Primeira reencarnação
 
