@@ -12,6 +12,8 @@ Este arquivo separa hipóteses daquilo que já é verdade estabelecida no univer
 - **Família do herói:** natureza do reservatório de mana, transmissão, política interna, expansão durante os milênios e motivos dos descendentes que aderem ao antagonista. Examinar como o poder é acumulado sem um meio de identificar imortais.
 - **Antagonista:** definir os acontecimentos ao longo das eras que converterão sua inveja, trauma e ausência de propósito em uma convicção de autoridade absoluta.
 
+- **Portadora leal:** hipótese do autor: ela era escravizada e o antagonista a libertou durante sua fase de combate às injustiças. A circunstância ainda está em discussão, não constitui fato confirmado. Examinar sua decisão de aderir ao domínio e o caráter dessa lealdade.
+
 ## Método
 
 Desenvolver os fatos e suas consequências, confrontar incoerências e registrar decisões. Não transformar automaticamente o material em romance, capítulo, roteiro ou cena. O universo é o objeto principal da criação.
