@@ -23,6 +23,10 @@ A mesma conjuração acidental deu origem a duas condições distintas. A primei
 - A existência de descendentes portadores permite a continuidade da herança. Se todos os ramos portadores se extinguirem, a herança se perde.
 - A condição é rara na linhagem; a proporção exata não foi definida.
 
+## Identificação
+
+Não há meio de identificar um imortal pela condição em si. Possuir a herança ou acumular memórias não implica demonstrar publicamente a condição. O poder acumulado por meio dela não é automático.
+
 ## Despertar
 
 O gatilho tem a natureza de um déjà-vu. Um estímulo (palavras, sangue, chuva, cheiro de pedra molhada, sensação física etc.) pode evocar uma lembrança marcante e trazer as memórias passadas de uma única vez. Não há idade fixa; pode nunca ocorrer em uma vida.
