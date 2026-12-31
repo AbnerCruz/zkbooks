@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1110 1110" width="1110" height="1110" role="img" aria-labelledby="t d">
+<title id="t">Enquadramento da pintura quadrada na Forja v11</title>
+<desc id="d">Corte padrão de 43 unidades por lado. Manter a parte decisiva do gesto acima de 765. O painel fica opaco em 965,46. O topo esquerdo recebe estrelas.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" x2="0.8" y1="0" y2="1"><stop stop-color="#1e3540"/><stop offset="1" stop-color="#15202b"/></linearGradient>
+ <linearGradient id="mask" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#080d17" stop-opacity="0"/><stop offset=".26923" stop-color="#080d17" stop-opacity=".2745"/><stop offset=".69231" stop-color="#080d17" stop-opacity=".8745"/><stop offset="1" stop-color="#080d17"/></linearGradient>
+ <pattern id="trim" width="15" height="15" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="15" height="15" fill="#462d2d"/><rect width="4" height="15" fill="#c27d64" opacity=".45"/></pattern>
+</defs>
+<rect width="1110" height="1110" fill="url(#bg)"/>
+<rect x="43" y="765" width="1024" height="200.46" fill="url(#mask)"/>
+<rect x="43" y="965.46" width="1024" height="144.54" fill="#080d17"/>
+<rect width="43" height="1110" fill="url(#trim)"/><rect x="1067" width="43" height="1110" fill="url(#trim)"/>
+<path d="M43 0V1110M1067 0V1110" stroke="#eeaa83" stroke-width="3"/>
+<g font-family="Arial, sans-serif" fill="#f3efde" text-anchor="middle">
+<path d="M44 134H421V0H44Z M861 0V166H1066V0Z" fill="#e8b964" opacity=".12"/>
+<g fill="#efce8f" font-size="29" font-weight="bold"><text x="232" y="59">ESTRELAS</text><text x="232" y="99" font-size="25" font-weight="normal">baixo contraste</text><text x="962" y="80" font-size="25">FILIGRANA</text></g>
+<rect x="111" y="166.5" width="888" height="555" rx="26" fill="#80e2ca" fill-opacity=".04" stroke="#9fd8ca" stroke-width="3" stroke-dasharray="14 11"/>
+<text x="555" y="282" font-size="28" letter-spacing="5" fill="#a6dfd4">15–35% DA ALTURA</text>
+<text x="555" y="350" font-size="48" font-family="Georgia,serif">Rosto ou foco equivalente</text>
+<path d="M470 443H640" stroke="#8ac6ba" stroke-width="2"/>
+<text x="555" y="530" font-size="41" font-family="Georgia,serif">Gesto, arma e origem da luz</text>
+<text x="555" y="592" font-size="30" fill="#a6dfd4">Mantenha o essencial até 65%</text>
+<text x="555" y="662" font-size="26" fill="#bdcbd0">As extremidades podem atravessar o corte</text>
+<path d="M43 765H1067" stroke="#ebbe78" stroke-width="3"/>
+<text x="555" y="820" font-size="34" font-weight="bold" fill="#efce8f">69% · Início da transição</text>
+<text x="555" y="879" font-size="29">Continue a pintura com tecido, sombra ou cenário</text>
+<path d="M43 965.46H1067" stroke="#b3976c" stroke-width="2"/>
+<text x="555" y="1024" font-size="34" font-weight="bold">87% · Painel opaco</text>
+<text x="555" y="1073" font-size="25" fill="#c7bec0">As faixas laterais indicam o corte central de 3,9% por lado</text>
+</g></svg>
