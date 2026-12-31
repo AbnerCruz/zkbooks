@@ -10,6 +10,10 @@ Em determinado momento de sua expansão, já possuindo riqueza considerável e u
 
 A ilha torna-se o coração permanente de seu domínio. A decisão de dominar o mundo não é contemporânea à fundação insular: o antagonista demora a desenvolvê-la.
 
+## A portadora leal
+
+O antagonista encontra, em certo momento, uma descendente do irmão mais novo, portadora da herança de memórias e extremamente leal. A participação dela na continuidade institucional da ilha é uma possibilidade a investigar; suas atribuições concretas ainda não foram definidas.
+
 ## Consequências a investigar
 
 - Como se mantém a continuidade do patrimônio e da autoridade enquanto o fundador está morto ou ainda não despertou em sua vida seguinte?
