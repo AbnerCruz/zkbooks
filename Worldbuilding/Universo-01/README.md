@@ -7,6 +7,7 @@ Universo de fantasia em construção, ainda sem nome definitivo. Este acervo é 
 - [Magia — Condições de imortalidade e Despertar](magia/condicoes-de-imortalidade.md)
 - [História — O ritual fundador](historia/o-ritual.md)
 - [Personagens — Irmãos gêmeos, mulher, filho e linhagem do herói](personagens/linhagens-fundadoras.md)
+- [Personagens — Olhos da Noite](personagens/olhos-da-noite.md)
 - [Instituições — Domínio insular do antagonista](instituicoes/dominio-insular.md)
 - [Questões abertas e propostas](questoes-abertas.md)
 
