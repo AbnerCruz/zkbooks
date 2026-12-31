@@ -1,5 +1,7 @@
 # Olhos da Noite
 
+> **Rascunho em revisão.** O autor ainda não aprovou a descrição completa; este verbete não integra o cânone confirmado.
+
 O nome verdadeiro, ainda a definir no idioma do universo, significa **Olhos da Noite**. Ao vê-lo recém-nascido, seus pais descreveram seus olhos como negros como a noite.
 
 ## Conceito
